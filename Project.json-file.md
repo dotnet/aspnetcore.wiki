@@ -1,0 +1,147 @@
+##Dependencies
+
+Dependencies section lists all the dependencies of your application. These are defined by name and version, the runtime loaders will determine what should be loaded. NuGet package, source code, etc. 
+```JSON
+{
+  "dependencies": {
+    "Microsoft.AspNet.ConfigurationModel": "0.1-alpha-*",
+    "SomeProject": ""
+  }
+}
+```
+More features to come here with different types of dependencies and it will likely look like this:
+```JSON
+{
+  "dependencies": {
+    "Microsoft.AspNet.ConfigurationModel": { "version": "0.1-alpha-*", "options": "private" },
+    "FakeToolingPackage" : {"version": "0.1", "options": "dev"},
+    "SomeProject": ""
+  }
+}
+```
+You'll be able to have different types of references:
+- Private - Don't expose this dependency to intellisense or compilation transitively.
+- Bago (Build and go away) - After compiling this reference will be compiled into the target project
+
+##Configurations
+Configurations that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (net45) or Core CLR (k10). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
+```JSON
+{
+  "configurations": {
+    "net45": {},
+    "k10": {
+      "dependencies": {
+        "System.Collections": "4.0.0.0",
+        "System.Collections.Concurrent": "4.0.0.0",
+        "System.ComponentModel": "4.0.0.0",
+        "System.Linq": "4.0.0.0",
+        "System.Reflection": "4.0.10.0",
+        "System.Runtime": "4.0.20.0",
+        "System.Runtime.InteropServices": "4.0.10.0",
+        "System.Threading": "4.0.0.0",
+        "System.Threading.Tasks": "4.0.0.0"
+      }
+    }
+  }
+}
+```
+##Sources
+The sources section defines which source should be compiled.
+```JSON
+{
+    "code": "*.cs",
+    "exclude": "buggy/**/*.cs",
+    "resources": "embed/**/*.*"
+}
+```
+
+#Shared files
+
+Files shared between projects. You would put all shared code in a single project and reference it in this section in other projects that use it.
+
+```JSON
+{
+    "shared": "*.cs"
+}
+```
+
+##Compilation options
+Compilation options that can be passed through to Roslyn.
+```JSON
+{
+    "compilationOptions": {
+        "define": ["SOMETHING"],
+        "allowUnsafe": true,
+        "warningsAsErrors" : true
+    }
+}
+```
+
+##Commands
+When running K.cmd you can pass the name of a command to execute it. In this snippet you could run "K web" to self host the app or "K test" to run all your unit tests.
+```JSON
+{
+  "commands": {
+    "web": "Microsoft.AspNet.Hosting server.name=Microsoft.AspNet.Server.WebListener server.urls=http://localhost:5001",
+    "test": "Xunit.KRunner"
+  }
+}
+```
+
+##Metadata
+Metadata about your project. 
+```JSON
+{
+  "version": "0.1-alpha",
+  "authors": ["John Doe"],
+  "description": "A wonderful library that does nice stuff"
+}
+```
+
+##Example project.json from one of the EF projects
+
+```JSON
+{
+  "version": "0.1-alpha-*",
+  "compilationOptions": {
+    "warningsAsErrors": true
+  },
+  "dependencies": {
+    "Microsoft.Bcl.Immutable": "1.1.18-beta-*",
+    "Microsoft.AspNet.ConfigurationModel": "0.1-alpha-*",
+    "Microsoft.AspNet.DependencyInjection": "0.1-alpha-*",
+    "Microsoft.AspNet.Logging": "0.1-alpha-*",
+    "System.Data.Common": "0.1-alpha-*"
+  },
+  "code": "**\\*.cs;..\\Shared\\*.cs",
+  "configurations": {
+    "net45": {
+      "dependencies": {
+        "System.Runtime": "",
+        "System.Collections": ""
+      }
+    },
+    "k10": {
+      "dependencies": {
+        "System.Collections": "4.0.0.0",
+        "System.Collections.Concurrent": "4.0.0.0",
+        "System.ComponentModel": "4.0.0.0",
+        "System.Console": "4.0.0.0",
+        "System.Diagnostics.Contracts": "4.0.0.0",
+        "System.Diagnostics.Debug": "4.0.10.0",
+        "System.Globalization": "4.0.10.0",
+        "System.Linq": "4.0.0.0",
+        "System.Linq.Expressions": "4.0.0.0",
+        "System.Linq.Queryable": "4.0.0.0",
+        "System.Reflection": "4.0.10.0",
+        "System.Reflection.Extensions": "4.0.0.0",
+        "System.Resources.ResourceManager": "4.0.0.0",
+        "System.Runtime": "4.0.20.0",
+        "System.Runtime.Extensions": "4.0.10.0",
+        "System.Threading": "4.0.0.0",
+        "System.Threading.Tasks": "4.0.10.0"
+      }
+    }
+  }
+}
+```
