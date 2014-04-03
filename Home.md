@@ -13,13 +13,13 @@ This new stack will consist of:
 
 ##What is the KRuntime?
 
-The KRuntime is a package containing all of the code needed to build and run an application. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
+The KRuntime is an SDK containing all of the bits needed to build and run an application. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
 
-The KRuntime contains some commands, such as k.cmd that allows you to do ```K Build```, and the default loaders and other pieces required to compile and run your app. You can see more of the structure and components of the KRuntime [here](KRuntime-structure).
+The KRuntime contains some commands, such as k.cmd that allows you to do ```k build```, and the default loaders and other pieces required to compile and run your app. You can see more of the structure and components of the KRuntime [here](KRuntime-structure).
 
 ##Defining a project
 
-Projects on the new stack are a little different to what you used to have. When working on the new stack the main project definition happens in a [project.json](Project.json-file) file. This file is designed to be human readable and contain all information required for the runtime to run your applicaton. This includes the metadata about your project like the name, version, etc as well as the list of dependencies, commands that can be run, and some other information. 
+Projects on the new stack are a little different to what you used to have. When working on the new stack the main project definition happens in a [project.json](Project.json-file) file. This file is designed to be human readable and contain all information required for the **runtime** to run your application. This includes the metadata about your project like the name, version, etc as well as the list of dependencies, commands that can be run, and some other information. It doubles as a nuspec and packages.config.
 
 What it doesn't include is anything from tooling, like VS settings, user specific settings, etc. In the future there will be the first class Visual Studio experience that you get today, with some new features. But the settings and information required by these tools will be stored in a project file, similar to the csproj files we have today, and not in the project.json files. There should be no duplication between the two files, and the project.json should be all relevant and specific to your application. But for now we only have the runtime and command line to work with.
 
