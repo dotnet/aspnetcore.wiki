@@ -2,7 +2,7 @@
    * [[KRuntime structure]]
    * [[Project.json file]]
    * [Using the Command Line](https://github.com/aspnet/Preview/wiki/Command-Line)
-      * [[Version Manage]]
+      * [[Version Manager]]
 * Frameworks
    * [[WebFx]]
    * Data
