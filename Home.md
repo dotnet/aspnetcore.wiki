@@ -50,7 +50,7 @@ We are still working on the experience of this. We want to provide as much pay-f
 
 We've mentioned a couple of times that dependencies can be a directory of source that the runtime can compile. This is done with Roslyn. If a runtime needs a load a project then it is capable of using Roslyn to compile the project and load the generated assembly. One important aspect of this compilation is that it never writes an assembly to disk, and when you build instead of running all you are doing is persisting the same thing to disk. so there is no difference between build and run, other than the output of an assembly to disk. 
 
-#WebFx
+#WebFX
 
 Built on top of the runtime features described above is a new unified web stack.
 
