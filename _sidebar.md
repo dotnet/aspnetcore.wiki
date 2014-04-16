@@ -4,5 +4,5 @@
    * [Using the Command Line](https://github.com/aspnet/Preview/wiki/Command-Line)
       * [[Version Manager]]
 * Frameworks
-   * [[WebFx]]
+   * [[WebFX]]
    * Data
