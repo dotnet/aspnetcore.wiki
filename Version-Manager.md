@@ -4,10 +4,10 @@ The version manager helps with this by retrieving versions of the runtime, using
 
 #Installing
 
-To setup the version manager you get the [kvm.cmd file](https://gist.github.com/loudej/def309d3d43e8b29d457/raw/kvm.cmd) and run ```kvm setup```.
+To set up the version manager you get the [kvm.cmd file](https://gist.github.com/loudej/def309d3d43e8b29d457/raw/kvm.cmd) and run `kvm setup`.
 
 This will:
-* Download the latest version of the runtime into "%USERPROFILE%\\.k\"
+* Download the latest version of the runtime into `%USERPROFILE%\.k\`
 * Uses powershell to add the .k directory to your users path
 * Crossgens the runtime, crossgen is native image generation for Core CLR
 
