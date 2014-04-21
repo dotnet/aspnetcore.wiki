@@ -57,7 +57,7 @@ The sources section defines which source should be compiled.
 
 #Shared files
 
-Allows you to share code with dependent projects. To share code, like shared assembly info, you would create a common project with the shared assembly info referenced in the shared section. After that any project that references your common project will have the files compiled into it as if it was source in their project.
+Allows you to share code with dependent projects. To share code, like shared assembly info, you would create a common project with the shared code files referenced in the shared section. After that any project that references your common project will have the files compiled into it as if it was source in their project.
 
 ```JSON
 {
