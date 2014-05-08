@@ -1,3 +1,5 @@
+``` Markdown
+
 ### Title
 *A short description of the bug that becomes the issue title*  
 e.g. Long polling transport tries reconnecting forever when ping succeeds but poll request fails*
@@ -27,3 +29,4 @@ e.g. The connection tries reconnecting forever
 *Optional, details of the root cause if known*  
 e.g. [This check](https://github.com/SignalR/SignalR/blob/dev/src/Microsoft.AspNet.SignalR.Client.JS/jquery.signalR.transports.longPolling.js#L149) returns true while reconnecting even if the ping succeeds and the poll fails, then the next line changes the state of the connection to connected, which cancels the reconnect timeout that tracks how long the reconnect phase is taking and eventually would forcibly stop the connection. The poll request from a few lines before eventually fails and the error handler starts the whole dance again by setting the connection back to the reconnecting state (restarting the reconnect timeout) and then doing the ping/poll check again. Around and around we go.
 
+```
