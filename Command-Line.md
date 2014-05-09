@@ -1,6 +1,6 @@
 One of the goals of our current development efforts is to create a great command line experience. Part of that are all the following:
 
-###[KVM - K Version Manager](https://github.com/aspnet/Preview/wiki/Version-Manager)
+###[KVM - K Version Manager](https://github.com/aspnet/Home/wiki/Version-Manager)
 
 The version manager, KVM.cmd, is the command used to get the runtime and manage multiple versions of it being on the machine at the same time. With it you can upgrade to the latest version and switch between versions as required.
 
