@@ -1,29 +1,33 @@
-One of the main goals of this project is to work with teams across Microsoft to provide a side-by-side .NET Framework. However, when you have side-by-side capable frameworks and tools there is a bootstrapping problem of getting and selecting the correct version of the runtime to run them all.
+One of the main goals of this project is to work with teams across Microsoft to provide a side-by-side .NET Framework. However, when you have side-by-side capable frameworks and tools there is a bootstrapping problem of getting and selecting the correct version of the K Runtime (KRE) to run them all.
 
-The version manager helps with this by retrieving versions of the runtime, using NuGet.exe, and allowing you to switch between versions when you have multiple on your machine. It is also added to your path to allow executing commands from anywhere on your machine.
+The version manager helps with this by retrieving versions of the KRE, using NuGet.exe, and allowing you to switch between versions when you have multiple on your machine. It is also added to your path to allow executing commands from anywhere on your machine.
 
 #Installing
 
-To set up the version manager you get the [kvm.cmd file](https://gist.github.com/loudej/def309d3d43e8b29d457/raw/kvm.cmd) and run `kvm setup`.
+To set up the version manager you should clone this repository and run the kvmsetup.cmd file
 
 This will:
-* Download the latest version of the runtime into `%USERPROFILE%\.k\`
-* Uses powershell to add the .k directory to your users path
-* Crossgens the runtime, crossgen is native image generation for Core CLR
+* Copy the kvm files into `%USERPROFILE%\.kre\`
+* Add the .kre directory to your users path
 
-The following command downloads the cmd and runs the setup command for you if you want to use it as a shortcut
+**NOTE: setting up KVM does just that, sets up KVM. It doesn't install any version of the KRE by default. To install the runtime you use one of the commands below.**
 
-```
-@powershell -NoProfile -ExecutionPolicy unrestricted -Command "(New-Object System.Net.WebClient).DownloadFile('https://gist.github.com/loudej/def309d3d43e8b29d457/raw/kvm.cmd', 'temp.cmd'); .\temp setup; del temp.cmd"
-```
+You can now view the kvm help text by running ```kvm``` or ```kvm help```. The help will show you the various options and tell you what they do.
 
 #Using the version manager
 
-Once setup is complete you will have a kvm.cmd and a k.cmd on your path. When you ran ```kvm setup``` a version of the runtime was installed, and this version will be the version used if you use ```k run``` or one of the other k commands. You can update the default to the latest version by using ```kvm upgrade```.
+Once setup is complete you will have kvm.cmd on your path that you can use to execute all the following commands:
 
-To install a specific version you can use ```kvm install <version>```. This will download the version specified. The installed version will be used when you run k for the life of this command line shell, but not the global default.
-
-To switch between two different versions of the runtime you can use ```kvm use <version>```. This command sets the version that will be used when running k in this instance of your command line shell.
-
-You can alias a particular version of the runtime using ```k alias <name> <version>```. This will allow you to ```kvm use <name>``` instead of writing the full version. There is an alias called default that will be used whenever you don't specify a version. This alias is updated to the version being installed whenever running upgrade or setup.
-
+* ```LIST```: Lists the versions of the KRE that are on the current machine.
+* ```USE <version|alias>```: The specified version of the KRE will be used when you use a K command such as ```K run``` or ``K web```
+  + **-p|-persistent** : Persists this setting via your user path, without this the given version will only be used for the life of the current prompt.
+  + **-g|-global** : Used with -p to persist the version to the machine wide path instead of your user path.
+  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
+* ```UPGRADE```: Gets the latest KRE and adds it to the .kre folder, it also makes it the default if you do not specify a KRE version using ```kvm use```.
+  + **-g** : Installs in a global locations instead of in the user profile, currently in Program Files.
+  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
+* ```INSTALL <version>```: Gets the specified version and adds it to the .kre folder. Makes it the default for the life of the current command prompt.
+  + **-g** : Installs in a global locations instead of in the user profile, currently in Program Files.
+  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
+* ```ALIAS <name> <version>```: Allows you to use ```kvm use <name>``` instead of writing the full version. There is an alias called default that will be used whenever you don't specify a version. This alias is updated to the version being installed whenever running upgrade.
+  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
