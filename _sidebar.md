@@ -5,5 +5,6 @@
       * [[Version Manager]]
       * [[Package Manager]]
 * Frameworks
-   * [[WebFX]]
-   * Data
+   * MVC
+   * SignalR
+   * Entity Framework
