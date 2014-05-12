@@ -7,4 +7,5 @@
 * Frameworks
    * MVC
    * SignalR
+* Data
    * Entity Framework
