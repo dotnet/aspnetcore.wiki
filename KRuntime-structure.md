@@ -20,7 +20,7 @@ An example of this layer is KLR.exe included in the ProjectK package. KLR.exe wo
 klr.exe **--lib** {paths} **--appbase** {path} **[ProgramName]**
 *	**--lib** {paths}  :  Known paths where compiled assembly dll files will load from. These directories are the locations that the Managed Entry Point, Layer 2, can load assemblies from.
 *	**--appbase** {path} : Base directory for application, defaults to %CD%
-*	**[ProgramName]** : This is the name of an assembly that is in the –lib path and contains Program::Main, defaults to appbase\project.json name. In most cases this name is the application host (Microsoft.Net.ApplicationHost) that contains the loader chain. However, if your application has an entry point and it, as well as all of its dependencies, is compiled into assemblies in the **--libpath** then you can just put the assembly name with the entry point. This skips the loader chain completely and boots your app.
+*	**[ProgramName]** : This is the name of an assembly that is in the –lib path or a dll that contains Program::Main, defaults to appbase\project.json name. In most cases this name is the application host (Microsoft.Net.ApplicationHost) that contains the loader chain. However, if your application has an entry point and it, as well as all of its dependencies, is compiled into assemblies in **--lib** then you can just put the assembly name with the entry point. This skips the loader chain completely and boots your app.
 
 Most of these switches are used by higher pieces of the stack.
 
