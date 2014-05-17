@@ -17,13 +17,12 @@ An example of this layer is KLR.exe included in the ProjectK package. KLR.exe wo
 
 ####KLR usage:
 
-klr.exe **--core45** **--lib** {paths} **--appbase** {path} **[ProgramName]**
-* **--core45 | --net45** : This switch tells KLR.exe which CLR to load, --core45 will tell KLR.exe to load the Core CLR specific Native Host, --net45 would tell it to attempt to load Desktop CLR.
+klr.exe **--lib** {paths} **--appbase** {path} **[ProgramName]**
 *	**--lib** {paths}  :  Known paths where compiled assembly dll files will load from. These directories are the locations that the Managed Entry Point, Layer 2, can load assemblies from.
 *	**--appbase** {path} : Base directory for application, defaults to %CD%
 *	**[ProgramName]** : This is the name of an assembly that is in the –lib path and contains Program::Main, defaults to appbase\project.json name. In most cases this name is the application host (Microsoft.Net.ApplicationHost) that contains the loader chain. However, if your application has an entry point and it, as well as all of its dependencies, is compiled into assemblies in the **--libpath** then you can just put the assembly name with the entry point. This skips the loader chain completely and boots your app.
 
-Most of these switches are used by higher pieces of the stack, the only argument used directly by KLR.exe is the CLR switch (--core45 | --net45).
+Most of these switches are used by higher pieces of the stack.
 
 ###Layer 1 : CLR Native Host
 
@@ -39,7 +38,7 @@ This layer is the first layer that is written in managed code, it is responsible
 
 1. Creating the LoaderContainer that will contain the required ILoaders. An ILoader is responsible for loading an assembly by name. When the CLR asks for an assembly to be resolved the LoaderContainer will resolve the required assembly using its ILoaders. 
 
-2. Provide the root ILoader that will load assemblies, and satisfy dependencies, from the provided **--libpath**.
+2. Provide the root ILoader that will load assemblies, and satisfy dependencies, from the provided **--lib**.
 
 3. Call the main entry point of the provided program. 
 
