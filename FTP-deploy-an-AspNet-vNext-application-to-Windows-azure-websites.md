@@ -12,6 +12,6 @@ Below are the steps you can follow to publish an ASPNET vNext web application to
 * If your app has any general settings, create app settings from the portal with the same name. Value of this will override the one in your local config. 
 
 * Connect to the website FTP folder using any FTP client.
-*  Copy the contents in the &lt;applicationRoot&gt;\bin\output folder under site/wwwroot of the website.
-* In the portal, we need to configure the website root to be site/wwwroot/MusicStore. This can be done in the 'Configure' page in the bottom section. Make the above change in the site root.
+*  Copy the contents in the &lt;output folder&gt; folder under site/wwwroot of the website.
+* In the portal, we need to configure the website root to be site/wwwroot/&lt;app name&gt;. This can be done in the 'Configure' page in the bottom section. Make the above change in the site root.
 * Browse to website root to see if you can access the Home page. 
