@@ -4,9 +4,9 @@ The version manager helps with this by retrieving versions of the KRE, using NuG
 
 #Installing
 
-To set up the version manager you should clone this repository and run the kvmsetup.cmd file
+To set up the version manager you should follow the instructions in the Readme of this repo.
 
-This will:
+Installing KVM will:
 * Copy the kvm files into `%USERPROFILE%\.kre\`
 * Add the .kre directory to your users path
 
@@ -16,18 +16,34 @@ You can now view the kvm help text by running ```kvm``` or ```kvm help```. The h
 
 #Using the version manager
 
-Once setup is complete you will have kvm.cmd on your path that you can use to execute all the following commands:
+Once setup is complete you will have the ```kvm``` command on your path and you can use it to execute all the following commands:
 
-* ```LIST```: Lists the versions of the KRE that are on the current machine.
-* ```USE <version|alias>```: The specified version of the KRE will be used when you use a K command such as ```K run``` or ``K web```
-  + **-p|-persistent** : Persists this setting via your user path, without this the given version will only be used for the life of the current prompt.
-  + **-g|-global** : Used with -p to persist the version to the machine wide path instead of your user path.
-  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
-* ```UPGRADE```: Gets the latest KRE and adds it to the .kre folder, it also makes it the default if you do not specify a KRE version using ```kvm use```.
-  + **-g** : Installs in a global locations instead of in the user profile, currently in Program Files.
-  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
-* ```INSTALL <version>```: Gets the specified version and adds it to the .kre folder. Makes it the default for the life of the current command prompt.
-  + **-g** : Installs in a global locations instead of in the user profile, currently in Program Files.
-  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
-* ```ALIAS <name> <version>```: Allows you to use ```kvm use <name>``` instead of writing the full version. There is an alias called default that will be used whenever you don't specify a version. This alias is updated to the version being installed whenever running upgrade.
-  + **[-x86][-x64] [-svr50][-svrc50]** : Specify these to use that particular bitness or CLR. -svr50 is desktop and -svrc50 is Core CLR
+* `kvm upgrade [-x86][-x64] [-svr50][-svrc50] [-g|-global] [-proxy <ADDRESS>]`
+  - install latest KRE from feed
+  - set 'default' alias to installed version
+  - add KRE bin to user PATH environment variable
+  - **-g|-global**        install to machine-wide location
+  - **-f|-force**         upgrade even if latest is already installed
+  - **-proxy <ADDRESS>**  use given address as proxy when accessing remote server
+* `kvm install <semver>|<alias>|<nupkg>|latest [-x86][-x64] [-svr50][-svrc50] [-a|-alias <alias>] [-g|-global] [-f|-force]`
+  - **<semver>|<alias>**  install requested KRE from feed
+  - **<nupkg>**           install requested KRE from package on local filesystem
+  - **latest**            install latest KRE from feed
+  - add KRE bin to path of current command line
+  - **-p|-persistent**    add KRE bin to PATH environment variables persistently
+  - **-a|-alias <alias>** set alias <alias> for requested KRE on install
+  - **-g|-global**        install to machine-wide location
+  - **-f|-force**         install even if specified version is already installed
+* `kvm use <semver>|<alias>|none [-x86][-x64] [-svr50][-svrc50] [-p|-persistent] [-g|-global]`
+  - **<semver>|<alias>**  add KRE bin to path of current command line   
+  - **none**              remove KRE bin from path of current command line
+  - **-p|-persistent**    add KRE bin to PATH environment variables persistently
+  - **-g|-global**        combined with -p to change machine PATH instead of user PATH
+* `kvm list`
+  - list KRE versions installed 
+* `kvm alias`
+  - list KRE aliases which have been defined
+* `kvm alias <alias>`
+  - display value of named alias
+* `kvm alias <alias> <semver> [-x86][-x64] [-svr50][-svrc50]`
+  - set alias to specific version
