@@ -4,3 +4,5 @@ In a scenario where users have installed multiple versions of KRE on the machine
 * Run 'kvm list' to see which versions of KRE are installed
 * Set the alias to default for the version that the users want Visual Studio to use. To do that run, 'kvm alias default <version>'. For example 'kvm alias default 1.0.0-alpha3-10134'. This should set the Visual Studio to use build 10134 of KRE
 * Restart Visual Studio and view the properties of a project to see the build of KRE is running against. It should be the one that is set to 'default' alias
+
+For more help on KVM refer this post : https://github.com/aspnet/Home/wiki/Version-Manager
