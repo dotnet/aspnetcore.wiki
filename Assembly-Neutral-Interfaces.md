@@ -1,4 +1,4 @@
-Assembly Neutral Interfaces allows an interfaces identity to not be tied to its assembly. This allows an interface to be used as a contract, without requiring a shared binary asset at compile-time and run-time.
+Assembly Neutral Interfaces allows an interface's identity to not be tied to its assembly. This allows an interface to be used as a contract, without requiring a shared binary asset at compile-time and run-time.
 
 ###Using Assembly Neutral Interfaces
 To use Assembly Neutral Interfaces you just create an interface as normal, but add an Assembly Neutral attribute:
