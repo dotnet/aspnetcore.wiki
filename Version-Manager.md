@@ -4,7 +4,7 @@ The version manager helps with this by retrieving versions of the KRE, using NuG
 
 #Installing
 
-To set up the version manager you should follow the instructions in the Readme of this repo.
+To set up the version manager you should follow the instructions in the Getting Started section of the Readme of this repo.
 
 Installing KVM will:
 * Copy the kvm files into `%USERPROFILE%\.kre\`
