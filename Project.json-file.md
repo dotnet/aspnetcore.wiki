@@ -66,13 +66,14 @@ Allows you to share code with dependent projects. To share code, like shared ass
 ```
 
 ##Compilation options
-Compilation options that can be passed through to Roslyn.
+Compilation options that can be passed through to Roslyn. The language version can be set here.
 ```JSON
 {
     "compilationOptions": {
         "define": ["SOMETHING"],
         "allowUnsafe": true,
-        "warningsAsErrors" : true
+        "warningsAsErrors" : true,
+        "languageVersion": "experimental"
     }
 }
 ```
