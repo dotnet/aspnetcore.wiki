@@ -1,3 +1,6 @@
+##Schema
+http://json.schemastore.org/project
+
 ##Dependencies
 
 Dependencies section lists all the dependencies of your application. These are defined by name and version, the runtime loaders will determine what should be loaded. NuGet package, source code, etc. 
