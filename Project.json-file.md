@@ -23,11 +23,11 @@ You'll be able to have different types of references:
 - Private - Don't expose this dependency to intellisense or compilation transitively.
 - Bago (Build and go away) - After compiling this reference will be compiled into the target project
 
-##Configurations
-Configurations that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (net45) or Core CLR (k10). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
+##Frameworks
+Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (net45) or Core CLR (k10). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
 ```JSON
 {
-  "configurations": {
+  "frameworks": {
     "net45": {},
     "k10": {
       "dependencies": {
@@ -89,6 +89,29 @@ When running K.cmd you can pass the name of a command to execute it. In this sni
 }
 ```
 
+##Scripts
+Events that you can hook to run scripts for kpm actions:
+
+```JSON
+{
+  "scripts": {
+    "prebuild": "echo before building",
+    "postbuild": "echo before building",
+    "prepack": "echo before packing",
+    "postpack": "echo after packing",
+    "prerestore": "echo before restoring packages",
+    "postrestore": "echo restoring packages",
+  }
+}
+```
+
+There are variables available:
+
+%project:Directory% - The project directory
+%project:Name% - The project name
+%project:Version% - The project version
+
+
 ##Metadata
 Metadata about your project. 
 ```JSON
@@ -115,7 +138,7 @@ Metadata about your project.
     "System.Data.Common": "0.1-alpha-*"
   },
   "code": "**\\*.cs;..\\Shared\\*.cs",
-  "configurations": {
+  "frameworks": {
     "net45": {
       "dependencies": {
         "System.Runtime": "",
