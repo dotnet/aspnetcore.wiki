@@ -122,7 +122,7 @@ Events that you can hook to run scripts for kpm actions:
     "prepack": "echo before packing",
     "postpack": "echo after packing",
     "prerestore": "echo before restoring packages",
-    "postrestore": "echo restoring packages",
+    "postrestore": "echo restoring packages"
   }
 }
 ```
