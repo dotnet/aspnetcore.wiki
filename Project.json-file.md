@@ -23,6 +23,24 @@ You'll be able to have different types of references:
 - Private - Don't expose this dependency to intellisense or compilation transitively.
 - Bago (Build and go away) - After compiling this reference will be compiled into the target project
 
+##Configurations
+Configurations are named groups of compilation settings. There are 2 defaults built into the runtime, Debug and Release. You can override these (or add more) by adding to the configurations section in the project.json.
+```JSON
+{
+  "configurations": {
+    "Debug": {
+      "define": ["DEBUG", "TRACE"],
+      "debugSymbols": true
+    },
+    "Release": {
+      "define": ["RELEASE", "TRACE"],
+      "optimize": true,
+      "debugSymbols": false
+    }
+  }
+}
+```
+
 ##Frameworks
 Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (net45) or Core CLR (k10). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
 ```JSON
@@ -107,10 +125,11 @@ Events that you can hook to run scripts for kpm actions:
 
 There are variables available:
 
+```
 %project:Directory% - The project directory
 %project:Name% - The project name
 %project:Version% - The project version
-
+```
 
 ##Metadata
 Metadata about your project. 
