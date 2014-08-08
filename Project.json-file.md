@@ -29,13 +29,17 @@ Configurations are named groups of compilation settings. There are 2 defaults bu
 {
   "configurations": {
     "Debug": {
-      "define": ["DEBUG", "TRACE"],
-      "debugSymbols": true
+      "compilationOptions": {
+        "define": ["DEBUG", "TRACE"],
+        "debugSymbols": true
+      }
     },
     "Release": {
-      "define": ["RELEASE", "TRACE"],
-      "optimize": true,
-      "debugSymbols": false
+      "compilationOptions": {
+        "define": ["RELEASE", "TRACE"],
+        "optimize": true,
+        "debugSymbols": false
+      }
     }
   }
 }
