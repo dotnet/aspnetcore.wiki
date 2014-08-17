@@ -34,14 +34,14 @@ Configurations are named groups of compilation settings. There are 2 defaults bu
     "Debug": {
       "compilationOptions": {
         "define": ["DEBUG", "TRACE"],
-        "debugSymbols": true
+        "debugSymbols": "full"
       }
     },
     "Release": {
       "compilationOptions": {
         "define": ["RELEASE", "TRACE"],
         "optimize": true,
-        "debugSymbols": false
+        "debugSymbols": "pdbOnly"
       }
     }
   }
@@ -121,11 +121,11 @@ Events that you can hook to run scripts for kpm actions:
 {
   "scripts": {
     "prebuild": "echo before building",
-    "postbuild": "echo before building",
+    "postbuild": "echo after building",
     "prepack": "echo before packing",
     "postpack": "echo after packing",
     "prerestore": "echo before restoring packages",
-    "postrestore": "echo restoring packages"
+    "postrestore": "echo after restoring packages"
   }
 }
 ```
