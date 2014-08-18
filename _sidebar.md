@@ -5,6 +5,7 @@
       * [[Version Manager]]
       * [[Package Manager]]
    * [[Assembly Neutral Interfaces]]
+   * [[Dependency Resolution]]
 * Frameworks
    * MVC
    * SignalR
