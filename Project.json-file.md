@@ -3,7 +3,8 @@ http://json.schemastore.org/project
 
 ##Dependencies
 
-Dependencies section lists all the dependencies of your application. These are defined by name and version, the runtime loaders will determine what should be loaded. NuGet package, source code, etc. 
+Dependencies section lists all the dependencies of your application. These are defined by name and version, the runtime loaders will determine what should be loaded. NuGet package, source code, etc.
+
 ```JSON
 {
   "dependencies": {
@@ -12,7 +13,9 @@ Dependencies section lists all the dependencies of your application. These are d
   }
 }
 ```
+
 More features to come here with different types of dependencies and it will likely look like this:
+
 ```JSON
 {
   "dependencies": {
@@ -22,9 +25,12 @@ More features to come here with different types of dependencies and it will like
   }
 }
 ```
+
 You'll be able to have different types of references:
 - Private - Don't expose this dependency to intellisense or compilation transitively.
 - Bago (Build and go away) - After compiling this reference will be compiled into the target project
+
+Detailed information on how dependency versions are chosen is available [here]( https://github.com/aspnet/Home/wiki/Dependency-Resolution).
 
 ##Configurations
 Configurations are named groups of compilation settings. There are 2 defaults built into the runtime, Debug and Release. You can override these (or add more) by adding to the configurations section in the project.json.
