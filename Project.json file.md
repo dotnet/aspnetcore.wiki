@@ -59,8 +59,8 @@ Target frameworks that will be built, and dependencies that are specific to the 
 ```JSON
 {
   "frameworks": {
-    "net45": {},
-    "k10": {
+    "aspnet50": {},
+    "aspnetcore50": {
       "dependencies": {
         "System.Collections": "4.0.0.0",
         "System.Collections.Concurrent": "4.0.0.0",
@@ -83,6 +83,24 @@ The sources section defines which source should be compiled.
     "code": "*.cs",
     "exclude": "buggy/**/*.cs",
     "resources": "embed/**/*.*"
+}
+```
+
+This also supports an array of sources:
+```JSON
+{
+    "code": ["*.cs"],
+    "exclude": ["buggy/**/*.cs", "foo/**/*.*"],
+    "resources": ["embed/**/*.*"]
+}
+```
+
+#WebRoot
+Specifying the webroot property in the project.json file specifies the web server root (aka public folder). In visual studio, this folder will be used to root IIS. Static files should be put in here.
+
+```JSON
+{
+    "webroot": "wwwroot"
 }
 ```
 
@@ -169,15 +187,15 @@ Metadata about your project.
     "Microsoft.AspNet.Logging": "0.1-alpha-*",
     "System.Data.Common": "0.1-alpha-*"
   },
-  "code": "**/*.cs;../Shared/*.cs",
+  "code": ["**/*.cs", "/Shared/*.cs"],
   "frameworks": {
-    "net45": {
+    "aspnet50": {
       "dependencies": {
         "System.Runtime": "",
         "System.Collections": ""
       }
     },
-    "k10": {
+    "aspnetcore50": {
       "dependencies": {
         "System.Collections": "4.0.0.0",
         "System.Collections.Concurrent": "4.0.0.0",
