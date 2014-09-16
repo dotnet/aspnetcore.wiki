@@ -82,6 +82,7 @@ The sources section defines which source should be compiled.
 {
     "code": "*.cs",
     "exclude": "buggy/**/*.cs",
+    "pack-exclude: "something/**/*.*",
     "resources": "embed/**/*.*"
 }
 ```
@@ -91,6 +92,7 @@ This also supports an array of sources:
 {
     "code": ["*.cs"],
     "exclude": ["buggy/**/*.cs", "foo/**/*.*"],
+    "pack-exclude: ["something/**/*.*"],
     "resources": ["embed/**/*.*"]
 }
 ```
