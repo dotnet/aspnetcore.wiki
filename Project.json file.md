@@ -39,15 +39,13 @@ Configurations are named groups of compilation settings. There are 2 defaults bu
   "configurations": {
     "Debug": {
       "compilationOptions": {
-        "define": ["DEBUG", "TRACE"],
-        "debugSymbols": "full"
+        "define": ["DEBUG", "TRACE"]
       }
     },
     "Release": {
       "compilationOptions": {
         "define": ["RELEASE", "TRACE"],
-        "optimize": true,
-        "debugSymbols": "pdbOnly"
+        "optimize": true
       }
     }
   }
