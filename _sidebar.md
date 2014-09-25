@@ -4,7 +4,7 @@
    * [Using the Command Line](https://github.com/aspnet/Home/wiki/Command-Line)
       * [[Version Manager]]
       * [[Package Manager]]
-      ** [[Configuring kpm feed]](https://github.com/aspnet/Home/wiki/Configuring-the-feed-used-by-kpm-to-restore-packages)
+        * [Configuring kpm feed](https://github.com/aspnet/Home/wiki/Configuring-the-feed-used-by-kpm-to-restore-packages)
    * [[Assembly Neutral Interfaces]]
    * [[Dependency Resolution]]
 * Frameworks
