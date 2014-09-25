@@ -22,7 +22,7 @@ On Windows machine with Visual Studio 2014 Preview installed with Alpha4 bits, t
 
 [[images/nugetPackageSourcesOptions.png]] 
 
-### Window machine with Visual Studio 2014 preview
+### Window machine without Visual Studio 2014 preview
 On Windows machines without VS installed, the nuget feed can be updated in the **%AppData%\Nuget\Nuget.config** folder. 
 To pull the packages from the ‘vnext’ feed on Myget update the content of the files to 
 
