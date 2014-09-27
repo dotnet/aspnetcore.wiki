@@ -13,4 +13,4 @@ One of the plugable components in the stack is the server. Different servers may
 
 ### Microsoft.AspNet.Server.Kestrel (Kestrel)
 - This server can be loaded by Microsoft.AspNet.Hosting for use outside of IIS.
-- It is designed to work cross platform on Windows, Mac, and Linux, primarily for development purposes.
+- It is designed to work cross platform on Windows, Mac, and Linux.
