@@ -2,7 +2,7 @@ Below is a collection of notes that we have taken when designing parts of the co
 
 These notes do not necessarily represent the current plan of record. They are an attempt to capture some of the thought process that goes into decisions we make and give more visibility into hallway type discussions that everyone is not present in. They are not designed to capture the current state of every decision.
 
-* [Native Module Bootstrapping](https://github.com/aspnet/Home/wiki/DesignNote:-Native-Module-Bootstrapping)
+* [Native Module Bootstrapping](https://github.com/aspnet/Home/wiki/DesignNote-Native-Module-Bootstrapping)
 * [Package Signing](https://github.com/aspnet/Home/wiki/DesignNote:-Package-Signing)
 
 
