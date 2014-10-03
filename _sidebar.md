@@ -7,6 +7,7 @@
         * [Configuring kpm feed](https://github.com/aspnet/Home/wiki/Configuring-the-feed-used-by-kpm-to-restore-packages)
    * [[Assembly Neutral Interfaces]]
    * [[Dependency Resolution]]
+   * [[Core Design Notes]]
 * Frameworks
    * MVC
    * SignalR
