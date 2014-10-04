@@ -3,8 +3,10 @@ Once KRE is installed on the machine, the ‘kpm’ command can be used to manag
 
 Configuring the feed for Nuget is done via a Nuget.config file which is available in the user profile folder. On Windows machine it can be found at **%AppData%\Nuget\Nuget.config** and on &#42;nix machines which run ASP.NET via Mono it can be found at **~/.config/Nuget/Nuget.config**. By default the content should be 
 
-```<?xml version=”1.0” encoding=”utf-8”?>
-<configuration/>```
+```xml
+<?xml version=”1.0” encoding=”utf-8”?>
+<configuration/>
+```
 
 In addition, the samples on the Home repo and MusicStore as well as Bug Tracker have Nuget.config in their root folders. These have the vnext feed in them and hence ‘kpm restore’ on these applications pulls in the right set of packages.
 
@@ -26,7 +28,8 @@ On Windows machine with Visual Studio 2014 Preview installed with Alpha4 bits, t
 On Windows machines without VS installed, the nuget feed can be updated in the **%AppData%\Nuget\Nuget.config** folder. 
 To pull the packages from the ‘vnext’ feed on Myget update the content of the files to 
 
-```<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <packageSources>
     <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2/" />
@@ -36,7 +39,8 @@ To pull the packages from the ‘vnext’ feed on Myget update the content of th
   <activePackageSource>
     <add key="nuget.org" value="https://www.nuget.org/api/v2/" />
   </activePackageSource>
-</configuration>```
+</configuration>
+```
 
 
 If you need to pull the packages from the master feed update the ‘AspNetVNext’ feed to ‘https://www.myget.org/F/aspnetmaster/api/v2/’
@@ -45,7 +49,8 @@ If you need to pull the packages from the master feed update the ‘AspNetVNext�
 Install Mono on the machines to run VNext projects. Once Mono is install the nuget config file can be found at **~/.config/Nuget/Nuget.config**.
 To pull the packages from the ‘vnext’ feed on Myget, open the file in any text editor and update the contents to
 
-```<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <packageSources>
     <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v2/" />
@@ -55,7 +60,8 @@ To pull the packages from the ‘vnext’ feed on Myget, open the file in any te
   <activePackageSource>
     <add key="nuget.org" value="https://www.nuget.org/api/v2/" />
   </activePackageSource>
-</configuration>```
+</configuration>
+```
 
 
 If you need to pull the packages from the master feed update the ‘AspNetVNext’ feed to ‘https://www.myget.org/F/aspnetmaster/api/v2/’
