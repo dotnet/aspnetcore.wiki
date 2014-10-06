@@ -46,9 +46,9 @@ Part of this effort is a slimmed down .NET Framework optimized for server and cl
 
 We are still working on the experience of this. We want to provide as much pay-for-play as we can, allowing you to pick which pieces of the framework you need to use and nothing more. But there is also a desire to not make it impossible to find what I need to use. We are planning a layer of meta packages that would group commonly used packages together to make it easier to depend on a chunk of functionality.
 
-## Build vs Run
+## Build vs. Run
 
-We've mentioned a couple of times that dependencies can be a directory of source that the runtime can compile. This is done with Roslyn. If a runtime needs a load a project then it is capable of using Roslyn to compile the project and load the generated assembly. One important aspect of this compilation is that it never writes an assembly to disk, and when you build instead of running all you are doing is persisting the same thing to disk. so there is no difference between build and run, other than the output of an assembly to disk. 
+We've mentioned a couple of times that dependencies can be a directory of source that the runtime can compile. This is done with Roslyn. If a runtime needs a load a project then it is capable of using Roslyn to compile the project and load the generated assembly. One important aspect of this compilation is that it never writes an assembly to disk, and when you build instead of running all you are doing is persisting the same thing to disk. There is no difference between build and run, other than the output of an assembly to disk. 
 
 #Frameworks
 
@@ -66,4 +66,4 @@ ASP.NET vNext includes support for the real-time Web through the next version of
 
 #Data
 
-For Data we are building a lighter weight version of EF that can be used across a wide variety of platforms. This effort is not about re-implementing the entire EF stack; the current stack contains a lot of APIs and features that are not especially useful and/or hardly ever used. The lighter weight version will be simplified so that it doesn’t contain these. Some examples of this simplification include just having the DbContext API (no ObjectContext API) and supporting a reduced set of mapping patterns. You can read more about the plans for EF [here](https://entityframework.codeplex.com/wikipage?title=Entity%20Framework%20Everywhere)
+For Data we are building a lighter weight version of Entity Framework that can be used across a wide variety of platforms. This effort is not about re-implementing the entire EF stack; the current stack contains a lot of APIs and features that are not especially useful and/or hardly ever used. The lighter weight version will be simplified so that it doesn’t contain these. Some examples of this simplification include just having the DbContext API (no `ObjectContext` API) and supporting a reduced set of mapping patterns. You can read more about the plans for EF [here](https://entityframework.codeplex.com/wikipage?title=Entity%20Framework%20Everywhere).
