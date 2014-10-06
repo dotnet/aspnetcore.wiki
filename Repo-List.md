@@ -8,7 +8,7 @@
 * **[FileSystem](https://github.com/aspnet/FileSystem)** - abstraction of file system APIs
 * **[homebrew-k](https://github.com/aspnet/homebrew-k)**
 * **[KRuntime](https://github.com/aspnet/KRuntime)** - the code required to bootstrap and run an ASP.NET vNext application, including the compilation system, SDK tools, and the native CLR hosts
-* **[kvm](https://github.com/aspnet/kvm)**
+* **[kvm](https://github.com/aspnet/kvm)** - the K Version Manager, a set of command line utilities to update and configure which runtime (KRE) to use
 * **[Logging](https://github.com/aspnet/Logging)** - common logging abstractions for ASP.NET vNext
 * **[Options](https://github.com/aspnet/Options)** - a framework for accessing and configuring POCO settings
 
