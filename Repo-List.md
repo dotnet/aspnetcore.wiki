@@ -6,7 +6,7 @@
 * **[DataProtection](https://github.com/aspnet/DataProtection)** - data protection APIs
 * **[DependencyInjection](https://github.com/aspnet/DependencyInjection)** - contains the common DI abstractions that ASP.NET and EF vNext use, as well as adapters for some IoC containers
 * **[FileSystem](https://github.com/aspnet/FileSystem)** - abstraction of file system APIs
-* **[homebrew-k](https://github.com/aspnet/homebrew-k)**
+* **[homebrew-k](https://github.com/aspnet/homebrew-k)** - Homebrew formulae for installing ASP.NET vNext in OS X.
 * **[KRuntime](https://github.com/aspnet/KRuntime)** - the code required to bootstrap and run an ASP.NET vNext application, including the compilation system, SDK tools, and the native CLR hosts
 * **[kvm](https://github.com/aspnet/kvm)** - the K Version Manager, a set of command line utilities to update and configure which runtime (KRE) to use
 * **[Logging](https://github.com/aspnet/Logging)** - common logging abstractions for ASP.NET vNext
@@ -20,7 +20,7 @@
 ## Infrastructure
 * **[Coherence](https://github.com/aspnet/Coherence)** - a build that verifies that all the packages form a consistent graph
 * **[Entropy](https://github.com/aspnet/Entropy)** - a chaotic experimental playground for new features and ideas - check here for small and simple samples for individual features
-* **[Home](https://github.com/aspnet/Home)** - [citation available](http://en.wiktionary.org/wiki/home)
+* **[Home](https://github.com/aspnet/Home)** - <sup>[citation available](http://en.wiktionary.org/wiki/home)</sup>
 * **[Testing](https://github.com/aspnet/Testing)** - testing infrastructure, including support for xUnit.net and StyleCop
 * **[Universe](https://github.com/aspnet/Universe)** - repo for building the entire ASP.NET and Entity Framework stack
 * **[xunit](https://github.com/aspnet/xunit)** - fork of xUnit.net to support ASP.NET vNext applications
@@ -52,5 +52,5 @@
 * **[KestrelHttpServer](https://github.com/aspnet/KestrelHttpServer)** - a development web server for ASP.NET vNext based on [libuv](https://github.com/joyent/libuv).
 * **[Security](https://github.com/aspnet/Security)** - middleware for security and authorization of web apps
 * **[StaticFiles](https://github.com/aspnet/StaticFiles)** - middleware for handling requests for file system resources including files and directories
-* **[WebSocketAbstractions](https://github.com/aspnet/WebSocketAbstractions)**
+* **[WebSocketAbstractions](https://github.com/aspnet/WebSocketAbstractions)** - base classes and core types for WebSockets
 * **[WebSockets](https://github.com/aspnet/WebSockets)** - implementation of the WebSocket protocol, along with client and server integration components
