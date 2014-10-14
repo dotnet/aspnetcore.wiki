@@ -26,6 +26,7 @@
 * **[xunit](https://github.com/aspnet/xunit)** - fork of xUnit.net to support ASP.NET vNext applications
 
 ## MVC / Web API / Razor
+* **[jquery-validation-unobtrusive](https://github.com/aspnet/jquery-validation-unobtrusive)** - add-on to jQuery Validation to enable unobtrusive validation options in `data-*` attributes
 * **[Mvc](https://github.com/aspnet/Mvc)** - model view controller framework for building dynamic web sites with clean separation of concerns, including the merged MVC, Web API, and Web Pages w/ Razor
 * **[Razor](https://github.com/aspnet/Razor)** - parser and code generator for CSHTML files used in view pages for MVC web apps
 * **[Routing](https://github.com/aspnet/Routing)** - middleware for routing requests to application logic
