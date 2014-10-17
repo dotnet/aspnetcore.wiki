@@ -53,7 +53,7 @@ Configurations are named groups of compilation settings. There are 2 defaults bu
 ```
 
 ##Frameworks
-Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (net45) or Core CLR (k10). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
+Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (aspnet50) or Core CLR (aspnetcore50). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
 ```JSON
 {
   "frameworks": {
