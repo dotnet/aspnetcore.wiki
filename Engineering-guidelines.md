@@ -1,8 +1,6 @@
 Engineering guidelines
 ======================
 
-Contents
-
 * [Basics](#basics)
 * [Source code management](#source-code-management)
 * [Coding guidelines](#coding-guidelines)
@@ -185,7 +183,7 @@ To have a sample project reference a project in `src` you'll need a `global.json
 :grey_exclamation: The *content* of the code that we write.
 
 
-### Coding style guidelines – general
+### Coding style guidelines â€“ general
 
 The most general guideline is that we use all the VS default settings in terms of code formatting, except that we put `System` namespaces before other namespaces (this used to be the default in VS, but it changed in a more recent version of VS).
 
@@ -393,7 +391,7 @@ Assert.Equal(
 
 #### Use xUnit.net's plethora of built-in assertions
 
-xUnit.net includes many kinds of assertions – please use the most appropriate one for your test. This will make the tests a lot more readable and also allow the test runner report the best possible errors (whether it's local or the CI machine). For example, these are bad:
+xUnit.net includes many kinds of assertions â€“ please use the most appropriate one for your test. This will make the tests a lot more readable and also allow the test runner report the best possible errors (whether it's local or the CI machine). For example, these are bad:
 
 ```c#
 Assert.Equal(true, someBool);
