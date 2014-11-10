@@ -1,6 +1,15 @@
 Engineering guidelines
 ======================
 
+Contents
+
+* [Basics](#basics)
+* [Source code management](#source-code-management)
+* [Coding guidelines](#coding-guidelines)
+* [Product planning and issue tracking](#product-planning-and-issue-tracking)
+* [Tips and tricks](#tips-and-tricks)
+
+
 ## Basics
 
 ### Copyright header and license notice
@@ -15,6 +24,8 @@ All source code files (mostly `src/**/*.cs` and `test/**/*.cs`) require this exa
 It is ok to skip it on generated files, such as `*.designer.cs`.
 
 Every repo also needs the Apache 2.0 License in a file called LICENSE.txt in the root of the repo. Please use only identical copies to what we have in other repos.
+
+(There are some exceptions to this, but they need to be approved by @eilon.)
 
 
 ### External dependencies
@@ -132,7 +143,7 @@ Desktop:
 CoreCLR:
 
 ```c#
-#ifdef K10
+#ifdef ASPNETCORE50
 ```
 
 
@@ -177,6 +188,11 @@ To have a sample project reference a project in `src` you'll need a `global.json
 ### Coding style guidelines – general
 
 The most general guideline is that we use all the VS default settings in terms of code formatting, except that we put `System` namespaces before other namespaces (this used to be the default in VS, but it changed in a more recent version of VS).
+
+1. Use four spaces of indentation (no tabs)
+2. Use `_camelCase` for private members
+3. Avoid `this.` unless absolutely necessary
+4. Always specify member visiblity, even if it's the default (i.e. `private string _foo;` not `string _foo;`)
 
 
 ### Usage of the var keyword
