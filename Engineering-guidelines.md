@@ -202,7 +202,7 @@ var fruit = "Lychee";
 var fruits = new List<Fruit>();
 var flavor = fruit.GetFlavor();
 string fruit = null; // can't use "var" because the type isn't known (though you could do (string)null, don't!)
-constr string expectedName = "name"; // can't use "var" with const
+const string expectedName = "name"; // can't use "var" with const
 ```
 
 The following are incorrect:
@@ -473,7 +473,7 @@ If you're making lots of changes to projects that have a cross-repo dependency y
 
 ```json
 {
-    "sources": ["src", "..\\DependencyInjection\\src"]
+    "sources": ["src", "../DependencyInjection/src"]
 }
 ```
 
