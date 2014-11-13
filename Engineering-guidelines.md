@@ -224,6 +224,8 @@ public string TrimString(string s) {
         ? null
         : s.Trim();
 }
+
+var intTypeName = nameof(Int32); // can't use C# type keywords with nameof
 ```
 
 The following are incorrect:
