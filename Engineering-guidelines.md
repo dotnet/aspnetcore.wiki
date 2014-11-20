@@ -304,6 +304,13 @@ The person writing the code will write the doc comments. Public APIs only. No ne
 Note: Public means callable by a customer, so it includes protected APIs. However, some public APIs might still be "for internal use only" but need to be public for technical reasons. We will still have doc comments for these APIs but they will be documented as appropriate.
 
 
+### Assertions
+
+Use `Debug.Assert()` to assert a condition in the code. Do not use Code Contracts (e.g. `Contract.Assert`).
+
+Please note that assertions are only for our own internal debugging purposes. They do not end up in the released code, so to alert a developer of a condition use an exception.
+
+
 ### Unit tests and functional tests
 
 
