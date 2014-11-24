@@ -80,7 +80,7 @@ The sources section defines which source should be compiled.
 {
     "code": "*.cs",
     "exclude": "buggy/**/*.cs",
-    "pack-exclude: "something/**/*.*",
+    "packExclude: "something/**/*.*",
     "resources": "embed/**/*.*"
 }
 ```
@@ -190,7 +190,7 @@ Metadata about your project.
   "code": ["**/*.cs", "/Shared/*.cs"],
   "frameworks": {
     "aspnet50": {
-      "dependencies": {
+      "frameworkAssemblies": {
         "System.Runtime": "",
         "System.Collections": ""
       }
