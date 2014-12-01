@@ -292,7 +292,7 @@ The null checking code will be code-gen'ed at compile time into the method body.
 #### Argument null checking in interface member definitions and abstract/virtual methods
 
 If an interface member or abstract/virtual member contractually disallows nulls in its parameters, annotate them with `[NotNull]`.
-The implementing method does *not* need the annotations - the code-gen will automatically emit the null checking code on the implementating method.
+The implementing method does *not* need the annotations - the code-gen will automatically emit the null checking code on the implementing method.
 
 
 #### Argument null checking in chained constructors/methods
