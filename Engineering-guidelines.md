@@ -250,6 +250,72 @@ If two runtime assemblies need to share common helpers then we will use a "share
 If two runtime assemblies need to call each other's APIs, the APIs must be public. If we need it, it is likely that our customers need it.
 
 
+### Argument null checking
+
+Null checking is required for parameters that cannot be null (big surprise!). To add null checking to your code, declare this attribute in your assembly in any namespace (use the JetBrains namespace to have ReSharper work):
+
+```c#
+using System;
+
+namespace JetBrains.Annotations
+{
+    [AttributeUsage(
+        AttributeTargets.Method | AttributeTargets.Parameter |
+        AttributeTargets.Property | AttributeTargets.Delegate |
+        AttributeTargets.Field, AllowMultiple = false, Inherited = true)]
+    internal sealed class NotNullAttribute : Attribute
+    {
+    }
+}
+```
+
+And then annotate parameters of methods or property setters:
+
+```c#
+public void GetBanana([NotNull] string variety)
+{
+    // do not do explicit null check in the method body!
+    ...
+}
+
+public string Variety
+{
+    get;
+    [param: NotNull]
+    set;
+}
+```
+
+The null checking code will be code-gened at compile time into the method body.
+
+
+#### Argument null checking in interface member definitions and abstract/virtual methods
+
+If an interface member or abstract/virtual member contractually disallows nulls in its parameters, annotate them with `[NotNull]`.
+The implementing method does *not* need the annotations - the code-gen will automatically emit the null checking code on the implementating method.
+
+
+#### Argument null checking in chained constructors/methods
+
+Null checks should be used on any public entry point where null is not allowed. This ensures the contract of not-nullable is seen by all callers.
+
+```c#
+public class Banana
+{
+    // Even though all this ctor does is chain the next ctor, it still must have NotNull annotations
+    public Banana([NotNull] string name, [NotNull] string variety)
+        : this(name, variety, string.Empty)
+    {
+    }
+
+    public Banana([NotNull] string name, [NotNull] string variety, [NotNull] string color)
+    {
+        ...
+    }
+}
+```
+
+
 ### Async method patterns
 
 By default all async methods must have the `Async` suffix. There are some exceptional circumstances where a method name from a previous framework will be grandfathered in.
