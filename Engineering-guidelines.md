@@ -286,7 +286,7 @@ public string Variety
 }
 ```
 
-The null checking code will be code-gened at compile time into the method body.
+The null checking code will be code-gen'ed at compile time into the method body.
 
 
 #### Argument null checking in interface member definitions and abstract/virtual methods
