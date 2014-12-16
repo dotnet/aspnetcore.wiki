@@ -72,7 +72,7 @@ To create a new repo in the https://github.com/aspnet/ org, contact @eilon.
 
 ### Universe repo
 
-The https://github.com/aspnet/Universe/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API.
+The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API.
 
 
 ### Branch strategy
