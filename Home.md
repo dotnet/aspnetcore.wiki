@@ -15,7 +15,7 @@ This new stack will consist of:
 
 The KRuntime is an SDK containing all of the bits needed to build and run an application. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
 
-The KRuntime contains some commands, such as k.cmd that allows you to do ```k build```, and the default loaders and other pieces required to compile and run your app. You can see more of the structure and components of the KRuntime [here](KRuntime-structure).
+The KRuntime contains some commands, such as kpm.cmd that allows you to do ```kpm build```, and the default loaders and other pieces required to compile and run your app. You can see more of the structure and components of the KRuntime [here](KRuntime-structure).
 
 ##Defining a project
 
