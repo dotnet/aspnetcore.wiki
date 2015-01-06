@@ -90,7 +90,7 @@ This also supports an array of sources:
 {
     "code": ["*.cs"],
     "exclude": ["buggy/**/*.cs", "foo/**/*.*"],
-    "pack-exclude: ["something/**/*.*"],
+    "pack-exclude": ["something/**/*.*"],
     "resources": ["embed/**/*.*"]
 }
 ```
