@@ -80,7 +80,7 @@ The https://github.com/aspnet/Universe repo is the "one repo to rule them all." 
 In general:
 
 * `master` has the code for the latest release on NuGet.org (e.g. alpha, beta, RC, RTM)
-* `dev` has the code that is being worked on but not yet released
+* `dev` has the code that is being worked on but not yet released. This is the branch into which devs normally submit pull requests and merge changes into.
 * `release` has the code that is being staged and stabilized for an upcoming release
 
 Shortly before a release, the `release` branches are created from `dev`, and stabilization work happens there. Post-release work continus in the `dev` branch. Once the release takes place, the code is pushed from `release` to `master`.
