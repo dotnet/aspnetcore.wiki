@@ -10,13 +10,13 @@ This is the version of the KRE that VS will use when opening a solution. When us
     }
 }
 ```
-version can be a version or alias
-runtime optionally specifies coreclr, clr, mono
-architecture optionally specifies x32/x64
+- version can be a version or alias
+- runtime optionally specifies coreclr, clr, mono
+- architecture optionally specifies x32/x64
 
 We considered having this setting in the project.json but decided against it. If we did this then it would be possible to have different versions of the sdk in each project, which would significantly complicate VS logic if it even made sense at all.
 
-If the entry is missing from the global.json then we assumes the following:
+If the entry is missing from the global.json then we assume the following:
 
 ```json
 {
@@ -26,20 +26,20 @@ If the entry is missing from the global.json then we assumes the following:
 }
 ```
 
-Note: VS will always give you default.txt with the version of the KRE that comes with the Web Tools Extension.
+__Note__: VS will always give you default.txt with the version of the KRE that comes with the Web Tools Extension.
 
 # Min SDK Version
 
 Minimum version of the SDK that this project should run with. The intent here would be to warn if the version of the runtime that is running the app is lower than the version specified.
 
-Open items:
-	Should it throw and have a switch to override instead of warning? Risk is that warnings are ignored
-	Would tooling put this into the project.json all the time?
-	Does it go in the NuSpec for packages and get verified when installing packages?
+__Open items__:
+- Should it throw and have a switch to override instead of warning? Risk is that warnings are ignored
+- Would tooling put this into the project.json all the time?
+- Does it go in the NuSpec for packages and get verified when installing packages?
 
 # Lock File
 
-after restore we would write out a project.lock.json that the runtime takes advantage off to shortcut finding packages. It would contain the entire closure of packages, flattened. It is the super set of dependencies, all dependencies all frameworks.
+After restore we would write out a project.lock.json that the runtime takes advantage off to shortcut finding packages. It would contain the entire closure of packages, flattened. It is the super set of dependencies, all dependencies all frameworks.
 
 ```json
 {
@@ -61,10 +61,10 @@ Restore will always generate a lock file.
 
 Feature of VS is to not run restore if dependencies are resolved, if you run a different app to populate the cache and then open this one it's difficult to determine if restore should run or not. The case when there might be a better match.
 
-Open Items:
-	Does the runtime require a lock file to run? If restore generates it then it should be there all the time.
-	Should we have a paired down dev-mode version with less information?
-	How should tooling handle locked state?
+__Open Items__:
+- Does the runtime require a lock file to run? If restore generates it then it should be there all the time.
+- Should we have a paired down dev-mode version with less information?
+- How should tooling handle locked state?
 
 
 # FileSystem Name Change
@@ -83,25 +83,25 @@ The abstraction is general enough that it could be implemented by other things t
 
 Some of the names we threw out in the meeting:
 
-FileStash
-FileStorageView
-FileProvider *
-GenericReadOnlyRootedFileProvider
-FileSource
-ReadOnlyFileSystem
-ContentSource
-ContentFileSystem
-ResourceFileSystem
-AssetFileSystem
+- FileStash
+- FileStorageView
+- FileProvider *
+- GenericReadOnlyRootedFileProvider
+- FileSource
+- ReadOnlyFileSystem
+- ContentSource
+- ContentFileSystem
+- ResourceFileSystem
+- AssetFileSystem
 
 We decided to go with FileProvider, so that types and namespspaces would look like this:
 
-Microsoft.AspNet.FileProviders
+- Microsoft.AspNet.FileProviders
 
-Microsoft.AspNet.FileProviders.IFileProvider
-Microsoft.AspNet.FileProviders.PhysicalFileProvider
-Microsoft.AspNet.FileProviders.EmbeddedFileProvider
-Microsoft.AspNet.FileProviders.CombinedFileProvider (union file system)
+- Microsoft.AspNet.FileProviders.IFileProvider
+- Microsoft.AspNet.FileProviders.PhysicalFileProvider
+- Microsoft.AspNet.FileProviders.EmbeddedFileProvider
+- Microsoft.AspNet.FileProviders.CombinedFileProvider (union file system)
 
 # Runtime install locations
 
