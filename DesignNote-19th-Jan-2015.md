@@ -1,5 +1,5 @@
 # global.json SDK Version
-This is the version of the KRE that VS will use when opening a solution. When use the version of the kre from the default alias
+This is the version of the KRE that VS will use when opening a solution. 
 
 ``` json
 {
