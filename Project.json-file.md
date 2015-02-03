@@ -172,6 +172,19 @@ Metadata about your project.
 }
 ```
 
+##Bin syntax (wrapping a dll)
+You can create an project that, instead of compiling, references an already compiled dll and generates a package containing that dll. To do this you use syntax like this:
+```JSON
+{
+"frameworks" : {
+  "aspnet50" : {
+      "bin" : { "assembly":"<path to dll>", "pdb" :"<path to pdb if needed>" }
+   }
+}
+}
+```
+It is this feature that `kpm wrap` leverages when wrapping csproj files.
+
 ##Example project.json from one of the EF projects
 
 ```JSON
