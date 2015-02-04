@@ -13,8 +13,7 @@ Simply deploy to the file system using Visual Studio “14” publish. See detai
 * If your app has connection strings, create SQL database(s) linked with the above created website. In the 'Configure' section of the application, provide the names for the connection strings as present in the config file of the web application. These will override the one shipped with the application and the subsequent data is stored in the linked databases.
 * If your app has any general settings, create app settings from the portal with the same name. Value of this will override the one in your local config. 
 * Connect to the website FTP folder using any FTP client.
-* Copy the contents in the &lt;output folder&gt; folder under site/wwwroot of the website.
-* In the portal, we need to configure the website root to be site/wwwroot/&lt;app name&gt;. This can be done in the 'Configure' page in the bottom section. Make the above change in the site root.
+* Copy the contents in the &lt;output folder&gt; to site folder of the website. With this copy operation, You are overwriting the original site/wwwroot folder with the one in &lt;output folder&gt; and adding a new folder site/approot.
 * Browse to website root to see if you can access the Home page. 
 
 **Note:** If you are deploying to any other server the same instructions as above should work as long as you have .Net 4.5.1 installed.
