@@ -18,7 +18,7 @@ When servicing a NuGet package the index file will contain the following informa
 
 For example:
 
-`nuget|Microsoft.AspNet.Http|1.0.0|lib/aspnetcore50/Microsoft.AspNet.Http.dll=/packages/Microsoft.AspNet.Http/1.0.1/lib/aspnetcore50/Microsoft.AspNet.Http.dll`
+`nuget|Microsoft.AspNet.Http|1.0.0|lib/aspnetcore50/Microsoft.AspNet.Http.dll=/packages/Microsoft.AspNet.Http/1.0.0/lib/aspnetcore50/Microsoft.AspNet.Http.dll`
 
 ## Mechanism 
 
@@ -36,7 +36,7 @@ The other part of servicing is servicing the KRE itself. When a patch to a parti
 
 For example:
 
-`kre|clr-win-x64|1.0.0=/runtimes/kre-clr-win-x64-1.0.1/`
+`kre|clr-win-x64|1.0.0=/runtimes/kre-clr-win-x64-1.0.0/`
 
 ## Mechanism
 
