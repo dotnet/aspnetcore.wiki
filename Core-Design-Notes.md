@@ -4,5 +4,6 @@ These notes do not necessarily represent the current plan of record. They are an
 
 * [Native Module Bootstrapping](https://github.com/aspnet/Home/wiki/DesignNote-Native-Module-Bootstrapping)
 * [Package Signing](https://github.com/aspnet/Home/wiki/DesignNote-Package-Signing)
+* [Global.json SDK Version, Min SDK Version, Lock File, File System Changes, `kpm Install -g`](https://github.com/aspnet/Home/wiki/DesignNote-19th-Jan-2015)
 
 
