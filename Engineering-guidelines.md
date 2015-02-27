@@ -503,6 +503,23 @@ By default all unit test assemblies should run in parallel mode, which is the de
 For functional tests it is reasonable to disable parallel tests.
 
 
+### Use only complete words or common/standard abbreviations in public APIs
+
+Public namespaces, type names, member names, and parameter names must use complete words or common/standard abbreviations.
+
+These are correct:
+```c#
+public void AddReference(AssemblyReference reference);
+public EcmaScriptObject SomeObject { get; }
+```
+
+These are incorrect:
+```c#
+public void AddRef(AssemblyReference ref);
+public EcmaScriptObject SomeObj { get; }
+```
+
+
 ## Product planning and issue tracking
 
 :grey_exclamation: How we track what work there is to do.
