@@ -75,24 +75,92 @@ Target frameworks that will be built, and dependencies that are specific to the 
 }
 ```
 ##Sources
-The sources section defines which source should be compiled.
+The sources section defines what files should be included and compiled.
 ```JSON
 {
-    "code": "*.cs",
+    "compile": "*.cs",
     "exclude": "buggy/**/*.cs",
-    "packExclude: "something/**/*.*",
-    "resources": "embed/**/*.*"
+    "bundleExclude": "something/**/*.*",
+    "resource": "embed/**/*.*"
 }
 ```
 
 This also supports an array of sources:
 ```JSON
 {
-    "code": ["*.cs"],
+    "compile": ["*.cs"],
     "exclude": ["buggy/**/*.cs", "foo/**/*.*"],
-    "pack-exclude": ["something/**/*.*"],
-    "resources": ["embed/**/*.*"]
+    "bundleExclude": ["something/**/*.*"],
+    "resource": ["embed/**/*.*"]
 }
+```
+
+###List of supported properties for sources:
+
+| name              	| default value                      	| remark                          	|
+|-------------------	|------------------------------------	|---------------------------------	|
+| compile           	|                                    	|                                 	|
+| compileExclude    	|                                    	|                                 	|
+| compileFiles      	|                                    	| Wildcard is not allowed                                	|
+| compileBuiltIn    	| `**/*.cs`                            	| Concatenated to compile         	|
+| code              	| `**/*.cs`                            	| Deprecated, replaced by compile 	|
+| content           	| `**/*`                               	|                                 	|
+| contentExclude    	|                                    	|                                 	|
+| contentFiles      	|                                    	| Wildcard is not allowed                                	|
+| files             	| `**/*`                               	| Deprecated, replaced by content 	|
+| preprocess        	| `compiler/preprocess/**/*.cs`        	|                                 	|
+| preprocessExclude 	|                                    	|                                 	|
+| preprocessFiles   	|                                    	| Wildcard is not allowed                                	|
+| resource          	| `compiler/preprocess/resrouces/**/*` 	|                                 	|
+| resourceExclude   	|                                    	|                                 	|
+| resourceFiles     	|                                    	| Wildecard is not allowed                                	|
+| resources         	| `compiler/preprocess/resrouces/**/*` 	| Deprecated, replaced by content 	|
+| shared            	| `compiler/shared/**/*.cs`            	|                                 	|
+| sharedExclude     	|                                    	|                                 	|
+| sharedFiles       	|                                    	| Wildecard is not allowed                                	|
+| bundleExclude     	| `bin/**;obj/**;**/.*/**`           	|                                 	|
+| exclude           	|                                    	|                                 	|
+| excludeBuiltIn    	| `bin/**;obj/**;*.kproj`              	|                                 	|
+
+###Rules
+
+The sequence of searching one type of files are (take _compile_ files as example):
+
+1. Using including patterns (_compile_ and _compileBuiltIn_), excluding patterns (_compileExclude_, _exclude_, _excludeBuiltIn_) to glob the files using [Microsoft.Framework.FileSystemGlobbing](https://github.com/aspnet/FileSystem/tree/dev/src/Microsoft.Framework.FileSystemGlobbing).
+1. Excluding other types of files (for _compile_, _shared_ and _preprocess_ files are excluded).
+1. Adding individually specified files (_compileFiles_) 
+
+Here's the overall rules
+
+```
+CompileList =
+  +Glob( +compile +compileBuiltIn -compileExclude -exclude -excludeBuiltIn) 
+  -SharedList
+  -PreprocessList
+  +Literal( +compileFiles )
+ 
+PreprocessList =
+  +Glob( +preprocess -preprocessExclude -exclude -excludeBuiltIn) 
+  +Literal( +preprocessFiles )
+ 
+SharedList =
+  +Glob( +shared -sharedExclude -exclude -excludeBuiltIn) 
+  +Literal( +sharedFiles )
+ 
+ResourceList =
+  +Glob( +resource -resourceExclude -exclude -excludeBuiltIn) 
+  +Literal( +resourceFiles )
+ 
+ContentList =
+  +Glob( +content -contentExclude -exclude -excludeBuiltIn) 
+  -CompileList
+  -PreprocessList
+  -SharedList
+  -ResourcesList
+  +Literal( +contentFiles )
+ 
+BundleExcludeList =
+  +Glob ( +bundleExclude )
 ```
 
 #WebRoot
