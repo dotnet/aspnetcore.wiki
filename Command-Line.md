@@ -2,7 +2,7 @@ One of the goals of our current development efforts is to create a great command
 
 ###K command
 
-The K command is your entry point to the runtime. To run an application you can use ```K run``` to build you can use ```K build```, and all other commands that are about taking your application and running it. If you use ```kvm install``` or ```kvm upgrade``` then a K.cmd is on your path and you can use it wherever you need to.
+The k command is your entry point to the runtime. To run an application you can use ```k run``` to build you can use ```kpm build```, and all other commands that are about taking your application and running it. If you use ```kvm install``` or ```kvm upgrade``` then a k.cmd is on your path and you can use it wherever you need to.
 
 ###[KVM - K Version Manager](https://github.com/aspnet/Home/wiki/Version-Manager)
 
