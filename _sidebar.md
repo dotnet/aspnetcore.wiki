@@ -8,6 +8,7 @@
    * [[Assembly Neutral Interfaces]]
    * [[Dependency Resolution]]
    * [[Core Design Notes]]
+   * [[Lock-file:-project.lock.json]]
 * Frameworks
    * MVC
    * SignalR
