@@ -1,6 +1,6 @@
 What is project.lock.json?
 
-Think of it as a packages folder per project. In NuGet today, you get a solution level packages folder. That tells the project (via hint paths) what set of packages it can use for compilation and running. The project.lock.json file is morally the same thing, it's a "per project packages folder", since we don't copy anything local in Project K, it's a way to scope the list of packages in %userprofile%\.dnx\packages so that projects don't just run based on the global set of packages, but the ones that are relevant to that project.
+Think of it as a packages folder per project. In NuGet today, you get a solution level packages folder. That tells the project (via hint paths) what set of packages it can use for compilation and running. The project.lock.json file is effectively the same thing, it's a "per project packages folder", since we don't copy anything local in Project K, it's a way to scope the list of packages in %userprofile%\.dnx\packages so that projects don't just run based on the global set of packages, but the ones that are relevant to that project.
 
 On top of that, it also stores the list of files and relevant content for compilation and runtime (we're working on this) so that the runtime only has to read a single file instead of N nuspec files. This actually cut the startup time in 1/2 on azure websites.
 
