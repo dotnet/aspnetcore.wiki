@@ -8,7 +8,7 @@
    * [[Assembly Neutral Interfaces]]
    * [[Dependency Resolution]]
    * [[Core Design Notes]]
-   * [[Lock-file:-project.lock.json]]
+   * [Lock-file: project.lock.json](https://github.com/aspnet/Home/wiki/Lock-file:-project.lock.json)
 * Frameworks
    * MVC
    * SignalR
