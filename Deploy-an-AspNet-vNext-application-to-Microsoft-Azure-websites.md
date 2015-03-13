@@ -5,7 +5,7 @@ Simply deploy to the file system using Visual Studio “14” publish. See detai
 * The command 'kpm' is used to pack the project along with the runtime to be deployed on the server.
 * On the command line navigate to web application root, the folder with project.json.
 * Run 'kpm bundle--out &lt;output folder&gt; --runtime &lt;the alias/name of the runtime you want to run against&gt;. Example 'kpm bundle --out C:\temp --runtime dnx-clr-win-x86.1.0.0-beta3'.
-* The runtime should be the alias of the one you want to run against in Azure. Make sure this is the one that is in the k.ini file. It can be different from the one currently in the path but should be installed on the machine.
+* The runtime should be the alias of the one you want to run against in Azure. Make sure this is the one that is in the web.config file. It can be different from the one currently in the path but should be installed on the machine.
 
 # Deploy to Azure
 * In the Azure portal create a new website
