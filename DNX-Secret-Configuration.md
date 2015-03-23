@@ -52,9 +52,9 @@ Before this point we haven't talked about where the values are actually stored, 
 
 But for those that are curious the values are stored in a json configuration file in your users profile. Specifically
 
-* Windows: `%APPDATA%\Microsoft\UserSecrets\<applicationId>\serets.json`
-* Linux: `~/Home/.Microsoft/UserSecrets/<applicationId>\secrets.json`
-* Mac: `~/Home/.Microsoft/UserSecrets/<applicationId>\secrets.json`
+* Windows: `%APPDATA%\microsoft\UserSecrets\<applicationId>\secrets.json`
+* Linux: `~/.microsoft/usersecrets/<applicationId>\secrets.json`
+* Mac: `~/.microsoft/usersecrets/<applicationId>\secrets.json`
 
 The applicationId comes from your project.json, and can be whatever you like but should be unique to your application unless you have a specific reason for it not to be.
 
