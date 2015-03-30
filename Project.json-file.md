@@ -111,10 +111,10 @@ This also supports an array of sources:
 | preprocess        	| `compiler/preprocess/**/*.cs`        	|                                 	|
 | preprocessExclude 	|                                    	|                                 	|
 | preprocessFiles   	|                                    	| Wildcard is not allowed                                	|
-| resource          	| `compiler/preprocess/resrouces/**/*` 	|                                 	|
+| resource          	| `compiler/preprocess/resources/**/*` 	|                                 	|
 | resourceExclude   	|                                    	|                                 	|
 | resourceFiles     	|                                    	| Wildecard is not allowed                                	|
-| resources         	| `compiler/preprocess/resrouces/**/*` 	| Deprecated, replaced by content 	|
+| resources         	| `compiler/preprocess/resources/**/*` 	| Deprecated, replaced by content 	|
 | shared            	| `compiler/shared/**/*.cs`            	|                                 	|
 | sharedExclude     	|                                    	|                                 	|
 | sharedFiles       	|                                    	| Wildecard is not allowed                                	|
