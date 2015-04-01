@@ -24,14 +24,27 @@ The second feature that the configuration system provides is a user secrets conf
 
 Global tools are DNX console applications (in a NuGet package) that are installed globally and runnable from your command line. If you are using Visual Studio then the tool should already be installed for you, if not then run:
 
-`dnu tools install Microsoft.Framework.Configuration.UserSecrete.Tool`
+`dnu commands install SecretManager`
 
 Once you have that you should be able to run `user-secret -h` and see output similar to:
 
 ```
-<insert output here>
+Usage: user-secret [options] [command]
+
+Options:
+  -?|-h|--help  Show help information
+  -v|--verbose  Verbose output
+
+Commands:
+  set     Sets the user secret to the specified value
+  help    Show help information
+  remove  Removes the specified user secret
+  list    Lists all the application secrets
+  clear   Deletes all the application secrets
+
+Use "user-secret help [command]" for more information about a command.
 ```
-The tool operates on project specific configuration settings that are stored for your user account. So you must either be in a directory with a project.json or you must provide the `--project` switch which is a path to a project.json. The tool will then lookup the value of the `<SuperSecretStuffId>`.
+The tool operates on project specific configuration settings that are stored for your user account. So you must either be in a directory with a project.json or you must provide the `--project` switch which is a path to a project.json. The tool will then lookup the value of the `<SuperSecretStuffId>` using the value of `userSecretsId` in your project.json.
 
 ##Configuration source
 
