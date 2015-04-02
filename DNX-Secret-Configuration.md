@@ -57,7 +57,7 @@ configuration.AddUserSecrets();
 configuration.AddEnvironmentVariables();
 ```
 
-This adds any user secrets you have to the configuration object so that you can retrieve and use them with the normal configuration APIs.
+This adds any user secrets you have to the configuration object so that you can retrieve and use them with the normal configuration APIs. Note: The order of the configuration.Add* functions defines the precedence of the values you get from configuration. In the above example Environment Variables overwrite any User Secrets or Json File values.
 
 #How it works
 
