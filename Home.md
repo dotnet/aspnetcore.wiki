@@ -11,27 +11,27 @@ This new stack will consist of:
 
 #Runtime
 
-##What is the KRuntime?
+##What is the .NET Execution environment (DNX)?
 
-The KRuntime is an SDK containing all of the bits needed to build and run an application. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
+The DNX is an SDK containing all of the bits needed to build and run an application, including the CLR in the case of Core CLR. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
 
-The KRuntime contains some commands, such as kpm.cmd that allows you to do ```kpm build```, and the default loaders and other pieces required to compile and run your app. You can see more of the structure and components of the KRuntime [here](KRuntime-structure).
+The DNX contains some utilities, such as `dnu` to do building and packaging of your application, as well as hosts that can boot a CLR and provide an environment for your code to run in. You can see the structure and components of the DNX [here](KRuntime-structure).
 
 ##Defining a project
 
-Projects on the new stack are a little different to what you used to have. When working on the new stack the main project definition happens in a [project.json](Project.json-file) file. This file is designed to be human readable and contain all information required for the **runtime** to run your application. This includes the metadata about your project like the name, version, etc as well as the list of dependencies, commands that can be run, and some other information. It doubles as a nuspec and packages.config.
+When working on the new stack the main project definition happens in a [project.json](Project.json-file) file. This file is designed to be human readable and contain all information required for the **runtime** to run your application. This includes the metadata about your project like the name, version, etc as well as the list of dependencies, commands that can be run, and some other information. It doubles as a nuspec and packages.config.
 
-What it doesn't include is anything from tooling, like VS settings, user specific settings, etc. The settings and information required by tools like Visual Studio are still stored in a project file, similar to the csproj files we have today, and not in the project.json files. There should be no duplication between the two files, and the project.json should be all relevant and specific to your application. 
+What it doesn't include is anything from tooling, like VS settings, user specific settings, etc. The settings and information required by Visual Studio are still stored in a project file, similar to the csproj files we have today, and not in the project.json files. There should be no duplication between the two files, and the project.json should be all relevant and specific to your application.
 
-If a directory has a file called project.json in it, then the runtime will assume that directory contains source that can be compiled and run. Some of the information in the project.json is worked out by convention, the directory name being the name of your app for example. So the minimum required to get source compiled by the runtime is a folder with a project.json file that contains valid json, which means empty curly braces. Of course, in practice, your application will not be able to do much without some dependencies.
+Much of the project.json file can be inferred by the runtime, such as using the name of the directory as the project name. The intent is to provide a file that has only useful information in it and maintains the ability to be read and understood so we want to keep the clutter to a minimum.
 
 ##Dependencies
 
 Dependencies are defined using only a name and version:
 ```JSON
 "dependencies": {
-  "Microsoft.AspNet.ConfigurationModel": "0.1-alpha-*",
-  "SomeProject": ""
+  "Microsoft.AspNet.ConfigurationModel": "0.1-beta4-*",
+  "SomeProject": "1.0.0"
 }
 ```
 There is a loader chain the runtime uses to determine what it needs to load when resolving a dependency. For example, one of the loaders will look for a NuGet package with the given name, another will look for a project that it can compile (another folder with a project.json), and another will find assemblies on disk.
@@ -43,8 +43,6 @@ One of the scenarios this allows is the ability to depend on a NuGet package, an
 ##Core CLR
 
 Part of this effort is a slimmed down .NET Framework optimized for server and cloud. What this means in practice is that you will depend on Core CLR, a small SxS capable CLR, as well as a number of NuGet packages with libraries you want to use. For example, none of the XML APIs are part of Core CLR. To use them you can add a dependency to one of the XML packages that has the functionality you need.
-
-We are still working on the experience of this. We want to provide as much pay-for-play as we can, allowing you to pick which pieces of the framework you need to use and nothing more. But there is also a desire to not make it impossible to find what I need to use. We are planning a layer of meta packages that would group commonly used packages together to make it easier to depend on a chunk of functionality.
 
 ## Build vs. Run
 
