@@ -1,5 +1,5 @@
 * Runtime
-   * [[KRuntime structure]]
+   * [[DNX structure]]
    * [[Project.json file]]
    * [Using the Command Line](https://github.com/aspnet/Home/wiki/Command-Line)
       * [[Version Manager]]
