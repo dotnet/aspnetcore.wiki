@@ -7,7 +7,7 @@
         * [Configuring dnu feed](https://github.com/aspnet/Home/wiki/Configuring-the-feed-used-by-dnu-to-restore-packages)
    * [[Dependency Resolution]]
    * [[Core Design Notes]]
-   * [Lock-file: project.lock.json](https://github.com/aspnet/Home/wiki/Lock-file:-project.lock.json)
+   * [Lock-file: project.lock.json](https://github.com/aspnet/Home/wiki/Lock-file)
 * Frameworks
    * MVC
    * SignalR
