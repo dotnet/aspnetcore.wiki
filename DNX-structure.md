@@ -8,7 +8,7 @@ There are a number of principles that have contributed to shaping the runtime:
 
 ##Layering
 
-[[/images/kruntime.png|alt=KRuntime layer diagram]]
+[[/images/kruntime.png|alt=DNX layer diagram]]
 
 ###Layer 0 : Native Process
 
