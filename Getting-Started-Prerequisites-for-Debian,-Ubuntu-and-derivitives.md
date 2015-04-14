@@ -1,11 +1,5 @@
 Tested on: Ubuntu 14.04, Mint 17.01
 
-#Docker
-
-There are instructions on how to use the ASP.NET [Docker](https://www.docker.com/) image here: http://blogs.msdn.com/b/webdev/archive/2015/01/14/running-asp-net-5-applications-in-linux-containers-with-docker.aspx
-
-The rest of this section deals with setting up a machine to run applications without the docker image.
-
 As with all other operating systems you need DNVM to get going with ASP.NEt 5. To get it you run curl to download a .sh file and then run it. However, getting a new Linux machine configured to be able to actually run an ASP.NET 5 application is more complicated.
 
 To setup our Linux machine we will:
@@ -14,6 +8,12 @@ To setup our Linux machine we will:
  * Get and compile libuv (Required for the Kestrel server. See below)
  * Get DNVM
  * Add sources to NuGet.config (For package restore)
+
+###Docker
+
+There are instructions on how to use the ASP.NET [Docker](https://www.docker.com/) image here: http://blogs.msdn.com/b/webdev/archive/2015/01/14/running-asp-net-5-applications-in-linux-containers-with-docker.aspx
+
+The rest of this section deals with setting up a machine to run applications without the docker image.
 
 ### Get Mono
 
