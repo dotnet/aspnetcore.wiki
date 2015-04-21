@@ -17,7 +17,13 @@ The rest of this section deals with setting up a machine to run applications wit
 
 ### Get Mono
 
-Mono is how .NET applications can run on platforms other than Windows, it is an ongoing effort to port the .NET framework to other platforms. In the process of developing ASP.NET 5 we worked with the Mono team to fix some bugs and add some features that we needed to run ASP.NET applications. Because these changes haven't yet made it into an official Mono release we will be grabbing a Mono nightly build.
+Mono is how .NET applications can run on platforms other than Windows, it is an ongoing effort to port the .NET framework to other platforms. In the process of developing ASP.NET 5 we worked with the Mono team to fix some bugs and add some features that we needed to run ASP.NET applications. Because these changes haven't yet made it into an official Mono release we will either grab a Mono nightly build or compile Mono from source.
+
+#### Option 1: CI build
+
+The Mono CI server builds packages for Linux distributions on each commit. To get them you install a particular snapshot and then run `mono-snapshot APP/VER` to change the current shell to use the provided snapshot. In these instructions we will grab the latest snapshot and set it to be the one to use.
+
+**NOTE: Mono snapshots do not persist outside the current shell, you need to run `mono-snapshot` each time you want to run the newer version of Mono. If this isn't what you want then look at compiling Mono from source. **
 
 To do this we need to add the Mono CI server to apt-get:
 
@@ -26,10 +32,8 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A1
 echo "deb http://jenkins.mono-project.com/repo/debian sid main" | sudo tee /etc/apt/sources.list.d/mono-jenkins.list
 sudo apt-get update
 sudo apt-get install mono-snapshot-latest
-mono-snapshot mono
+. mono-snapshot mono
 ```
-**NOTE:** You may already have Mono installed, in which case `sudo apt-get upgade` may be enough to get the latest updates.
-
 **NOTE:** Official Mono instructions that these steps come from are here: http://www.mono-project.com/docs/getting-started/install/linux/ci-packages/.
 
 **NOTE:** Mono on Linux before 3.12 by default didn’t trust any SSL certificates so you got errors when accessing HTTPS resources. This is not required anymore as 3.12 and later include a new tool that runs on package installation and syncs Mono’s certificate store with the system certificate store (on older versions you have to import Mozilla’s list of trusted certificates by running `mozroots --import --sync`. If you get exceptions during package restore this is the most likely reason.
@@ -41,10 +45,14 @@ mono-snapshot mono
 To build libuv you should do the following:
 
 ```
-curl -sSL https://github.com/libuv/libuv/archive/v1.4.2.tar.gz | tar zxfv - -C /usr/local/src
+sudo apt-get install automake libtool
+curl -sSL https://github.com/libuv/libuv/archive/v1.4.2.tar.gz | sudo tar zxfv - -C /usr/local/src
 cd /usr/local/src/libuv-1.4.2
-sh autogen.sh && ./configure && make && make install
-rm -rf /usr/local/src/libuv-1.4.2 && cd ~/
+sudo sh autogen.sh
+sudo ./configure
+sudo make 
+sudo make install
+sudo rm -rf /usr/local/src/libuv-1.4.2 && cd ~/
 sudo ldconfig
 ```
 
