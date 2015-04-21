@@ -50,6 +50,7 @@ cd mono
 make
 sudo make install
 cd .. && rm -rf Mono
+mozroots --import --sync
 ```
 
 See http://www.mono-project.com/docs/compiling-mono/linux/ for more details and some other build options.
