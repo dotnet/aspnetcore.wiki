@@ -25,7 +25,8 @@ To do this we need to add the Mono CI server to apt-get:
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
 echo "deb http://jenkins.mono-project.com/repo/debian sid main" | sudo tee /etc/apt/sources.list.d/mono-jenkins.list
 sudo apt-get update
-sudo apt-get install mono-complete
+sudo apt-get install mono-snapshot-latest
+mono-snapshot mono
 ```
 **NOTE:** You may already have Mono installed, in which case `sudo apt-get upgade` may be enough to get the latest updates.
 
