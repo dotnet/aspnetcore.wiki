@@ -3,7 +3,7 @@
    * [[Project.json file]]
    * [Using the Command Line](https://github.com/aspnet/Home/wiki/Command-Line)
       * [[Version Manager]]
-      * [DNX Utility (DNU)](https://github.com/aspnet/Home/wiki/Package-Manager)
+      * [DNX Utility (DNU)](https://github.com/aspnet/Home/wiki/DNX-utility)
         * [Configuring dnu feed](https://github.com/aspnet/Home/wiki/Configuring-the-feed-used-by-dnu-to-restore-packages)
    * [[Dependency Resolution]]
    * [[Core Design Notes]]
