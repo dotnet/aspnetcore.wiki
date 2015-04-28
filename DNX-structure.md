@@ -16,7 +16,8 @@ An example of this layer is DNX.exe included in the DNX package. DNX.exe would b
 
 ####DNX usage:
 
-dnx.exe **<path to project.json>** **<command to run>**
+`dnx.exe <path to project.json> <command to run>`
+
 e.g. `dnx . web` to run the web command of the project.json in the current directory.
 
 The above syntax is actually sugar for the following expanded parameters:
