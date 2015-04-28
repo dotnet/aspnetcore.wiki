@@ -15,7 +15,7 @@ This new stack will consist of:
 
 The DNX is an SDK containing all of the bits needed to build and run an application, including the CLR in the case of Core CLR. It can be bin deployed with your application and as such can be deployed SxS with other applications on the server.
 
-The DNX contains some utilities, such as `dnu` to do building and packaging of your application, as well as hosts that can boot a CLR and provide an environment for your code to run in. You can see the structure and components of the DNX [here](KRuntime-structure).
+The DNX contains some utilities, such as `dnu` to do building and packaging of your application, as well as hosts that can boot a CLR and provide an environment for your code to run in. You can see the structure and components of the DNX [here](DNX-structure).
 
 ##Defining a project
 
