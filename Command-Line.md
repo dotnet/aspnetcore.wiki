@@ -1,13 +1,13 @@
 One of the goals of our current development efforts is to create a great command line experience. Part of that are the following:
 
-###K command
+###DNX command
 
-The k command is your entry point to the runtime. To run an application you can use ```k run``` to build you can use ```kpm build```, and all other commands that are about taking your application and running it. If you use ```kvm install``` or ```kvm upgrade``` then a k.cmd is on your path and you can use it wherever you need to.
+The dnx command is your entry point to the runtime. To run an application you can use `dnx <path to project.json> <command to run>` to build you can use `dnu build`, and all other commands that are about taking your application and running it. If you use `dnvm install` or `dnvm upgrade` then a dnx is on your path and you can use it wherever you need to.
 
-###[KVM - K Version Manager](https://github.com/aspnet/Home/wiki/Version-Manager)
+###[DNVM - .NET Version Manager](https://github.com/aspnet/Home/wiki/Version-Manager)
 
-The version manager, KVM.cmd, is the command used to get the runtime and manage multiple versions of it being on the machine at the same time. With it you can upgrade to the latest version and switch between versions as required.
+The version manager, dnvm, is the command used to get the runtime and manage multiple versions of it being on the machine at the same time. With it you can upgrade to the latest version and switch between versions as required.
 
-###[KPM - K Package Manager](https://github.com/aspnet/Home/wiki/Package-Manager)
+###[DNU - DNX Utility](https://github.com/aspnet/Home/wiki/Package-Manager)
 
-The package manager, kpm, is the command to restore packages, install packages, pack your application for deployment, etc. Anything to do with using packages or packaging your application.
+DNU is the command that provides various utilitiest that you would use to interact with your application. It's main usage is to restore packages, install packages, packing your application for deployment, etc. Anything to do with using packages or packaging your application. But it also provides functionality such build. Build is used when packing your application as well. DNU consumes the same libraries as NuGet.exe, so it can do the same things that NuGet.exe would do in a non-dnx application type.
