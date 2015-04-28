@@ -37,13 +37,13 @@ Underneath the directory determined by the logic above we create/expect a direct
 ```
 └───packages
     ├───Microsoft.AspNet.FeatureModel
-    │   └───1.0.0-alpha3-10143
-    │       │   Microsoft.AspNet.FeatureModel.1.0.0-alpha3-10143.nupkg
-    │       │   Microsoft.AspNet.FeatureModel.1.0.0-alpha3-10143.nupkg.sha512
+    │   └───1.0.0-beta4
+    │       │   Microsoft.AspNet.FeatureModel.1.0.0-beta4.nupkg
+    │       │   Microsoft.AspNet.FeatureModel.1.0.0-beta4.nupkg.sha512
     │       │   Microsoft.AspNet.FeatureModel.nuspec
     │       │
     │       ├───lib
-    │       │   ├───K10
+    │       │   ├───dnxcore50
     │       │   │       Microsoft.AspNet.FeatureModel.dll
     │       │   │       Microsoft.AspNet.FeatureModel.xml
     │       │   │
@@ -53,13 +53,13 @@ Underneath the directory determined by the logic above we create/expect a direct
     │       │
     │       └───_rels
     ├───Microsoft.AspNet.FileSystems
-    │   └───1.0.0-alpha3-10122
-    │       │   Microsoft.AspNet.FileSystems.1.0.0-alpha3-10122.nupkg
-    │       │   Microsoft.AspNet.FileSystems.1.0.0-alpha3-10122.nupkg.sha512
+    │   └───1.0.0-beta4
+    │       │   Microsoft.AspNet.FileSystems.1.0.0-beta4.nupkg
+    │       │   Microsoft.AspNet.FileSystems.1.0.0-beta4.nupkg.sha512
     │       │   Microsoft.AspNet.FileSystems.nuspec
     │       │
     │       ├───lib
-    │       │   ├───K10
+    │       │   ├───dnxcore50
     │       │   │       Microsoft.AspNet.FileSystems.dll
     │       │   │       Microsoft.AspNet.FileSystems.xml
     │       │   │
