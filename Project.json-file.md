@@ -53,12 +53,12 @@ Configurations are named groups of compilation settings. There are 2 defaults bu
 ```
 
 ##Frameworks
-Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (aspnet50) or Core CLR (aspnetcore50). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
+Target frameworks that will be built, and dependencies that are specific to the configuration. This snippet will build for Desktop (dnx451) or Core CLR (dnxcore50). Core CLR has many extra dependencies as the packages that make up the BCL need to be referenced.
 ```JSON
 {
   "frameworks": {
-    "aspnet50": {},
-    "aspnetcore50": {
+    "dnx451": {},
+    "dnxcore50": {
       "dependencies": {
         "System.Collections": "4.0.0.0",
         "System.Collections.Concurrent": "4.0.0.0",
@@ -196,12 +196,12 @@ Compilation options that can be passed through to Roslyn. The language version c
 ```
 
 ##Commands
-When running K.cmd you can pass the name of a command to execute it. In this snippet you could run "K web" to self host the app or "K test" to run all your unit tests.
+When running dnx.exe you can pass the name of a command to execute it. In this snippet you could run "dnx . web" to self host the app on Windows or "dnx . kestrel" to run your app on OS X/Linux.
 ```JSON
 {
   "commands": {
     "web": "Microsoft.AspNet.Hosting server.name=Microsoft.AspNet.Server.WebListener server.urls=http://localhost:5001",
-    "test": "Xunit.KRunner"
+    "kestrel" : "Microsoft.AspNet.Hosting --server Kestrel --server.urls http://localhost:5004"
   }
 }
 ```
@@ -245,7 +245,7 @@ You can create an project that, instead of compiling, references an already comp
 ```JSON
 {
 "frameworks" : {
-  "aspnet50" : {
+  "dnx451" : {
       "bin" : { "assembly":"<path to dll>", "pdb" :"<path to pdb if needed>" }
    }
 }
@@ -270,13 +270,13 @@ It is this feature that `kpm wrap` leverages when wrapping csproj files.
   },
   "code": ["**/*.cs", "/Shared/*.cs"],
   "frameworks": {
-    "aspnet50": {
+    "dnx451": {
       "frameworkAssemblies": {
         "System.Runtime": "",
         "System.Collections": ""
       }
     },
-    "aspnetcore50": {
+    "dnxcore50": {
       "dependencies": {
         "System.Collections": "4.0.0.0",
         "System.Collections.Concurrent": "4.0.0.0",
