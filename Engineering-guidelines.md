@@ -92,7 +92,7 @@ Solution files go in the repo root.
 
 Solution names match repo names (e.g. Mvc.sln in the Mvc repo).
 
-Every project also needs a `project.json` and a matching `.kproj` file. This `project.json` is the source of truth for a project's dependencies and configuration options.
+Every project also needs a `project.json` and a matching `.xproj` file. This `project.json` is the source of truth for a project's dependencies and configuration options.
 
 Solutions need to contain solution folders that match the physical folders (`src`, `test`, etc.).
 
