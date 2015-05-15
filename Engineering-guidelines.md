@@ -565,7 +565,7 @@ If you're making lots of changes to projects that have a cross-repo dependency y
 
 ```json
 {
-    "sources": ["src", "../DependencyInjection/src"]
+    "projects": ["src", "../DependencyInjection/src"]
 }
 ```
 
