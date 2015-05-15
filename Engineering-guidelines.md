@@ -135,13 +135,13 @@ Almost all development is done for both CoreCLR and Desktop .NET. Some code will
 Desktop:
 
 ```c#
-#ifdef ASPNET50
+#ifdef DNX451
 ```
 
 CoreCLR:
 
 ```c#
-#ifdef ASPNETCORE50
+#ifdef DNXCORE50
 ```
 
 
@@ -173,7 +173,7 @@ To have a sample project reference a project in `src` you'll need a `global.json
 
 ```json
 {
-    "sources": ["src"]
+    "projects": ["src"]
 }
 ```
 
