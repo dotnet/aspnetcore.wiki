@@ -10,4 +10,4 @@ The version manager, dnvm, is the command used to get the runtime and manage mul
 
 ###[DNU - DNX Utility](https://github.com/aspnet/Home/wiki/DNX-Utility)
 
-DNU is the command that provides various utilitiest that you would use to interact with your application. It's main usage is to restore packages, install packages, packing your application for deployment, etc. Anything to do with using packages or packaging your application. But it also provides functionality such build. Build is used when packing your application as well. DNU consumes the same libraries as NuGet.exe, so it can do the same things that NuGet.exe would do in a non-dnx application type.
+DNU is the command that provides various utilities that you would use to interact with your application. It's main usage is to restore packages, install packages, packing your application for deployment, etc. Anything to do with using packages or packaging your application. But it also provides functionality such build. Build is used when packing your application as well. DNU consumes the same libraries as NuGet.exe, so it can do the same things that NuGet.exe would do in a non-dnx application type.
