@@ -3,7 +3,7 @@
 There are a number of principles that have contributed to shaping the runtime:
 
 * The runtime should be as self-contained as possible. Until the runtime has walked the application dependency tree of your application it cannot know which of the Core CLR packages you want to use, so it cannot load any of them before that. In practice there are some packages that are pinned by the DNX, but we are working to reduce the number of them.
-* Dependency Injection through the entire stack. DI is a core part of the KRuntime, and all libraries we build on top of it.
+* Dependency Injection through the entire stack. DI is a core part of the DNX, and all libraries we build on top of it.
 
 ##Layering
 
