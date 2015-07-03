@@ -80,7 +80,7 @@ The sources section defines what files should be included and compiled.
 {
     "compile": "*.cs",
     "exclude": "buggy/**/*.cs",
-    "bundleExclude": "something/**/*.*",
+    "publishExclude": "something/**/*.*",
     "resource": "embed/**/*.*"
 }
 ```
@@ -90,7 +90,7 @@ This also supports an array of sources:
 {
     "compile": ["*.cs"],
     "exclude": ["buggy/**/*.cs", "foo/**/*.*"],
-    "bundleExclude": ["something/**/*.*"],
+    "publishExclude": ["something/**/*.*"],
     "resource": ["embed/**/*.*"]
 }
 ```
@@ -118,7 +118,7 @@ This also supports an array of sources:
 | shared            	| `compiler/shared/**/*.cs`            	|                                 	|
 | sharedExclude     	|                                    	|                                 	|
 | sharedFiles       	|                                    	| Wildecard is not allowed                                	|
-| bundleExclude     	| `bin/**;obj/**;**/.*/**`           	|                                 	|
+| publishExclude     	| `bin/**;obj/**;**/.*/**`           	|                                 	|
 | exclude           	|                                    	|                                 	|
 | excludeBuiltIn    	| `bin/**;obj/**;*.kproj`              	|                                 	|
 
@@ -138,19 +138,19 @@ CompileList =
   -SharedList
   -PreprocessList
   +Literal( +compileFiles )
- 
+
 PreprocessList =
   +Glob( +preprocess -preprocessExclude -exclude -excludeBuiltIn) 
   +Literal( +preprocessFiles )
- 
+
 SharedList =
   +Glob( +shared -sharedExclude -exclude -excludeBuiltIn) 
   +Literal( +sharedFiles )
- 
+
 ResourceList =
   +Glob( +resource -resourceExclude -exclude -excludeBuiltIn) 
   +Literal( +resourceFiles )
- 
+
 ContentList =
   +Glob( +content -contentExclude -exclude -excludeBuiltIn) 
   -CompileList
@@ -158,9 +158,9 @@ ContentList =
   -SharedList
   -ResourcesList
   +Literal( +contentFiles )
- 
-BundleExcludeList =
-  +Glob ( +bundleExclude )
+
+PublishExcludeList =
+  +Glob ( +publishExclude )
 ```
 
 #WebRoot
