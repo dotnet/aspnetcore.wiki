@@ -5,9 +5,9 @@ Below is the schedule and roadmap for ASP.NET 5. Please note that these dates an
 ## Schedule
 |Milestone|Release Date|
 |---------|------------|
-|Beta6    |   2015-7-27|
-|Beta7    |   2015-8-24|
-|Beta8    |   2015-9-21|
+|Beta6    | 27 Jul 2015|
+|Beta7    | 24 Aug 2015|
+|Beta8    | 21 Sep 2015|
 |RC1      |    Nov 2015|
 |1.0.0    |     Q1 2016|
 
@@ -41,4 +41,12 @@ The focus for RC1 will be on polishing existing features, responding to customer
 
 Based on feedback from RC1 we will evaluate the need to ship additional release candidates.
 
+## Future Work
+
+The following features unfortunately won't make it into the current release, but we still are looking to add them in a future release:
+- VB support
+- SignalR 3
+- Web Pages 4
+
+We are tentatively planning on shipping the next major release update in Q3 of 2016.
 
