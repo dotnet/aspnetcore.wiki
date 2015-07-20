@@ -1,0 +1,44 @@
+# ASP.NET 5 Schedule and Roadmap
+
+Below is the schedule and roadmap for ASP.NET 5. Please note that these dates and feature plans are all subject to change. As with any project of this size it is difficult to predict exactly when things will land. Even so, we think it's important to be as open and transparent as possible about our plans so that our users can have the right expectations and create their plans accordingly.
+
+## Schedule
+|Milestone|Release Date|
+|---------|------------|
+|Beta6    |   7-27-2015|
+|Beta7    |   8-24-2015|
+|Beta8    |   9-21-2015|
+|RC1      |    Nov 2015|
+|1.0.0    |     Q1 2016|
+
+The November release candidate (RC1) will be a supported and production ready cross-platform release. Depending on feedback from RC1 we will ship additional release candidates as necessary.
+
+## Milestone Themes
+
+### Beta6 - Localization, Servicing, .NET 4.6 support, and more
+
+In Beta6 we continued to work on supporting localization in the new request pipeline. We also did work to enable patching and servicing of the runtime, including adding support for strong-naming assemblies. In Beta6 you can now target .NET 4.6 using the .NET Execution Environment (DNX). We did work on response buffering and caching (via HTTP.SYS on Windows) and we added distributed caching support via SQL Server.
+
+Planned features:  [Runtime](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A1.0.0-beta6), [MVC](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A6.0.0-beta6), [Razor](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A4.0.0-beta6), [Identity](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A3.0.0-beta6)
+
+### Beta7 - Cross-platform
+
+The primary focus for Beta7 will be to enable cross-platform development on .NET Core. This includes shipping the .NET Core based .NET Execution Environments for Mac and Linux, enabling the basic developer workflows and also setting up the acquisition story.
+
+Planned features: [Runtime](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A1.0.0-beta7), [MVC](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A6.0.0-beta7), [Razor](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A4.0.0-beta7), [Identity](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A3.0.0-beta7)
+
+### Beta8 - Feature complete!
+
+Beta8 is the last major feature milestone planned before moving into a stabilization phase for RC1. We will work on enabling complete end-to-end experiences in Visual Studio and Visual Studio Code. We expect cross-platform .NET Core to be feature complete at this point.
+
+Planned features: [Runtime](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A1.0.0-beta8), [MVC](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A6.0.0-beta8), [Razor](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A4.0.0-beta8), [Identity](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A3.0.0-beta8)
+
+### RC1 - Stabilization
+
+The focus for RC1 will be on polishing existing features, responding to customer feedback and improving performance and reliability. The goal is for RC1 to be a stable and production ready release.
+
+### Post RC1
+
+Based on feedback from RC1 we will evaluate the need to ship additional release candidates.
+
+
