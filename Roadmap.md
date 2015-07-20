@@ -43,10 +43,7 @@ Based on feedback from RC1 we will evaluate the need to ship additional release 
 
 ## Future Work
 
-The following features unfortunately won't make it into the current release, but we still are looking to add them in a future release:
-- VB support
+The following features unfortunately won't make it into the initial RTM release. We are tentatively planning on shipping them in the initial feature release after RTM, during Q3 of 2016:
+- Visual Basic support
 - SignalR 3
 - Web Pages 4
-
-We are tentatively planning on shipping the next major release update in Q3 of 2016.
-
