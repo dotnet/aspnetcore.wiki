@@ -17,7 +17,7 @@ The November release candidate (RC1) will be a supported and production ready cr
 
 ### Beta6 - Localization, Servicing, .NET 4.6 support, and more
 
-In Beta6 we continued to work on supporting localization in the new request pipeline. We also did work to enable patching and servicing of the runtime, including adding support for strong-naming assemblies. In Beta6 you can now target .NET 4.6 using the .NET Execution Environment (DNX). We did work on response buffering and caching (via HTTP.SYS on Windows) and we added distributed caching support via SQL Server.
+In Beta6 we are working on supporting localization in the new request pipeline. We are also working to enable patching and servicing of the runtime including adding support for strong-naming assemblies. In Beta6 you will be able to target .NET 4.6 using the .NET Execution Environment (DNX). We will do work on response buffering and caching (via HTTP.SYS on Windows) and add distributed caching support via SQL Server.
 
 Planned features:  [Runtime](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A1.0.0-beta6), [MVC](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A6.0.0-beta6), [Razor](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A4.0.0-beta6), [Identity](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aaspnet+is%3Aissue+label%3Aenhancement+milestone%3A3.0.0-beta6)
 
