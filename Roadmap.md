@@ -9,7 +9,7 @@ Below is the schedule and roadmap for ASP.NET 5. Please note that these dates an
 |Beta7    | 24 Aug 2015|
 |Beta8    | 21 Sep 2015|
 |RC1      |    Nov 2015|
-|1.0.0    |     Q1 2016|
+|1.0.0    |     <span title="Calendar based">Q1<sup>*</sup></span> 2016|
 
 The November release candidate (RC1) will be a supported and production ready cross-platform release. Depending on feedback from RC1 we will ship additional release candidates as necessary.
 
@@ -43,7 +43,11 @@ Based on feedback from RC1 we will evaluate the need to ship additional release 
 
 ## Future Work
 
-The following features unfortunately won't make it into the initial RTM release. We are tentatively planning on shipping them in the initial feature release after RTM, during Q3 of 2016:
+The following features unfortunately won't make it into the initial RTM release. We are tentatively planning on shipping them in the initial feature release after RTM, during <span title="Calendar based">Q3<sup>*</sup></span> of 2016:
 - Visual Basic support
 - SignalR 3
 - Web Pages 4
+
+
+
+<em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
