@@ -238,6 +238,32 @@ public String TrimString(String s) {
 }
 ```
 
+### Don't assume it's only on Windows
+
+Our frameworks should work on CoreCLR, which supports multiple operating systems. Code should be sensitive to the differences between OS's. Here are some specifics to be aware of.
+
+#### Line breaks
+Windows uses `\r\n`, OS X and Linux uses `\n`. When it is important, use `Environment.NewLine` instead of hard-coding the line break.
+
+Note: this may not always be possible or necessary. 
+
+Be aware that these line-endings may cause problems in code when using `@""` text blocks with line breaks.
+
+#### Environment Variables
+
+OS's use different variable names to represent similar settings. Code should consider these differences.
+
+For example, when looking for the user's home directory, on Windows the variable is `USERPROFILE` but on most Linux systems it is `HOME`.
+
+```c#
+var homeDir = Environment.GetEnvironmentVariable("USERPROFILE") ?? Environment.GetEnvironmentVariable("HOME");
+```
+
+#### File path separators
+
+Windows uses `\` and OS X and Linux use `/` to separate directories. Instead of hard-coding either type of slash, use [`Path.Combine()`](https://msdn.microsoft.com/en-us/library/system.io.path.combine(v=vs.110).aspx) or [`Path.DirectorySeparatorChar`](https://msdn.microsoft.com/en-us/library/system.io.path.directoryseparatorchar(v=vs.110).aspx).
+
+If this is not possible (such as in scripting), use a forward slash. Windows is more forgiving than Linux in this regard.
 
 ### When to use internals vs. public and when to use InternalsVisibleTo
 
@@ -575,4 +601,3 @@ Then you can run projects more easily in VS, debug more easily, test more quickl
 ### Editing Sake files (`*.shade`)
 
 To more easily edit Sake files (`*.shade`) check out the [Sublime-Sake package](https://github.com/anurse/Sublime-Sake) for Sublime Text.
-
