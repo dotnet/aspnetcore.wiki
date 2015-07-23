@@ -238,9 +238,9 @@ public String TrimString(String s) {
 }
 ```
 
-### Don't assume it's only on Windows
+### Cross-platform coding
 
-Our frameworks should work on CoreCLR, which supports multiple operating systems. Code should be sensitive to the differences between OS's. Here are some specifics to be aware of.
+Our frameworks should work on CoreCLR, which supports multiple operating systems. Don't assume we only run (and develop) on Windows. Code should be sensitive to the differences between OS's. Here are some specifics to consider.
 
 #### Line breaks
 Windows uses `\r\n`, OS X and Linux uses `\n`. When it is important, use `Environment.NewLine` instead of hard-coding the line break.
