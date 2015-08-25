@@ -1,8 +1,8 @@
 When restoring packages or resolving dependencies (determining which packages should be loaded) the runtime will look in the package root directory for packages. The package root is determined by the following:
 
 * if `--packages` was passed then it will use that as the packages location
-* if `DNX_PACKAGES` was set, then use that as the packages location
 * if the application has a global.json and declares a packages location then that will be used
+* if `DNX_PACKAGES` was set, then use that as the packages location
 * finally, if none of the above are specified, then we will use the user profile: `%userprofile%\.dnx\packages` or `$HOME/.dnx/packages`
 
 The package root is used to determine which versions of packages can be loaded. At runtime, after the runtime has determined which packages need to be loaded, then it will try to load the packages from the following:
