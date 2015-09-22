@@ -279,6 +279,8 @@ If two runtime assemblies need to call each other's APIs, the APIs must be publi
 
 ### Argument null checking
 
+**Note:** The `[NotNull]` feature is not being implemented as a compile-time feature. To throw a runtime exception, add an explicit null check and throw an `ArgumentNullException`. Some repos still use the `[NotNull]` attribute, but it is for static analysis only and does not affect runtime behavior.
+
 Null checking is required for parameters that cannot be null (big surprise!). To add null checking to your code, declare this attribute in your assembly in any namespace (use the JetBrains namespace to have ReSharper work):
 
 ```c#
