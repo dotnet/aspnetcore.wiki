@@ -6,8 +6,8 @@ Below is the schedule and roadmap for ASP.NET 5. Please note that these dates an
 |Milestone|Release week|
 |---------|------------|
 |Beta6    | 27 Jul 2015|
-|Beta7    | 2 Sep 2015|
-|Beta8    | 5 Oct 2015|
+|Beta7    |  2 Sep 2015|
+|Beta8    | 12 Oct 2015|
 |RC1      |    Nov 2015|
 |1.0.0    |     <span title="Calendar based">Q1<sup>*</sup></span> 2016|
 
