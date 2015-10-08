@@ -152,7 +152,7 @@ The general naming pattern is `Microsoft.AspNet.<area>.<subarea>`.
 But with some caveats:
 
 * EntityFramework, which is not part of ASP.NET, will continue to use its existing naming pattern.
-* Non-platform-specific projects, such as dependency injection, use the pattern `Microsoft.Framework.<area>.<subarea>`.
+* Non-platform-specific projects, such as dependency injection, use the pattern `Microsoft.Extensions.<area>.<subarea>`.
 
 
 ### Build system
