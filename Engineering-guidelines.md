@@ -188,7 +188,7 @@ To have a sample project reference a project in `src` you'll need a `global.json
 The most general guideline is that we use all the VS default settings in terms of code formatting, except that we put `System` namespaces before other namespaces (this used to be the default in VS, but it changed in a more recent version of VS).
 
 1. Use four spaces of indentation (no tabs)
-2. Use `_camelCase` for private members
+2. Use `_camelCase` for private fields
 3. Avoid `this.` unless absolutely necessary
 4. Always specify member visiblity, even if it's the default (i.e. `private string _foo;` not `string _foo;`)
 
