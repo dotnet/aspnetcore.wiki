@@ -24,7 +24,7 @@ The second feature that the configuration system provides is a user secrets conf
 
 Global tools are DNX console applications (in a NuGet package) that are installed globally and runnable from your command line. If you are using Visual Studio then the tool should already be installed for you, if not then run:
 
-`dnu commands install Microsoft.Framework.SecretManager`
+`dnu commands install Microsoft.Extensions.SecretManager`
 
 Once you have that you should be able to run `user-secret -h` and see output similar to:
 
