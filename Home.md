@@ -58,10 +58,6 @@ Built on top of the runtime features described above is a new unified web stack.
 * Smooth transition from Web Pages to MVC
 * Return HTML as views or data
 
-##SignalR
-
-ASP.NET vNext includes support for the real-time Web through the next version of ASP.NET SignalR.
-
 #Data
 
 For Data we are building a lighter weight version of Entity Framework that can be used across a wide variety of platforms. This effort is not about re-implementing the entire EF stack; the current stack contains a lot of APIs and features that are not especially useful and/or hardly ever used. The lighter weight version will be simplified so that it doesn’t contain these. Some examples of this simplification include just having the DbContext API (no `ObjectContext` API) and supporting a reduced set of mapping patterns. You can read more about the plans for EF [here](https://entityframework.codeplex.com/wikipage?title=Entity%20Framework%20Everywhere).
