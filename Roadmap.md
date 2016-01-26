@@ -1,6 +1,6 @@
-# ASP.NET 5 Schedule and Roadmap
+# ASP.NET Core 1.0 Schedule and Roadmap
 
-Below is the schedule and roadmap for ASP.NET 5. Please note that these dates and feature plans are all subject to change. As with any project of this size it is difficult to predict exactly when things will land. Even so, we think it's important to be as open and transparent as possible about our plans so that our users can have the right expectations and create their plans accordingly.
+Below is the schedule and roadmap for ASP.NET Core 1.0. Please note that these dates and feature plans are all subject to change. As with any project of this size it is difficult to predict exactly when things will land. Even so, we think it's important to be as open and transparent as possible about our plans so that our users can have the right expectations and create their plans accordingly.
 
 ## Schedule
 |Milestone|Release week|
@@ -38,9 +38,9 @@ Planned features: [Runtime](https://github.com/issues?utf8=%E2%9C%93&q=user%3Aas
 
 The focus for RC1 will be on polishing existing features, responding to customer feedback and improving performance and reliability. The goal is for RC1 to be a stable and production ready release.
 
-### RC2 - Move to .NET CLI
+### RC2 - Move to .NET Core CLI and .NET Platform Standard
 
-For RC2 we will move ASP.NET 5 to be based on the new [cross-platform .NET Core command line toolchain](https://github.com/dotnet/cli).
+For RC2 we will move ASP.NET Core 1.0 to be based on the new [cross-platform .NET Core command line toolchain](https://github.com/dotnet/cli).
 
 ## Future Work
 
