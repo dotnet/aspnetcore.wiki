@@ -15,6 +15,7 @@
 * Data
    * Entity Framework
 * [FTP deploy to Azure Websites](https://github.com/aspnet/Home/wiki/FTP-deploy-an-AspNet-vNext-application-to-Microsoft-Azure-websites)
+* [NuGet feeds](https://github.com/aspnet/Home/wiki/NuGet-feeds)
 * Contributing
    * [How to contribute](https://github.com/aspnet/Home/blob/master/CONTRIBUTING.md)
    * [[Engineering guidelines]]
