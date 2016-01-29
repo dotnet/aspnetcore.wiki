@@ -43,7 +43,7 @@ Unless you work on developing new features for ASP.NET, I recommend that you use
 |   | Latest*   | Coherent | Tested | Signed  | Branch  |
 |---|:-:|:-:|:-:|:-:|:-:|
 | myget/aspnetvolatiledev     | :white_check_mark: |   |   |   | dev    |
-| myget/aspnetciedev          | | :white_check_mark:  |   |   | dev    |
+| myget/aspnetcidev          | | :white_check_mark:  |   |   | dev    |
 | myget/aspnetvnext           | | :white_check_mark:  | :white_check_mark:  | :white_check_mark:  | dev    |
 | myget/aspnetvolatilerelease | :white_check_mark: |   |   |   | release|
 | myget/aspnetcirelease       | | :white_check_mark: |   |   | release|
