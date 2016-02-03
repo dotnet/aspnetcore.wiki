@@ -9,8 +9,8 @@ Below is the schedule and roadmap for ASP.NET Core 1.0. Please note that these d
 |Beta7    |  2 Sep 2015|
 |Beta8    | 15 Oct 2015|
 |RC1      |    Nov 2015|
-|RC2      |    TBD     |
-|1.0.0    |    TBD 2016|
+|RC2      |    [TBD](https://blogs.msdn.microsoft.com/webdev/2016/02/01/an-update-on-asp-net-core-and-net-core/)     |
+|1.0.0    |    [TBD 2016](https://blogs.msdn.microsoft.com/webdev/2016/02/01/an-update-on-asp-net-core-and-net-core/)|
 
 The November release candidate (RC1) will be a supported and production ready cross-platform release. Depending on feedback from RC1 we will ship additional release candidates as necessary.
 
