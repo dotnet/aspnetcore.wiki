@@ -9,10 +9,10 @@ Below is the schedule and roadmap for ASP.NET Core 1.0. Please note that these d
 |Beta7    |  2 Sep 2015|
 |Beta8    | 15 Oct 2015|
 |RC1      |    Nov 2015|
-|RC2      |    [TBD](https://blogs.msdn.microsoft.com/webdev/2016/02/01/an-update-on-asp-net-core-and-net-core/)     |
-|1.0.0    |    [TBD 2016](https://blogs.msdn.microsoft.com/webdev/2016/02/01/an-update-on-asp-net-core-and-net-core/)|
+|RC2 (Tools Preview 1) | [mid-May 2016](https://blogs.msdn.microsoft.com/dotnet/2016/05/06/net-core-rc2-improvements-schedule-and-roadmap/)     |
+|1.0.0 (Tools Preview 2) | [late-June 2016](https://blogs.msdn.microsoft.com/dotnet/2016/05/06/net-core-rc2-improvements-schedule-and-roadmap/)|
 
-The November release candidate (RC1) will be a supported and production ready cross-platform release. Depending on feedback from RC1 we will ship additional release candidates as necessary.
+The November and May release candidates (RC1 & RC2) are supported and production-ready cross-platform releases.
 
 ## Milestone Themes
 
@@ -40,14 +40,14 @@ The focus for RC1 will be on polishing existing features, responding to customer
 
 ### RC2 - Move to .NET Core CLI and .NET Platform Standard
 
-For RC2 we will move ASP.NET Core 1.0 to be based on the new [cross-platform .NET Core command line toolchain](https://github.com/dotnet/cli).
+For RC2 we will move ASP.NET Core 1.0 to be based on the new [cross-platform .NET Core command line tool-chain](https://github.com/dotnet/cli).
 
 ## Future Work
 
 The following features unfortunately won't make it into the initial RTM release. We are tentatively planning on shipping them in the initial feature release after RTM, during <span title="Calendar based">Q3<sup>*</sup></span> of 2016:
 - Visual Basic support
-- SignalR 3
-- Web Pages 4
+- SignalR
+- Web Pages
 
 
 
