@@ -1,3 +1,6 @@
+#*This documentation is now out of date. For information on configuring NuGet feeds see http://docs.nuget.org/consume/nuget-config-file*
+
+
 Once DNX is installed on the machine, the ‘dnu’ command can be used to manage packages for the project. For example, ‘dnu restore’ command downloads all packages that are listed in the project.json file. ‘dnu’ uses Nuget internally to download packages and hence points to the Nuget feed (https://www.nuget.org/api/v2/) by default. Since the VNext packages are available on the myget feed, we need to update the feed to this so that packages can be looked up on this feed.
 
 Configuring the feed for Nuget is done via a NuGet.config file which is available in the user profile folder. On Windows machine it can be found at **%AppData%\NuGet\NuGet.config** and on &#42;nix machines which run ASP.NET via Mono it can be found at **~/.config/NuGet/NuGet.config**. By default the content should be 

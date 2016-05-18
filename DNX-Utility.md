@@ -1,3 +1,5 @@
+#*This documentation is now out of date. As of the 1.0.0-rc2 release, ASP.NET Core uses the .NET CLI. For more information on the CLI visit https://dotnet.github.io/docs/core-concepts/core-sdk/index.html*
+
 The DNX Utility (dnu) tool is responsible for all operations involved with packages in your application. 
 
 ###Restore (```dnu restore```)

@@ -1,3 +1,5 @@
+#*This documentation is now out of date. As of the 1.0.0-rc2 release, ASP.NET Core uses the .NET CLI. For more information on the CLI visit https://dotnet.github.io/docs/core-concepts/core-sdk/index.html*
+
 # Create package for deploying
 ## _Using VS Tooling:_
 Simply deploy to the file system using Visual Studio “14” publish. See details [here](http://blogs.msdn.com/b/webdev/archive/2014/06/03/announcing-web-features-in-visual-studio-14-ctp.aspx) under the section “Publish supports Azure website and file system”. 

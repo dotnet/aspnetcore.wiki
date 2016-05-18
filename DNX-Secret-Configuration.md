@@ -1,3 +1,5 @@
+#*This documentation is now out of date. For updated documentation about user secret configuration visit https://docs.asp.net/en/latest/security/app-secrets.html*
+
 When developing modern web applications developers often want to leverage authentication systems such as [OAuth](http://en.wikipedia.org/wiki/OAuth). One of the defining features of these authentication schemes is shared secrets that your application and the authenticating server must know. Today when developing applications it is common to accidentally check this into source control, which is problematic if you are using public source control like GitHub that allow anyone to see the secrets you checked in.
 
 The configuration system that is used by default in DNX based applications is designed to guide developers away from checking in these secrets. In this document we will talk about how we help this problem.

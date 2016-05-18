@@ -1,3 +1,5 @@
+#*This document is now out of date. New documentation for servicing is being written, and will be published here: http://dotnet.github.io/docs/core-concepts/servicing.html*
+
 The servicing mechanism in the KRE allows for patches to be globally applied to a given NuGet package, or the DNX itself.
 
 #Overview

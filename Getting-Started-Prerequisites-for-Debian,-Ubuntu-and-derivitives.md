@@ -1,3 +1,5 @@
+#*This document is now out of date. For ASP.NET Core getting started content visit https://www.microsoft.com/net/core*
+
 Tested on: Ubuntu 14.04, Mint 17.01
 
 As with all other operating systems you need DNVM to get going with ASP.NEt 5. To get it you run curl to download a .sh file and then run it. However, getting a new Linux machine configured to be able to actually run an ASP.NET 5 application is more complicated.

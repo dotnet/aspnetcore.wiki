@@ -1,3 +1,5 @@
+#*This document is now out of date. For up-to-date ASP.NET Core documentation go to: http://docs.asp.net*
+
 One of the plugable components in the stack is the server. Different servers may offer different functionality, performance, scale, etc..  Here are the servers that the team works on and why you might use them.
 
 ### IIS (HttpPlatformHandler + Kestrel)

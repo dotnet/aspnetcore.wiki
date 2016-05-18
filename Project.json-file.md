@@ -1,3 +1,6 @@
+
+#*This document is now out of date. New documentation is being written and will be published to http://dotnet.github.io/docs/.*
+
 ##Schema
 http://json.schemastore.org/project
 
