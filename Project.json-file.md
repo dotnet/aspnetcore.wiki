@@ -1,5 +1,5 @@
 
-#*This document is now out of date. New documentation is being written and will be published to http://dotnet.github.io/docs/.*
+#*This document is now out of date. See https://docs.microsoft.com/dotnet/articles/core/tools/project-json
 
 ##Schema
 http://json.schemastore.org/project
