@@ -3,7 +3,7 @@ This wiki contains information about the on-going development of ASP.NET Core.
 
 If you are looking for ASP.NET Core documentation then you should visit https://docs.asp.net.
 
-If you are looking for general .NET Core documentation then you should visit https://dotnet.github.io/docs/
+If you are looking for general .NET Core documentation then you should visit https://docs.microsoft.com/dotnet
 
 * [NuGet feeds](https://github.com/aspnet/Home/wiki/NuGet-feeds)
 * Contributing
