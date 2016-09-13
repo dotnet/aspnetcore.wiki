@@ -4,7 +4,7 @@ The ASP.NET build system uses 3 MyGet feeds for each branch (dev/release), and a
 - `aspnetcore-ci-<branch>` (`aspnetcore-ci-dev`/`aspnetcore-ci-release`)
 - `aspnetcore-<branch>` (`aspnetcore-dev`/`aspnetcore-release`)
 
-The MyGet feeds are hosted on `dotnet.myget.org` (they used to be on `myget.org`, see the [announcement](https://github.com/aspnet/Announcements/issues/199) for info about the change).
+The MyGet feeds are hosted on [https://dotnet.myget.org] (they used to be on `myget.org`, see the [announcement](https://github.com/aspnet/Announcements/issues/199) for info about the change).
 
 After each repo under `github.com/aspnet` builds successfully, each package produced by it is pushed to the corresponding volatile feed.
 
@@ -44,12 +44,13 @@ Unless you work on developing new features for ASP.NET and EF, it is recommended
 
 |   | Latest*   | Coherent | Tested | Signed  | Branch  |
 |---|:-:|:-:|:-:|:-:|:-:|
-| myget/aspnetcore-volatile-dev     | :white_check_mark: |   |   |   | dev    |
-| myget/aspnetcore-ci-dev           | | :white_check_mark:  |   |   | dev    |
-| myget/aspnetcore-dev              | | :white_check_mark:  | :white_check_mark:  | :white_check_mark:  | dev    |
-| myget/aspnetcore-volatile-release | :white_check_mark: |   |   |   | release|
-| myget/aspnetcore-ci-release       | | :white_check_mark: |   |   | release|
-| myget/aspnetcore-release          | | :white_check_mark: | :white_check_mark: | :white_check_mark: | release|
+| aspnetcore-volatile-dev     | :white_check_mark: |   |   |   | dev    |
+| [aspnetcore-ci-dev](https://dotnet.myget.org/gallery/aspnetcore-ci-dev)           | | :white_check_mark:  |   |   | dev    |
+| [aspnetcore-dev](https://dotnet.myget.org/gallery/aspnetcore-dev)              | | :white_check_mark:  | :white_check_mark:  | :white_check_mark:  | dev    |
+| aspnetcore-volatile-release | :white_check_mark: |   |   |   | release|
+| [aspnetcore-ci-release](https://dotnet.myget.org/gallery/aspnetcore-ci-release)       | | :white_check_mark: |   |   | release|
+| [aspnetcore-release](https://dotnet.myget.org/gallery/aspnetcore-release)          | | :white_check_mark: | :white_check_mark: | :white_check_mark: | release|
+| [aspnetcore-patch](https://dotnet.myget.org/gallery/aspnetcore-patch)          | | :white_check_mark: | :white_check_mark: | :white_check_mark: | rel/* |
 | nuget.org                         | :white_check_mark:  | :white_check_mark:  | :white_check_mark:  | :white_check_mark:  | master |
 
 \* for that branch
