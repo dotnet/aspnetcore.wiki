@@ -38,6 +38,14 @@ So the differences are:
     - updated when everything works
     - used for stable packages
 
+- `aspnetcore-patch`
+    - used for latest patch nightly builds
+    - coherent
+    - signed
+    - tested 
+    - updated when everything works
+    - used for stable packages
+
 Once the `aspnetcore-release` feed is stable, the packages (without the timestamp suffix) are pushed to `nuget.org`.
 
 Unless you work on developing new features for ASP.NET and EF, it is recommended that you use `aspnetcore-dev` (for dev bits) or `nuget.org` (for release bits). The release feed (`aspnetcore-release`) is just a staging feed and is not recommended for any general use.
