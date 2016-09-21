@@ -12,7 +12,6 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 
 ### 1.1
 
-- WebSockets
 - URL Rewriting middleware
 - Response caching middleware
 - DI improvements for 3rd party containers
@@ -26,6 +25,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 
 ### 1.2
 
+- WebSockets
 - SignalR
 - View Pages (Views without MVC controllers)
 - Web API security
