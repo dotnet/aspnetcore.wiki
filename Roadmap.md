@@ -8,7 +8,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 |1.1|Q4 2016 / Q1 2017|
 |1.2|Q1 2017 / Q2 2017|
 
-## Release Themes
+## Release Features
 
 ### 1.1
 
@@ -19,6 +19,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 - Middleware as MVC filters
 - ViewComponents as Tag Helpers
 - View precompilation
+- Cookie-based TempData provider
 - Improved Azure integration
   - App Service startup time improvements
   - App Service logging provider
