@@ -18,6 +18,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 - WebListener server (Windows only)
 - Middleware as MVC filters
 - ViewComponents as Tag Helpers
+- View precompilation
 - Improved Azure integration
   - App Service startup time improvements
   - App Service logging provider
@@ -27,9 +28,8 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 
 - WebSockets
 - SignalR
-- View Pages (Views without MVC controllers)
+- Razor Pages (Views without MVC controllers)
 - Web API security
-- View precompilation
 
 ## Future Work
 
