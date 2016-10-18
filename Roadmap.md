@@ -14,6 +14,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 
 - URL Rewriting middleware
 - Response caching middleware
+- Response compression middleware
 - DI improvements for 3rd party containers
 - WebListener server (Windows only)
 - Middleware as MVC filters
