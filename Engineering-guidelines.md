@@ -28,36 +28,23 @@ Every repo also needs the Apache 2.0 License in a file called LICENSE.txt in the
 
 ### External dependencies
 
-This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnet` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET apps, it is important that we be careful and manage our dependencies properly.
-Adding an external dependency requires approval from @eilon.
+This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnet` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET/EF apps, it is important that we be careful and manage our dependencies properly.
 
-The current approved dependencies are:
-
-* CoreCLR
-* Roslyn
-* Json.NET
-* Re-linq
-* Ix-Async
+*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards.
 
 Dependencies that are used only in test projects and build tools are not nearly as rigid, but still require approval from @eilon.
 
-
-### Customer samples
-
-Customer-facing sample projects will have their own repos.
-For example, the "MVC Music Store" sample has its own repo with both the original MVC Music Store, and a copy of it that has been modified to use the new features we are building.
-For repo-specific samples please see the Repo-specific Samples section.
-
+There is also an OSS-approval process that has to be followed (to be done by @eilon).
 
 ### Code reviews and checkins
 
-To help ensure that only the highest quality code makes its way into the project, please submit all your code changes to GitHub as PRs. This includes runtime code changes, unit test updates, and updates to official samples (e.g. Music Store and Bug Tracker). For example, sending a PR for just an update to a unit test might seem like a waste of time but the unit tests are just as important as the product code and as such, reviewing changes to them is also just as important.
+To help ensure that only the highest quality code makes its way into the project, please submit all your code changes to GitHub as PRs. This includes runtime code changes, unit test updates, and updates to official samples (e.g. Music Store). For example, sending a PR for just an update to a unit test might seem like a waste of time but the unit tests are just as important as the product code and as such, reviewing changes to them is also just as important. This also helps create visibility for your changes so that others can observe what is going on.
 
 The advantages are numerous: improving code quality, more visibility on changes and their potential impact, avoiding duplication of effort, and creating general awareness of progress being made in various areas.
 
-In general a PR should be signed off (using the :shipit: `:shipit:` emoticon) by the Subject Matter Expert (SME) of that code. For example, a change to the Banana project should be signed off by `@MrMonkey`, and not by `@MrsGiraffe`. If you don't know the SME, please talk to one of the engineering leads and they will be happy to help you identify the SME. Of course, sometimes it's the SME who is making a change, in which case a secondary person will have to sign off on the change (e.g. `@JuniorMonkey`).
+In general a PR should be signed off (using GitHub's "approve" feature) by the Subject Matter Expert (SME) of that code. For example, a change to the Banana project should be signed off by `@MrMonkey`, and not by `@MrsGiraffe`. If you don't know the SME, please talk to one of the engineering leads and they will be happy to help you identify the SME. Of course, sometimes it's the SME who is making a change, in which case a secondary person will have to sign off on the change (e.g. `@JuniorMonkey`).
 
-To commit the PR to the repo **do not use the Big Green Button**. Instead, do a typical push that you would use with Git (e.g. local pull, rebase, merge, push).
+To commit the PR to the repo either use GitHub's "Squash and Merge" button on the main PR page, or do a typical push that you would use with Git (e.g. local pull, rebase, merge, push).
 
 
 ## Source code management
@@ -79,11 +66,10 @@ The https://github.com/aspnet/Universe repo is the "one repo to rule them all." 
 
 In general:
 
-* `master` has the code for the latest release on NuGet.org (e.g. alpha, beta, RC, RTM)
 * `dev` has the code that is being worked on but not yet released. This is the branch into which devs normally submit pull requests and merge changes into.
-* `release` has the code that is being staged and stabilized for an upcoming release
+* `rel/x.y.z` has the code that is being staged and stabilized for an upcoming release (version x.y.z!), or for a patch release
 
-Shortly before a release, the `release` branches are created from `dev`, and stabilization work happens there. Post-release work continus in the `dev` branch. Once the release takes place, the code is pushed from `release` to `master`.
+Shortly before a release, the `rel/x.y.z` branches are created from `dev`, and stabilization work happens there. Post-release work continues in the `dev` branch.
 
 
 ### Solution and project folder structure and naming
@@ -92,72 +78,45 @@ Solution files go in the repo root.
 
 Solution names match repo names (e.g. Mvc.sln in the Mvc repo).
 
-Every project also needs a `project.json` and a matching `.xproj` file. This `project.json` is the source of truth for a project's dependencies and configuration options.
-
 Solutions need to contain solution folders that match the physical folders (`src`, `test`, etc.).
 
 For example, in the `Fruit` repo with the `Banana` and `Lychee` projects you would have these files checked in:
 
 ```
 /Fruit.sln
-/src
-/src/Microsoft.AspNet.Banana
-/src/Microsoft.AspNet.Banana/project.json
-/src/Microsoft.AspNet.Banana/Banana.kproj
+/src/Microsoft.AspNet.Banana/Banana.csproj
 /src/Microsoft.AspNet.Banana/Banana.cs
 /src/Microsoft.AspNet.Banana/Util/BananaUtil.cs
-/src/Microsoft.AspNet.Lychee
-/src/Microsoft.AspNet.Lychee/project.json
-/src/Microsoft.AspNet.Lychee/Lychee.kproj
+/src/Microsoft.AspNet.Lychee/Lychee.csproj
 /src/Microsoft.AspNet.Lychee/Lychee.cs
 /src/Microsoft.AspNet.Lychee/Util/LycheeUtil.cs
-/test
-/test/Microsoft.AspNet.Banana.Tests
-/test/Microsoft.AspNet.Banana.Tests/project.json
-/test/Microsoft.AspNet.Banana.Tests/BananaTest.kproj
+/test/Microsoft.AspNet.Banana.Tests/BananaTest.csproj
 /test/Microsoft.AspNet.Banana.Tests/BananaTest.cs
 /test/Microsoft.AspNet.Banana.Tests/Util/BananaUtilTest.cs
 ```
 
-Note that after running the `build` command the system will generate the following files:
 
-```
-/build/*.shade
-```
+### Conditional compilation for multiple Target Frameworks
 
-All these files are set to be ignored in the `.gitignore` file.
-
-
-### Conditional compilation for Desktop/CoreCLR
-
-Almost all development is done for both CoreCLR and Desktop .NET. Some code will be CoreCLR-specific or Desktop-specific because of API changes or behavior differences. The build system has two conditional compilation statements to assist with this:
-
+Code sometimes has to be written to be target framework-specific due to API changes between frameworks. Use `#if` statements to create these conditional code segments:
 Desktop:
 
 ```c#
-#ifdef DNX451
+#if NET46
+            Console.WriteLine("Hi .NET 4.6");
+#elif NETCOREAPP2_0
+            Console.WriteLine("Hi .NET Standard 2.0");
+#else
+#error Target framework needs to be updated
+#endif
 ```
 
-CoreCLR:
-
-```c#
-#ifdef DNXCORE50
-```
+Note the `#error` section that is present in case the target frameworks change - this ensure that we don't have dead code in the projects, and also no missing conditions.
 
 
 ### Assembly naming pattern
 
-The general naming pattern is `Microsoft.AspNet.<area>.<subarea>`.
-
-But with some caveats:
-
-* EntityFramework, which is not part of ASP.NET, will continue to use its existing naming pattern.
-* Non-platform-specific projects, such as dependency injection, use the pattern `Microsoft.Extensions.<area>.<subarea>`.
-
-
-### Build system
-
-We are using a new system called KoreBuild, which is built using the sake build tools. The sake project is available here: https://github.com/sakeproject/sake
+The general naming pattern is `Microsoft.AspNetCore.<area>.<subarea>`, `Microsoft.EntityFrameworkCore.<area>.<subarea>`, and `Microsoft.Extensions.<area>.<subarea>`.
 
 
 ### Unit tests
@@ -168,14 +127,6 @@ We use xUnit.net for all unit testing.
 ### Repo-specific Samples
 
 Some repos will have their own sample projects that are used for testing purposes and experimentation. Please ensure that these go in a `samples/` sub-folder in the repo.
-
-To have a sample project reference a project in `src` you'll need a `global.json` file in the root of your repo. By default project-to-project references must be sibling folders. Using a `global.json` file allows a solution to specify non-standard locations to locate references. The format of `global.json` is as follows:
-
-```json
-{
-    "projects": ["src"]
-}
-```
 
 
 ## Coding guidelines
@@ -190,7 +141,7 @@ The most general guideline is that we use all the VS default settings in terms o
 1. Use four spaces of indentation (no tabs)
 2. Use `_camelCase` for private fields
 3. Avoid `this.` unless absolutely necessary
-4. Always specify member visiblity, even if it's the default (i.e. `private string _foo;` not `string _foo;`)
+4. Always specify member visibility, even if it's the default (i.e. `private string _foo;` not `string _foo;`)
 
 
 ### Usage of the var keyword
@@ -266,83 +217,16 @@ Windows uses `\` and OS X and Linux use `/` to separate directories. Instead of 
 
 If this is not possible (such as in scripting), use a forward slash. Windows is more forgiving than Linux in this regard.
 
+
 ### When to use internals vs. public and when to use InternalsVisibleTo
 
 As a modern set of frameworks, usage of internal types and members is allowed, but discouraged.
 
 `InternalsVisibleTo` is used only to allow a unit test to test internal types and members of its runtime assembly. We do not use `InternalsVisibleTo` between two runtime assemblies.
 
-If two runtime assemblies need to share common helpers then we will use a "shared source" solution with build-time only packages. Check out the https://github.com/aspnet/Mvc/tree/dev/src/Microsoft.AspNet.Mvc.Common project and how it is referenced from the `project.json` files of sibling projects.
+If two runtime assemblies need to share common helpers then we will use a "shared source" solution with build-time only packages. Check out the some of the projects in https://github.com/aspnet/Common/ and how they are referenced from other solutions.
 
 If two runtime assemblies need to call each other's APIs, the APIs must be public. If we need it, it is likely that our customers need it.
-
-
-### Argument null checking
-
-**Note:** The `[NotNull]` feature is not being implemented as a compile-time feature. To throw a runtime exception, add an explicit null check and throw an `ArgumentNullException`. Some repos still use the `[NotNull]` attribute, but it is for static analysis only and does not affect runtime behavior.
-
-Null checking is required for parameters that cannot be null (big surprise!). To add null checking to your code, declare this attribute in your assembly in any namespace (use the JetBrains namespace to have ReSharper work):
-
-```c#
-using System;
-
-namespace JetBrains.Annotations
-{
-    [AttributeUsage(
-        AttributeTargets.Method | AttributeTargets.Parameter |
-        AttributeTargets.Property | AttributeTargets.Delegate |
-        AttributeTargets.Field, AllowMultiple = false, Inherited = true)]
-    internal sealed class NotNullAttribute : Attribute
-    {
-    }
-}
-```
-
-And then annotate parameters of methods or property setters:
-
-```c#
-public void GetBanana([NotNull] string variety)
-{
-    // do not do explicit null check in the method body!
-    ...
-}
-
-public string Variety
-{
-    get;
-    [param: NotNull]
-    set;
-}
-```
-
-The null checking code will be code-gen'ed at compile time into the method body.
-
-
-#### Argument null checking in interface member definitions and abstract/virtual methods
-
-If an interface member or abstract/virtual member contractually disallows nulls in its parameters, annotate them with `[NotNull]`.
-The implementing method does *not* need the annotations - the code-gen will automatically emit the null checking code on the implementing method.
-
-
-#### Argument null checking in chained constructors/methods
-
-Null checks should be used on any public entry point where null is not allowed. This ensures the contract of not-nullable is seen by all callers.
-
-```c#
-public class Banana
-{
-    // Even though all this ctor does is chain the next ctor, it still must have NotNull annotations
-    public Banana([NotNull] string name, [NotNull] string variety)
-        : this(name, variety, string.Empty)
-    {
-    }
-
-    public Banana([NotNull] string name, [NotNull] string variety, [NotNull] string color)
-    {
-        ...
-    }
-}
-```
 
 
 ### Async method patterns
@@ -380,6 +264,7 @@ The class name of an extension method container (also known as a "sponsor type")
 namespace Food {
     class Fruit { ... }
 }
+
 namespace Fruit.Eating {
     class FruitExtensions { public static void Eat(this Fruit fruit); }
   OR
@@ -397,13 +282,6 @@ When writing extension methods for an interface the sponsor type name must not s
 The person writing the code will write the doc comments. Public APIs only. No need for doc comments on non-public types.
 
 Note: Public means callable by a customer, so it includes protected APIs. However, some public APIs might still be "for internal use only" but need to be public for technical reasons. We will still have doc comments for these APIs but they will be documented as appropriate.
-
-
-### Assertions
-
-Use `Debug.Assert()` to assert a condition in the code. Do not use Code Contracts (e.g. `Contract.Assert`).
-
-Please note that assertions are only for our own internal debugging purposes. They do not end up in the released code, so to alert a developer of a condition use an exception.
 
 
 ### Unit tests and functional tests
@@ -556,7 +434,7 @@ public EcmaScriptObject SomeObj { get; }
 
 ### Issue tracking
 
-Bug management takes place in GitHub. Each repo has its own issue tracker. Bugs cannot be moved between repos so make sure you open a bug in the right repo. If a bug is opened in the wrong repo someone will have to manually copy it to the correct repo.
+Bug management takes place in GitHub. Each repo has its own issue tracker. Bugs cannot be moved between repos so make sure you open a bug in the right repo. To "port" a bug to another repo, consider using a tool such as https://github-issue-mover.appspot.com/.
 
 We use the HuBoard pattern for issue tags. Look at the numerical tags that SignalR uses for an idea: https://github.com/SignalR/SignalR/issues
 
@@ -624,20 +502,3 @@ GitHub supports Markdown in many places throughout the system (issues, comments,
 
 To include another team member in a discussion on GitHub you can use an `@ mention` to cause a notification to be sent to that person. This will automatically send a notification email to that person (assuming they have not altered their GitHub account settings). For example, in a PR's discussion thread or in an issue tracker comment you can type `@username` to have them receive a notification. This is useful when you want to "include" someone in a code review in a PR, or if you want to get another opinion on an issue in the issue tracker.
 
-
-### Local debugging of cross-repo dependencies
-
-If you're making lots of changes to projects that have a cross-repo dependency you might find that using `build install` to create a NuGet package each time is too time-consuming. An alternative is to use a `global.json` file to specify that project references can be found in another folder on disk. Add a file called `global.json` to the root of the repo you are working in and use the following syntax:
-
-```json
-{
-    "projects": ["src", "../DependencyInjection/src"]
-}
-```
-
-Then you can run projects more easily in VS, debug more easily, test more quickly, and also write code and refactor more quickly.
-
-
-### Editing Sake files (`*.shade`)
-
-To more easily edit Sake files (`*.shade`) check out the [Sublime-Sake package](https://github.com/anurse/Sublime-Sake) for Sublime Text.
