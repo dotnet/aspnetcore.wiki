@@ -7,6 +7,6 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 |---------|------------|
 |1.0.3|Dec 2016|
 |1.0.4|Feb 2017|
-|1.2|Q2 2017|
+|2.0|Q3 2017|
 
 <em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
