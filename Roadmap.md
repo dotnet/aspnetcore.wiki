@@ -8,6 +8,7 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 |2.0-preview1|Q2 2017|
 |2.0-preview2|Q2 2017|
 |2.0|Q3 2017|
+|2.1|Q4 2017|
 
 <em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
 
@@ -55,3 +56,7 @@ Adding of a page-focused programming model to MVC, built on the existing primiti
 
 ### Security
 Updates to the design of ASP.NET Core Security middleware and services based on feedback from 1.x, to make it easier to use and more deliberate about supported scenarios.
+
+## 2.1.0 Roadmap
+## SignalR
+New SignalR for ASP.NET Core
