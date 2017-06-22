@@ -142,6 +142,9 @@ The most general guideline is that we use all the VS default settings in terms o
 2. Use `_camelCase` for private fields
 3. Avoid `this.` unless absolutely necessary
 4. Always specify member visibility, even if it's the default (i.e. `private string _foo;` not `string _foo;`)
+5. Open-braces (`{`) go on a new line
+6. Use any language features available to you (expression-bodied members, throw expressions, tuples, etc.) as long as they make for readable, manageable code.
+   * This is pretty bad: `public (int, string) GetData(string filter) => (Data.Status, Data.GetWithFilter(filter ?? throw new ArgumentNullException(nameof(filter))));`
 
 
 ### Usage of the var keyword
