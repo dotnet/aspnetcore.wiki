@@ -62,6 +62,26 @@ To create a new repo in the https://github.com/aspnet/ org, contact @eilon.
 The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API.
 
 
+### Build numbers
+
+By default, builds of ASP.NET Core projects on a local developer machine will produce the same version every time you execute the `build.ps1` or `build.sh` scripts. e.g. `2.1.0-preview1-t000`.
+
+To change the build number, you can either:
+
+1. Pass in the build number explicitly 
+    ```
+    ./build.ps1 /p:BuildNumber=1234
+    ```
+2. Set an environment variable 
+    ```
+    $env:BUILD_NUMBER='1234'
+    ./build.ps1
+    ```
+3. Set "IncrementalVersion" to produce a time-based build number each time the build is produced.
+    ```
+    ./build.ps1 /p:IncrementalVersion=true
+    ```
+
 ### Branch strategy
 
 In general:
