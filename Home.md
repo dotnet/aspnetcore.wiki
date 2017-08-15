@@ -6,7 +6,7 @@ If you are looking for ASP.NET Core documentation then you should visit https://
 If you are looking for general .NET Core documentation then you should visit https://docs.microsoft.com/dotnet
 
 * [NuGet feeds](https://github.com/aspnet/Home/wiki/NuGet-feeds)
-* Contributing
+* Developer documentation
    * [How to contribute](https://github.com/aspnet/Home/blob/master/CONTRIBUTING.md)
    * [[Engineering guidelines]]
 * [[Roadmap]]
