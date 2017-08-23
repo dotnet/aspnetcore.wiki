@@ -21,7 +21,7 @@ For VS Code and Visual Studio to work correctly, you must place the following lo
 Windows: %USERPROFILE%\.dotnet\x64
 Linux/macOS: $HOME/.dotnet
 ```
-This must come **before** any other installation of `dotnet`. In Windows, we recommend removing `C:\Program Files\dotnet` altogether from your path.
+This must come **before** any other installation of `dotnet`. In Windows, we recommend removing `C:\Program Files\dotnet` altogether as it typically overrides the %USERPROFILE% location.
 
 ## Building on command-line
 
