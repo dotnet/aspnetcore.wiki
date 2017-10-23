@@ -4,7 +4,7 @@ The ASP.NET build system uses 3 MyGet feeds for each branch (dev/release), and a
 - `aspnetcore-ci-<branch>` (`aspnetcore-ci-dev`/`aspnetcore-ci-release`)
 - `aspnetcore-<branch>` (`aspnetcore-dev`/`aspnetcore-release`)
 
-The MyGet feeds are hosted on [https://dotnet.myget.org] (they used to be on `myget.org`, see the [announcement](https://github.com/aspnet/Announcements/issues/199) for info about the change).
+The MyGet feeds are hosted on <https://dotnet.myget.org> (they used to be on `myget.org`, see the [announcement](https://github.com/aspnet/Announcements/issues/199) for info about the change).
 
 After each repo under `github.com/aspnet` builds successfully, each package produced by it is pushed to the corresponding volatile feed.
 
