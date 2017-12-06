@@ -6,14 +6,6 @@ build.cmd /t:Restore
 ```
 This will download required tools.
 
-### Auto-update
-
-There are typically new builds of tools and packages available every day. To automatically update to the latest versions, run the following:
-
-```
-build.cmd -Update /t:Restore
-```
-
 ### PATH
 
 For VS Code and Visual Studio to work correctly, you must place the following location in your PATH.
@@ -57,4 +49,4 @@ Property                 | Description
 -------------------------|---------------------------------------------------------
 BuildNumber              | (string). A specific build number, typically from a CI counter
 Configuration            | `Debug` or `Release`. Default = `Debug`.
-IncrementalVersion       | `true` or `false`. Default = `false`. When true, BuildNumber will be automatically set based on the current timestamp.
+
