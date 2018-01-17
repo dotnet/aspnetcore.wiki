@@ -1,0 +1,11 @@
+A "quirks mode switch" is a switch to change behavior of an application without having to re-compile (or even re-deploy) an application. They are useful in patches where a behavior needs to be changed, but in case it inadvertently (or sometimes *purposefully*) introduces an unwanted change, the app developer or app administrator can revert the behavior to the pre-patch behavior.
+
+A full quirks-mode example is available here: https://github.com/Eilon/QuirksModeSwitchSample
+
+And here is an example of where we have used switches in the past:
+* Full code change: https://github.com/aspnet/Mvc/commit/7cea779b7a744a3d915aa207a760f6f7b9c6dccc
+* Check if the switch is set: https://github.com/aspnet/Mvc/commit/7cea779b7a744a3d915aa207a760f6f7b9c6dccc#diff-619f757abd9c40d0a06dafb6649c1ab5R50
+
+Switch names should be descriptive, sort of like namespace/class/method names, e.g. `Switch.Microsoft.AspNetCore.Mvc.AllowJsonHtml`.
+
+Quirks mode switches are currently used only in patches. Quirks mode switches are not used in major/minor versions.
