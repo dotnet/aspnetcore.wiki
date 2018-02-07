@@ -49,4 +49,6 @@ Property                 | Description
 -------------------------|---------------------------------------------------------
 BuildNumber              | (string). A specific build number, typically from a CI counter
 Configuration            | `Debug` or `Release`. Default = `Debug`.
+SkipTests                | `true` or `false`. When true, builds without running tests.
+NoBuild                  | `true` or `false`. Runs tests without rebuilding.
 
