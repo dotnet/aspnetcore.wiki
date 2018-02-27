@@ -5,8 +5,8 @@ Engineering guidelines
 * [Source code management](#source-code-management)
 * [Coding guidelines](#coding-guidelines)
 * [Product planning and issue tracking](#product-planning-and-issue-tracking)
+* [Breaking changes](#breaking-changes)
 * [Tips and tricks](#tips-and-tricks)
-
 
 ## Basics
 
@@ -59,7 +59,7 @@ To create a new repo in the https://github.com/aspnet/ org, contact @eilon.
 
 ### Universe repo
 
-The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API.
+The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API. https://github.com/aspnet/Universe/blob/dev/docs/CrossRepoBreakingChanges.md has some instructions for making cross-repo breaking changes
 
 
 ### Build numbers
@@ -497,7 +497,6 @@ Example of obsoleted API:
         ...
     }
 ```
-
 
 ## Tips and tricks
 
