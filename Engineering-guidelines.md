@@ -87,10 +87,7 @@ To change the build number, you can either:
 In general:
 
 * `dev` has the code that is being worked on but not yet released. This is the branch into which devs normally submit pull requests and merge changes into.
-* `rel/x.y.z` has the code that is being staged and stabilized for an upcoming release (version x.y.z!), or for a patch release
-
-Shortly before a release, the `rel/x.y.z` branches are created from `dev`, and stabilization work happens there. Post-release work continues in the `dev` branch.
-
+* `release/<major>.<minor>` contains for the most recent code in the latest `<major>.<minor>` release. We often release patch versions, even after we have released the next major version. For example, code for 1.0.8 would be in the `release/1.0` branch.
 
 ### Solution and project folder structure and naming
 
