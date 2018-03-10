@@ -86,8 +86,8 @@ To change the build number, you can either:
 
 In general:
 
-* `dev` has the code that is being worked on but not yet released. This is the branch into which devs normally submit pull requests and merge changes into.
-* `release/<major>.<minor>` contains for the most recent code in the latest `<major>.<minor>` release. We often release patch versions, even after we have released the next major version. For example, code for 1.0.8 would be in the `release/1.0` branch.
+* `dev` has the code that is being worked on but not yet released. This is the branch into which developers normally submit pull requests and merge changes into.
+* `release/<major>.<minor>` contains code that is intended for release. Generally, external contributors do not need to make pull requests to these branches. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number. It is common for repos to have multiple `release/*` branches, each which may receive servicing updates.
 
 ### Solution and project folder structure and naming
 
