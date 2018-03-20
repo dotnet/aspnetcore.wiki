@@ -4,6 +4,7 @@ Engineering guidelines
 * [Basics](#basics)
 * [Source code management](#source-code-management)
 * [Coding guidelines](#coding-guidelines)
+* [Testing PRs](#testing-prs)
 * [Product planning and issue tracking](#product-planning-and-issue-tracking)
 * [Breaking changes](#breaking-changes)
 * [Tips and tricks](#tips-and-tricks)
