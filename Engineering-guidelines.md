@@ -462,9 +462,6 @@ You should see Jenkins builds show up on GitHub (alongside Travis and AppVeyor) 
 More info on how the dotnet-ci build infrastructure works: https://github.com/dotnet/dotnet-ci/tree/master/docs
 
 
-### Issue tracking
-
-
 ## Product planning and issue tracking
 
 :grey_exclamation: How we track what work there is to do.
