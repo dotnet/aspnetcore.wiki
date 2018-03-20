@@ -456,7 +456,7 @@ You should see Jenkins builds show up on GitHub (alongside Travis and AppVeyor) 
  
 * `@dotnet-bot test this please`
   * Re-runs build on all configurations (Windows, OSX, Ubuntu 16.04)
-* `@dotnet-bot test <configuration> please` -> e.g. `@dotnet-bot test @dotnet-bot test Windows Release x64 Build`
+* `@dotnet-bot test <configuration> please` -> e.g. `@dotnet-bot test Windows Release x64 Build`
   * Re-runs build on the specific configuration
 
 More info on how the dotnet-ci build infrastructure works: https://github.com/dotnet/dotnet-ci/tree/master/docs
