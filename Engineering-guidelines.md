@@ -8,6 +8,7 @@ Engineering guidelines
 * [Product planning and issue tracking](#product-planning-and-issue-tracking)
 * [Breaking changes](#breaking-changes)
 * [Tips and tricks](#tips-and-tricks)
+* [Keep an eye on the CI](#keep-an-eye-on-the-ci)
 
 ## Basics
 
@@ -31,7 +32,7 @@ Every repo also needs the Apache 2.0 License in a file called LICENSE.txt in the
 
 This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnet` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET/EF apps, it is important that we be careful and manage our dependencies properly.
 
-*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards.
+*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards. After you have gotten approval you must also update [this](https://github.com/aspnet/Universe/blob/dev/build/external-dependencies.props) file to contain the dependency you're adding.
 
 Dependencies that are used only in test projects and build tools are not nearly as rigid, but still require approval from @eilon.
 
@@ -535,4 +536,7 @@ GitHub supports Markdown in many places throughout the system (issues, comments,
 ### Including people in a GitHub discussion
 
 To include another team member in a discussion on GitHub you can use an `@ mention` to cause a notification to be sent to that person. This will automatically send a notification email to that person (assuming they have not altered their GitHub account settings). For example, in a PR's discussion thread or in an issue tracker comment you can type `@username` to have them receive a notification. This is useful when you want to "include" someone in a code review in a PR, or if you want to get another opinion on an issue in the issue tracker.
+
+## Keep an eye on the CI
+When you merge a commit into a dev or release branch you should keep an eye on [Update Universe](http://aspnetci/viewType.html?buildTypeId=Coherence_UpdateUniverse) until your commit has passed it. Update Universe takes about 30-45 minutes to run when it passes, all you really need to do is ensure that it does. If Update Universe DOESN'T pass, create a thread in the ASPNet-CI Teams channel (regardless of if it was your commits fault) and make sure that I see it.
 
