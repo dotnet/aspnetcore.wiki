@@ -6,11 +6,12 @@ Below is the schedule and roadmap for ASP.NET Core. Please note that these dates
 |Release|Time frame*|
 |---------|------------|
 |2.1.0|Q2 2018|
+|2.2.0|Q4 2018|
 
 <em><sup>*</sup> References to yearly quarters (Q1, Q2, Q3, Q4) are calendar-based</em>
 
 ## 2.1.0 Roadmap
 
-For a summary of the features planned for ASP.NET Core 2.1 see the [ASP.NET Core 2.10 high-level planning announcement](https://github.com/aspnet/Announcements/issues/288)
+For a summary of the features planned for ASP.NET Core 2.1 see the [ASP.NET Core 2.1.0 high-level planning announcement](https://github.com/aspnet/Announcements/issues/288)
 
 For more details on each of these features see the [ASP.NET Core 2.1 roadmap](https://blogs.msdn.microsoft.com/webdev/2018/02/02/asp-net-core-2-1-roadmap/) post on the ASP.NET team blog.
