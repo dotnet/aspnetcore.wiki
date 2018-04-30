@@ -91,6 +91,38 @@ In general:
 * `dev` has the code that is being worked on but not yet released. This is the branch into which developers normally submit pull requests and merge changes into.
 * `release/<major>.<minor>` contains code that is intended for release. Generally, external contributors do not need to make pull requests to these branches. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number. It is common for repos to have multiple `release/*` branches, each which may receive servicing updates.
 
+#### Making changes to release branches
+
+If you make a change to a `release/*` branch directly, you typically also need to merge those changes back to `dev`. This often causes some merge conflicts, so make sure to proceed carefully. If you're not sure how to do this, follow these steps.
+
+```sh
+# Make your changes to release/x.y
+git checkout release/x.y    
+git merge --ff-only your-name/my-approved-PR-branch
+git push
+
+# Make sure dev is up to date first
+git checkout dev
+git pull 
+
+# Prepare your merge on a separate branch
+
+git checkout --branch your-name/merge-release-x-y-to-dev
+git merge --no-commit release/x.y
+
+# This is where you need to manually check your changes are good
+
+git commit -m "Merge branch release/x.y into dev"
+git push -u origin your-name/merge-release-x-y-to-dev
+
+# Open a PR to review the changes
+
+# Once approved
+git checkout dev
+git merge --ff-only your-name/merge-release-x-y-to-dev
+git push
+```
+
 ### Solution and project folder structure and naming
 
 Solution files go in the repo root.
