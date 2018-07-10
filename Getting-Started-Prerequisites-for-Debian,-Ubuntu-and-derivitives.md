@@ -1,4 +1,4 @@
-#*This document is now out of date. For ASP.NET Core getting started content visit https://www.microsoft.com/net/core*
+# *This document is now out of date. For ASP.NET Core getting started content visit https://www.microsoft.com/net/core*
 
 Tested on: Ubuntu 14.04, Mint 17.01
 
