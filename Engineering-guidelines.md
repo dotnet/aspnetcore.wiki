@@ -32,7 +32,7 @@ Every repo also needs the Apache 2.0 License in a file called LICENSE.txt in the
 
 This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnet` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET/EF apps, it is important that we be careful and manage our dependencies properly.
 
-*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards. After you have gotten approval you must also update [this](https://github.com/aspnet/Universe/blob/dev/build/external-dependencies.props) file to contain the dependency you're adding.
+*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards. After you have gotten approval you must also update [this](https://github.com/aspnet/Universe/blob/master/build/external-dependencies.props) file to contain the dependency you're adding.
 
 Dependencies that are used only in test projects and build tools are not nearly as rigid, but still require approval from @eilon.
 
@@ -61,7 +61,7 @@ To create a new repo in the https://github.com/aspnet/ org, contact @eilon.
 
 ### Universe repo
 
-The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API. https://github.com/aspnet/Universe/blob/dev/docs/CrossRepoBreakingChanges.md has some instructions for making cross-repo breaking changes
+The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API. https://github.com/aspnet/Universe/blob/master/docs/CrossRepoBreakingChanges.md has some instructions for making cross-repo breaking changes
 
 
 ### Build numbers
@@ -88,12 +88,18 @@ To change the build number, you can either:
 
 In general:
 
-* `dev` has the code that is being worked on but not yet released. This is the branch into which developers normally submit pull requests and merge changes into.
-* `release/<major>.<minor>` contains code that is intended for release. Generally, external contributors do not need to make pull requests to these branches. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number. It is common for repos to have multiple `release/*` branches, each which may receive servicing updates.
+* `master` has the code that is being worked on but not yet released. This is the branch into which developers normally submit pull requests and merge changes into.
+  - Currently `master` contains work for the 3.0 release.
+* `release/<major>.<minor>` contains code that is intended for release. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number. It is common for repos to have multiple `release/*` branches, each which may receive servicing updates.
+  - External contributors do not normally need to make pull requests to these branches. However, when multiple releases are in simultaneous development, targeting a release branch may be preferred. At the moment, the 2.2.0 release has not gone out and developers should use the `release/2.2` for most changes -- all but those intended only for 3.0.
 
 #### Making changes to release branches
 
-If you make a change to a `release/*` branch directly, you typically also need to merge those changes back to `dev`. This often causes some merge conflicts, so make sure to proceed carefully. If you're not sure how to do this, follow these steps.
+If you make a change to a `release/*` branch directly, you typically also need to merge those changes back to `master`. This often causes some merge conflicts, so make sure to proceed carefully. If you're not sure how to do this, follow these steps.
+
+The following is not currently necessary to get `release/2.2` changes into `master`. That specific process is automated.
+
+##### Manual merges to master
 
 ```sh
 # Make your changes to release/x.y
@@ -101,25 +107,25 @@ git checkout release/x.y
 git merge --ff-only your-name/my-approved-PR-branch
 git push
 
-# Make sure dev is up to date first
-git checkout dev
+# Make sure master is up to date first
+git checkout master
 git pull 
 
 # Prepare your merge on a separate branch
 
-git checkout --branch your-name/merge-release-x-y-to-dev
+git checkout --branch your-name/merge-release-x-y-to-master
 git merge --no-commit release/x.y
 
 # This is where you need to manually check your changes are good
 
-git commit -m "Merge branch release/x.y into dev"
-git push -u origin your-name/merge-release-x-y-to-dev
+git commit -m "Merge branch release/x.y into master"
+git push -u origin your-name/merge-release-x-y-to-master
 
 # Open a PR to review the changes
 
 # Once approved
-git checkout dev
-git merge --ff-only your-name/merge-release-x-y-to-dev
+git checkout master
+git merge --ff-only your-name/merge-release-x-y-to-master
 git push
 ```
 
@@ -570,5 +576,5 @@ GitHub supports Markdown in many places throughout the system (issues, comments,
 To include another team member in a discussion on GitHub you can use an `@ mention` to cause a notification to be sent to that person. This will automatically send a notification email to that person (assuming they have not altered their GitHub account settings). For example, in a PR's discussion thread or in an issue tracker comment you can type `@username` to have them receive a notification. This is useful when you want to "include" someone in a code review in a PR, or if you want to get another opinion on an issue in the issue tracker.
 
 ## Keep an eye on the CI
-When you merge a commit into a dev or release branch you should keep an eye on [Update Universe](http://aspnetci/viewType.html?buildTypeId=Coherence_UpdateUniverse) until your commit has passed it. Update Universe takes about 30-45 minutes to run when it passes, all you really need to do is ensure that it does. If Update Universe DOESN'T pass, create a thread in the ASPNet-CI Teams channel (regardless of if it was your commits fault) and make sure that I see it.
+When you merge a commit into a master or release branch you should keep an eye on [Update Universe](http://aspnetci/viewType.html?buildTypeId=Coherence_UpdateUniverse) until your commit has passed it. Update Universe takes about 30-45 minutes to run when it passes, all you really need to do is ensure that it does. If Update Universe DOESN'T pass, create a thread in the ASPNet-CI Teams channel (regardless of if it was your commits fault) and make sure that I see it.
 
