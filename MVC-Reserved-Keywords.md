@@ -1,6 +1,6 @@
 There are certain set of keywords ASP.NET Core MVC uses internally, which should be avoided in user-code as it can result in unexpected outcome in certain scenarios.
 
-* The names `controller`, `action`, `area, and `page` are reserved keywords used by MVC's routing system. Using these as part of link generations, or as model bound parameters or top level properties will likely bind the reserved route value.
+* The names `controller`, `action`, `area`, and `page` are reserved keywords used by MVC's routing system. Using these as part of link generations, or as model bound parameters or top level properties will likely bind the reserved route value.
 
 Consider
 ```C#
