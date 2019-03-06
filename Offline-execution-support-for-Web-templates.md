@@ -1,3 +1,5 @@
+As there will be no offline cache in 3.0 release, some of the templates will require internet connection for working properly The following table represents the list of the ASP.NET Core project templates and their support for offline project creation.
+
 |Template   |MS deps only|Shared Framework deps only|Works offline|Works offline (no Auth)
 |---------------------|---------------|--------------------------------|------|------
 |EmptyWeb|Yes|Yes|Yes|Yes
