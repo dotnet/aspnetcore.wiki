@@ -37,7 +37,7 @@ app.Use(async (context, next) =>
         return $"{simpleVersion} ({infoVersion})";
     }
 
-    if(context.Request.Path.StartsWithSegments("/.runtime-info"))
+    if (context.Request.Path.StartsWithSegments("/.runtime-info"))
     {
         context.Response.ContentType = "text/plain";
         var aspnetCoreVersion = GetSharedFxVersion(typeof(IApplicationBuilder));
