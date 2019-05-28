@@ -7,7 +7,7 @@ In order to complete a milestone, all bugs must be labelled with the `accepted` 
 * [ ] The fix contains product changes (**check all items below**).
     * [ ] Relevant XML documentation comments for new public APIs are present.
     * [ ] Narrative docs (docs.microsoft.com) are updated. (**check one item below**)
-    * [ ] The change requires a new article. An issue with an outline has been filed here: [ISSUE LINK]
+        * [ ] The change requires a new article. An issue with an outline has been filed here: [ISSUE LINK]
         * [ ] The change requires a change to an existing article. A **closed** docs PR with these changes is linked here: [PR LINK]
         * [ ] The change requires no docs changes.
     * [ ] Verification has been completed. (**check one item below**)
