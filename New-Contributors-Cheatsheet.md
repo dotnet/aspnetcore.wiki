@@ -1,4 +1,4 @@
-Here's what helped me work on the project:
+Hello! Thank you for helping out we really appreciate it! The infrastructure around projects can be intimidating; here's what I had to learn to work smoothly on this project:
 
 ### Installation
 ```
@@ -8,6 +8,10 @@ git submodule update --init --recursive
 .\restore.cmd
 . .\activate.ps1
 ```
+
+*(for more detail see [our official guide](https://github.com/aspnet/AspNetCore/blob/master/docs/BuildFromSource.md))*
+
+*(if restore fails complaining about Java JDK not being found, run `eng\scripts\InstallJdk.ps1`)*
 
 ### If Unit Tests Won't Run
 
