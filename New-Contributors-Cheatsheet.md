@@ -35,7 +35,7 @@ git clean -xdf -e .dotnet
 . .\activate.ps1
 ```
 
-### If Code Check has Failed on your PR
+### If "Code Check" Has Failed on Your PR
 
 Probably need to regen refs. Navigate to your solution directory and run
 
