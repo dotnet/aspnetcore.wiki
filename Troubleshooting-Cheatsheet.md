@@ -18,7 +18,14 @@ There's dlls locked up by a zombie process. Use Task Manager (or Process Explore
 
 ### If Stuff Is Generally Broken
 
-close VS, commit anything you want to keep, then
+Close VS, from the directory home re-run:
+
+`. .\activate.ps1`
+
+`.\restore.cmd`
+
+
+If this doesn't work, first commit anything you want to keep, then
 
 `git clean -xdf -e .dotnet`  <-- purge with fire
 
@@ -26,8 +33,10 @@ close VS, commit anything you want to keep, then
 
 `. .\activate.ps1`
 
+As always, reinstalling the repo is a last resort.
+
 ### If Code Check has Failed on your PR
 
-Probably need to regen refs. Go up a couple dirs, then
+Probably need to regen refs. Navigate to your solution directory and run
 
 ```dotnet msbuild /t:GenerateReferenceSource```
