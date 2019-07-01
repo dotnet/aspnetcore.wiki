@@ -23,9 +23,9 @@ For small changes (typos, open bugs) just write and submit a PR. If there's a Gi
 
 For larger changes, please open a conversation about what you want to build, and we will help you work through potential issues before you start coding. 
 
-*([for more info](https://github.com/aspnet/AspNetCore/blob/master/CONTRIBUTING.md))*
+*([more details on how to contribute here](https://github.com/aspnet/AspNetCore/blob/master/CONTRIBUTING.md))*
 
-*([for specific code patterns](https://github.com/aspnet/AspNetCore/wiki/Engineering-guidelines))*
+*([specific code patterns here](https://github.com/aspnet/AspNetCore/wiki/Engineering-guidelines))*
 
 ### If Unit Tests Won't Run
 
