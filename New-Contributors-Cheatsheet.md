@@ -15,7 +15,7 @@ git submodule update --init --recursive
 
 ### Opening a Project
 
-Don't start VS by itself! Navigate to a solution folder, and run `.\startvs.cmd`. This ensures that everything is configured correctly.
+Open VS by running `.\startvs.cmd` from a solution folder. This ensures that everything is configured correctly.
 
 ### If Unit Tests Won't Run
 
