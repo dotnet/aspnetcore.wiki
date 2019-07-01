@@ -23,7 +23,7 @@ For small changes (typos, open bugs) just write and submit a PR. If there's a Gi
 
 For larger changes, please open a conversation about what you want to build, and we will help you work through potential issues before you start coding. 
 
-*([more details on how to contribute here](https://github.com/aspnet/AspNetCore/blob/master/CONTRIBUTING.md))*
+*([more details here](https://github.com/aspnet/AspNetCore/blob/master/CONTRIBUTING.md))*
 
 *([specific code patterns here](https://github.com/aspnet/AspNetCore/wiki/Engineering-guidelines))*
 
