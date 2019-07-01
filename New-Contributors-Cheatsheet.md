@@ -9,13 +9,23 @@ git submodule update --init --recursive
 . .\activate.ps1
 ```
 
-*(for more detail see [our official guide](https://github.com/aspnet/AspNetCore/blob/master/docs/BuildFromSource.md))*
+*([more details here](https://github.com/aspnet/AspNetCore/blob/master/docs/BuildFromSource.md))*
 
 *(if restore fails complaining about Java JDK not being found, run `eng\scripts\InstallJdk.ps1`)*
 
 ### Opening a Project
 
 Open VS by running `.\startvs.cmd` from a solution folder. This ensures that everything is configured correctly.
+
+### Writing Code
+
+For small changes (typos, open bugs) just write and submit a PR. If there's a GitHub issue, please comment "hey I'm working on this". For anything but simple typos, code review takes multiple days and rounds of feedback. This is good and normal. 
+
+For larger changes, please open a conversation about what you want to build, and we will help you work through potential issues before you start coding. 
+
+*([for more info](https://github.com/aspnet/AspNetCore/blob/master/CONTRIBUTING.md))*
+
+*([for specific code patterns](https://github.com/aspnet/AspNetCore/wiki/Engineering-guidelines))*
 
 ### If Unit Tests Won't Run
 
