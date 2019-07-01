@@ -36,8 +36,8 @@ There's dlls locked by a zombie process. Use Task Manager (or Process Explorer) 
 Close VS, from the repo home re-run:
 
 ```
-. .\activate.ps1
 .\restore.cmd
+. .\activate.ps1
 ```
 
 
