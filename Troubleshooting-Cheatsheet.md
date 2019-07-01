@@ -30,7 +30,6 @@ If this doesn't work, first commit anything you want to keep, then
 
 `. .\activate.ps1`
 
-As always, reinstalling the repo is a last resort.
 
 ### If Code Check has Failed on your PR
 
