@@ -1,4 +1,4 @@
-Hello! Thank you for helping out we really appreciate it! The infrastructure around large projects can be intimidating; for this repo here's what I had to learn to work smoothly:
+Hello! Thank you for helping we really appreciate it! The infrastructure around large projects can be intimidating; for this repo here's what I had to learn to work smoothly:
 
 ### Installation
 ```
