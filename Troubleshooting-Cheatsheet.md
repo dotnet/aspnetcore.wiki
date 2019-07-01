@@ -15,7 +15,7 @@ There's dlls locked up by a zombie process. Use Task Manager (or Process Explore
 
 ### If Stuff Is Generally Broken
 
-Close VS, from the directory home re-run:
+Close VS, from the repo home re-run:
 
 `. .\activate.ps1`
 
