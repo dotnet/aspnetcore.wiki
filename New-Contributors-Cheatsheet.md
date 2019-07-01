@@ -15,11 +15,11 @@ git submodule update --init --recursive
 
 ### Opening a Project
 
-Don't start VS by itself! Navigate to a solution folder, and run `.\startvs.cmd`.
+Don't start VS by itself! Navigate to a solution folder, and run `.\startvs.cmd`. This ensures paths and SDKs and configurations end up in the right places.
 
 ### If Unit Tests Won't Run
 
-There's dlls locked up by a zombie process. Use Task Manager (or Process Explorer) to find and kill it. Probably named "dotnet.exe".
+There's dlls locked by a zombie process. Use Task Manager (or Process Explorer) to find and kill it. Probably named "dotnet.exe".
 
 ### If Stuff Is Generally Broken
 
