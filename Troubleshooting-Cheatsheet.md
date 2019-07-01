@@ -17,19 +17,19 @@ There's dlls locked up by a zombie process. Use Task Manager (or Process Explore
 
 Close VS, from the repo home re-run:
 
-`. .\activate.ps1`
-
-`.\restore.cmd`
+```
+. .\activate.ps1
+.\restore.cmd
+```
 
 
 If this doesn't work, first commit anything you want to keep, then
 
-`git clean -xdf -e .dotnet`  <-- purge with fire
-
-`.\build.cmd /t:Noop -norestore`
-
-`. .\activate.ps1`
-
+```
+git clean -xdf -e .dotnet
+.\build.cmd /t:Noop -norestore
+. .\activate.ps1
+```
 
 ### If Code Check has Failed on your PR
 
