@@ -9,9 +9,6 @@ git submodule update --init --recursive
 . .\activate.ps1
 ```
 
-navigate to the subfolder you want, then `. .\startvs.cmd` to launch vs
-
-
 ### If Unit Tests Won't Run
 
 There's dlls locked up by a zombie process. Use Task Manager (or Process Explorer) to find and kill it. Probably named "dotnet.exe".
