@@ -1,4 +1,4 @@
-Hello! Thank you for helping out we really appreciate it! The infrastructure around projects can be intimidating; here's what I had to learn to work smoothly on this project:
+Hello! Thank you for helping out we really appreciate it! The infrastructure around projects can be intimidating; here's what I had to learn to work smoothly:
 
 ### Installation
 ```
@@ -12,6 +12,10 @@ git submodule update --init --recursive
 *(for more detail see [our official guide](https://github.com/aspnet/AspNetCore/blob/master/docs/BuildFromSource.md))*
 
 *(if restore fails complaining about Java JDK not being found, run `eng\scripts\InstallJdk.ps1`)*
+
+### Opening a Project
+
+Don't start VS by itself! Navigate to a solution folder, and run `.\startvs.cmd`.
 
 ### If Unit Tests Won't Run
 
