@@ -1,4 +1,4 @@
-Here's what I had to learn to work smoothly on the project
+Here's what helped me work on the project:
 
 ### Installation
 ```
