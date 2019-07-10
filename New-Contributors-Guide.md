@@ -5,8 +5,8 @@ Hello! Thank you for helping we really appreciate it! The infrastructure around 
 git clone https://github.com/aspnet/AspNetCore.git
 cd AspNetCore
 git submodule update --init --recursive
-.\restore.cmd
 . .\activate.ps1
+.\restore.cmd
 ```
 
 *([more details here](https://github.com/aspnet/AspNetCore/blob/master/docs/BuildFromSource.md))*
@@ -36,8 +36,8 @@ There's dlls locked by a zombie process. Use Task Manager (or Process Explorer) 
 Close VS, from the repo home re-run:
 
 ```
-.\restore.cmd
 . .\activate.ps1
+.\restore.cmd
 ```
 
 
