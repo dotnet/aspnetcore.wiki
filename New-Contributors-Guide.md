@@ -45,8 +45,8 @@ If this doesn't work, first commit anything you want to keep, then
 
 ```
 git clean -xdf -e .dotnet
-.\build.cmd /t:Noop -norestore
 . .\activate.ps1
+.\build.cmd /t:Noop -norestore
 ```
 
 ### If "Code Check" Has Failed on Your PR
