@@ -1,6 +1,6 @@
 There are certain types of common problems, which customers face quite often, especially when they're just starting learning Blazor. This page is designed to list out this common problems and their solutions.
 
-## [Prerequisites](prereqs) (Applicable while .Net Core 3.0 SDK is in Preview)
+## <a name="prereqs">Prerequisites</a> (Applicable while .Net Core 3.0 SDK is in Preview)
 The most common issue customers are facing, is using the wrong version of VS. Blazor requires the use of the most recent [VS 2019 Preview](https://visualstudio.microsoft.com/vs/preview/) release with the most recent [.Net Core 3.0 Preview SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0). Running an older version of .Net Core SDK 3.0 targeting app, using a newer VS preview release is not explicitly supported. Some customers have had luck running this, but this is not something we support.
 
 ### Problem
