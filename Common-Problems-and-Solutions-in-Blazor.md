@@ -7,4 +7,4 @@ The most common issue customers are facing, is using the wrong version of VS. Bl
 When opening a `.razor` file in an editor, the UI shows red squiggly lines under components and there are many errors in the `Errors` pane. The project, however, builds and runs correctly, when using dotnet CLI.
 
 #### Solution
-This is caused by usage of the incorrectversion of the Visual Studio. Please read the `Prerequsites` section above for the correct versions.
+This is caused by usage of the incorrect version of the Visual Studio. Please read the `Prerequsites` section above for the correct versions.
