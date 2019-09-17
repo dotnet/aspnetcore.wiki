@@ -3,8 +3,12 @@ There are certain types of common problems, which customers face quite often, es
 ## <a name="prereqs">Prerequisites</a> (Applicable while .Net Core 3.0 SDK is in Preview)
 The most common issue customers are facing, is using the wrong version of VS. Blazor requires the use of the most recent [VS 2019 Preview](https://visualstudio.microsoft.com/vs/preview/) release with the most recent [.Net Core 3.0 Preview SDK](https://dotnet.microsoft.com/download/dotnet-core/3.0). Running an older version of .Net Core SDK 3.0 targeting app, using a newer VS preview release is not explicitly supported. Some customers have had luck running this, but this is not something we support.
 
-### Problem
+### Problem: <a name="redsquiggles">Red squiggly lines under components in the editor</a>
 When opening a `.razor` file in an editor, the UI shows red squiggly lines under components and there are many errors in the `Errors` pane. The project, however, builds and runs correctly, when using dotnet CLI.
 
 #### Solution
 This is caused by usage of the incorrect version of the Visual Studio. Please read the [Prerequsites](#prereqs) section above for the correct versions.
+
+### Problem: <a name="intemittentdisconnnects">Intermittent disconnections in Server Side Blazor</a>
+There are multiple situations, where you can observe intermittent disconnects, all of which are related to absence of `WebSocket`- supporting connection. The below list represents situations where this can happen:
+- Operating Chrome in Lite mode. See https://github.com/aspnet/AspNetCore/issues/13843 for more details
