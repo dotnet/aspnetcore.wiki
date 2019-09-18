@@ -11,4 +11,4 @@ This is caused by usage of the incorrect version of the Visual Studio. Please re
 
 ### Problem: <a name="intemittentdisconnnects">Intermittent disconnections in Server Side Blazor</a>
 There are multiple situations, where you can observe intermittent disconnects, all of which are related to absence of `WebSocket`- supporting connection. The below list represents situations where this can happen:
-- Operating Chrome in Lite mode. See https://github.com/aspnet/AspNetCore/issues/13843 for more details
+- Operating Chrome in Lite mode, when running using HTTP (not HTTPS). See https://github.com/aspnet/AspNetCore/issues/13843 for more details
