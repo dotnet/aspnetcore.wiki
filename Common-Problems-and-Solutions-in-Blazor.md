@@ -12,3 +12,9 @@ This is caused by usage of the incorrect version of the Visual Studio. Please re
 ### Problem: <a name="intemittentdisconnnects">Intermittent disconnections in Server Side Blazor</a>
 There are multiple situations, where you can observe intermittent disconnects, all of which are related to absence of `WebSocket`- supporting connection. The below list represents situations where this can happen:
 - Operating Chrome in Lite mode, when running using HTTP (not HTTPS). See https://github.com/aspnet/AspNetCore/issues/13843 for more details
+
+#### Problem: unable to debug Blazor client-side application
+
+#### Solution
+We have instructions on how to enable debugging for Blazor WASM available at: https://docs.microsoft.com/en-us/aspnet/core/blazor/debug?view=aspnetcore-3.0.
+Please make sure you close all browser tabs/windows before you enable remote debugging.
