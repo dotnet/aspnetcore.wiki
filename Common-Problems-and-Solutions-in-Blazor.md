@@ -21,4 +21,5 @@ Please make sure you close all browser tabs/windows before you enable remote deb
 
 #### Problem: Blazor WASM restrictions
 
-#### Solution: Blazor WASM application will successfully compile, while referencing any .NET Standard libraries. However, you may receive some errors during runtime due to the restrictions of the browser security sandbox the app is running in. For example, browsers do not allow making arbitrary network connections, interacting directly with the file system or running native code. If a library you're using tries to do any of these things, the app will fail with `System.PlatformNotSupportedException` error. 
+#### Solution
+Blazor WASM application will successfully compile, while referencing any .NET Standard libraries. However, you may receive some errors during runtime due to the restrictions of the browser security sandbox the app is running in. For example, browsers do not allow making arbitrary network connections, interacting directly with the file system or running native code. If a library you're using tries to do any of these things, the app will fail with `System.PlatformNotSupportedException` error. 
