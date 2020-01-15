@@ -41,7 +41,9 @@ Note: Ideally all of the following would be in the top comment on an issue, but 
 In general, larger changes should have more explanation and context provided, and small changes need less explanation.
 
 ```txt
-Good: This is the API for the widget factory, users use it in startup code to configure how their widgets work. We have an overload that accepts URI, but not one that accepts string, so we're adding it for convenience.
+Good: This is the API for the widget factory, users use it in startup code to configure how 
+their widgets work. We have an overload that accepts URI, but not one that accepts string, 
+so we're adding it for convenience.
 
 Bad: Adding a string overload for Widget.ConfigureFactory.
 ```
