@@ -1,1 +1,0 @@
-This content has moved to https://github.com/aspnet/AspNetCore/blob/master/docs/DailyBuilds.md.

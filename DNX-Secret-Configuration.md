@@ -1,1 +1,0 @@
-The contents of this page have moved to https://docs.asp.net/en/latest/security/app-secrets.html
