@@ -7,6 +7,8 @@ To capture binary logs on the command line, add the `/bl` switch to your `dotnet
 dotnet build /bl
 ```
 
+This should generate the logs in a file named `msbuild.binlog`
+
 ### Capture binary logs from Visual Studio
 To capture binary logs for builds issued inside Visual Studio
 
