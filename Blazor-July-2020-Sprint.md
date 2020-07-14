@@ -2,19 +2,19 @@ On July 16th, 2020, the Blazor team will be hosting a virtual 24-hour Blazor spr
 
 # Introduction
 
-**What's a sprint?**
+### **What's a sprint?**
 
 A sprint is an in-person or virtual event where community members can contribute to the Blazor project, with the help of Blazor maintainers.
 
-**Who can participate in the sprint?**
+### **Who can participate in the sprint?**
 
 Participation is open to anyone with experience developing C# and familiarity with Blazor.
 
-**How do I sign up?**
+### **How do I sign up?**
 
-To sign up for the event, fill out [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR5N4Dc388I1CsIrnDeRfGyZUNVpTSE5ROVNKRUxQU04zSFNPSUwzTUpEQy4u).
+To sign up for the event, **fill out [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR5N4Dc388I1CsIrnDeRfGyZUNVpTSE5ROVNKRUxQU04zSFNPSUwzTUpEQy4u).**
 
-**What should I do to prepare?**
+### **What should I do to prepare?**
 
 Read through this documents which outlines:
 
@@ -171,8 +171,8 @@ Note: Each set of issues has a designated mentor for each timezone. If you&#39;r
 
 | **Mentor** | **Issues** |
 | --- | --- |
-| Javier (javiercn) / Pranav (pranavkm) | 23572, 23082, 22895, 22679, 20935, 20859, 12376, 10476, 9256  |
-| Safia (captainsafia) / Steve (SteveSandersonMS) | 18539, 12238, 11414, 8904, 8158, 7206, 6218, 5590, 6921, 5516 |
+| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/228952), 22679, 20935, 20859, 12376, 10476, 9256  |
+| Safia (captainsafia) / Steve (SteveSandersonMS) | 18539, 12238, 11414, 8904, 8158, 7206, 6218, 5590, 6921 |
 
 To get started with contributing:
 
