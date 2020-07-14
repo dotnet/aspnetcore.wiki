@@ -171,7 +171,7 @@ Note: Each set of issues has a designated mentor for each timezone. If you&#39;r
 
 | **Mentor** | **Issues** |
 | --- | --- |
-| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/228952), 22679, 20935, 20859, 12376, 10476, 9256  |
+| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/22895), 22679, 20935, 20859, 12376, 10476, 9256  |
 | Safia (captainsafia) / Steve (SteveSandersonMS) | 18539, 12238, 11414, 8904, 8158, 7206, 6218, 5590, 6921 |
 
 To get started with contributing:
