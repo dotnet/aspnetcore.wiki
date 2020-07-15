@@ -167,7 +167,7 @@ To get started, you&#39;ll need to find an issue you&#39;re interested in workin
 
 Each issue has a designated mentor on the maintainer team. This mentor is responsible for answering your questions about the issue, reviewing the PR, connecting you with other mentors on the team who are subject matter experts on the issue, driving the PR to completion (with your help!), and anything else you need.
 
-Note: Each set of issues has a designated mentor for each timezone. If you&#39;re based in the Eastern hemisphere, Javier and Steve are your go-to mentors. If you&#39;re based in the Eastern hemisphere, Safia and Pranav are your go-to mentors.
+Note: Each set of issues has a designated mentor for each timezone. If you&#39;re based in the Eastern hemisphere, Javier and Steve are your go-to mentors. If you&#39;re based in the Western hemisphere, Safia and Pranav are your go-to mentors.
 
 | **Mentor** | **Issues** |
 | --- | --- |
