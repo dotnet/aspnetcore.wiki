@@ -25,6 +25,18 @@ Read through this documents which outlines:
 
 It's recommended that you read through the first three sections before the day of the event to get familiar with the process and expectations. You can review the first section to identify issues to work on.
 
+### Where should I go for help?
+
+In addition to asking questions on the GitHub issue or pull request you are working on, you can ask questions on [the Blazor Gitter](https://gitter.im/aspnet/Blazor).
+
+### What happens after my PR is merged?
+
+Once your pull request has been successfully implemented, reviewed, and merge it'll ship in an upcoming release of .NET. To figure out what release your PR will ship in, you can check the "Milestone" attribute on the PR to determine the version it will be released under. You'll receive a shout-out on the release blog post for that version.
+
+### What kind of help will mentors provide during the sprint?
+
+Mentors are available to help you set up your development environment, guide you if you are stuck debugging, help out with the design process, and more. During the sprint, mentors will be focusing on helping participants who are working on pull requests. If you need help with a general Blazor issue or have an unrelated bug to discuss, please open an issue in this repo.
+
 # **Setting up your development environment**
 
 To get started contributing to Blazor, you will need to build the [ASP.NET Core repo](https://github.com/dotnet/aspnetcore) locally.
@@ -171,8 +183,8 @@ Note: Each set of issues has a designated mentor for each timezone. If you&#39;r
 
 | **Mentor** | **Issues** |
 | --- | --- |
-| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/22895), 22679, 20935, 20859, 12376, 10476, 9256  |
-| Safia (captainsafia) / Steve (SteveSandersonMS) | 18539, 12238, 11414, 8904, 8158, 7206, 6218, 5590, 6921 |
+| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/22895), [22679](https://github.com/dotnet/aspnetcore/issues/22679), [20935](https://github.com/dotnet/aspnetcore/issues/20935), [20859](https://github.com/dotnet/aspnetcore/issues/20859), [12376](https://github.com/dotnet/aspnetcore/issues/12376), [10476](https://github.com/dotnet/aspnetcore/issues/10476), [9256](https://github.com/dotnet/aspnetcore/issues/9256)  |
+| Safia (captainsafia) / Steve (SteveSandersonMS) | [18539](https://github.com/dotnet/aspnetcore/issues/18539), [12238](https://github.com/dotnet/aspnetcore/issues/12238), [11414](https://github.com/dotnet/aspnetcore/issues/11414), [8904](https://github.com/dotnet/aspnetcore/issues/8904), [8158](https://github.com/dotnet/aspnetcore/issues/8158), [7206](https://github.com/dotnet/aspnetcore/issues/7206), [6218](https://github.com/dotnet/aspnetcore/issues/6218), [5590](https://github.com/dotnet/aspnetcore/issues/5590), [6921](https://github.com/dotnet/aspnetcore/issues/6921) |
 
 To get started with contributing:
 
