@@ -1,5 +1,3 @@
-On July 16th, 2020, the Blazor team will be hosting a virtual 24-hour Blazor sprint.
-
 # Introduction
 
 ### **What's a sprint?**
@@ -9,10 +7,6 @@ A sprint is an in-person or virtual event where community members can contribute
 ### **Who can participate in the sprint?**
 
 Participation is open to anyone with experience developing C# and familiarity with Blazor.
-
-### **How do I sign up?**
-
-To sign up for the event, **fill out [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=v4j5cvGGr0GRqy180BHbR5N4Dc388I1CsIrnDeRfGyZUNVpTSE5ROVNKRUxQU04zSFNPSUwzTUpEQy4u).**
 
 ### **What should I do to prepare?**
 
