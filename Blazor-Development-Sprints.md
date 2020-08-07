@@ -1,3 +1,5 @@
+# The next Blazor development sprint will be held on August 13th, 2020.
+
 # Introduction
 
 ### **What's a sprint?**
