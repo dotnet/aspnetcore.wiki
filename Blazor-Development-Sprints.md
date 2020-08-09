@@ -1,4 +1,9 @@
-# The next Blazor development sprint will be held on August 13th, 2020.
+![blazor-sprints 001](https://user-images.githubusercontent.com/1857993/89742998-c75b1f80-da53-11ea-86e0-c441f71c0f80.png)
+
+### The next Blazor development sprint will be held on August 13th, 2020. Download [this calendar file](https://drive.google.com/file/d/1Q2YyM4a2TaLytTWq0IA2B1eQQxIS_XgJ/view?usp=sharing) to add upcoming sprints to your calendar!
+
+***
+
 
 # Introduction
 
@@ -28,6 +33,8 @@ In addition to asking questions on the GitHub issue or pull request you are work
 ### What happens after my PR is merged?
 
 Once your pull request has been successfully implemented, reviewed, and merge it'll ship in an upcoming release of .NET. To figure out what release your PR will ship in, you can check the "Milestone" attribute on the PR to determine the version it will be released under. You'll receive a shout-out on the release blog post for that version.
+
+Sometimes, your pull request might contain a new feature or major change that cannot be shipped in an upcoming release, such as an RC. In that case, your pull request may be closed. Don't worry though, it'll be re-opened and your commits will be reused in the event that we decide to take up the feature for a later release.
 
 ### What kind of help will mentors provide during the sprint?
 
@@ -172,15 +179,6 @@ Examples of problematic contributions that are unlikely to be accepted:
 # **Available issues to work on**
 
 To get started, you&#39;ll need to find an issue you&#39;re interested in working in. Issues that are available for community contribution are labeled with the &quot;help wanted&quot; tag on GitHub. [This GitHub query](https://github.com/dotnet/aspnetcore/issues?q=is%3Aopen+is%3Aissue+label%3Aarea-blazor+label%3A%22help+wanted%22) lists all the issues that are available to work on.
-
-Each issue has a designated mentor on the maintainer team. This mentor is responsible for answering your questions about the issue, reviewing the PR, connecting you with other mentors on the team who are subject matter experts on the issue, driving the PR to completion (with your help!), and anything else you need.
-
-Note: Each set of issues has a designated mentor for each timezone. If you&#39;re based in the Eastern hemisphere, Javier and Steve are your go-to mentors. If you&#39;re based in the Western hemisphere, Safia and Pranav are your go-to mentors.
-
-| **Mentor** | **Issues** |
-| --- | --- |
-| Javier (javiercn) / Pranav (pranavkm) | [23572](https://github.com/dotnet/aspnetcore/issues/23572), [23082](https://github.com/dotnet/aspnetcore/issues/23082), [22895](https://github.com/dotnet/aspnetcore/issues/22895), [22679](https://github.com/dotnet/aspnetcore/issues/22679), [20935](https://github.com/dotnet/aspnetcore/issues/20935), [20859](https://github.com/dotnet/aspnetcore/issues/20859), [12376](https://github.com/dotnet/aspnetcore/issues/12376), [10476](https://github.com/dotnet/aspnetcore/issues/10476), [9256](https://github.com/dotnet/aspnetcore/issues/9256)  |
-| Safia (captainsafia) / Steve (SteveSandersonMS) | [18539](https://github.com/dotnet/aspnetcore/issues/18539), [12238](https://github.com/dotnet/aspnetcore/issues/12238), [11414](https://github.com/dotnet/aspnetcore/issues/11414), [8904](https://github.com/dotnet/aspnetcore/issues/8904), [8158](https://github.com/dotnet/aspnetcore/issues/8158), [7206](https://github.com/dotnet/aspnetcore/issues/7206), [6218](https://github.com/dotnet/aspnetcore/issues/6218), [5590](https://github.com/dotnet/aspnetcore/issues/5590), [6921](https://github.com/dotnet/aspnetcore/issues/6921) |
 
 To get started with contributing:
 
