@@ -1,6 +1,6 @@
 ![blazor-sprints 001](https://user-images.githubusercontent.com/1857993/89742998-c75b1f80-da53-11ea-86e0-c441f71c0f80.png)
 
-### The next Blazor development sprint will be held on August 13th, 2020. Download [this calendar file](https://drive.google.com/file/d/1Q2YyM4a2TaLytTWq0IA2B1eQQxIS_XgJ/view?usp=sharing) to add upcoming sprints to your calendar!
+### The next Blazor development sprint will be held on September 10th, 2020. Download [this calendar file](https://drive.google.com/file/d/1Q2YyM4a2TaLytTWq0IA2B1eQQxIS_XgJ/view?usp=sharing) to add upcoming sprints to your calendar!
 
 ***
 
