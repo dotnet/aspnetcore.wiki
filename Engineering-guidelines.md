@@ -24,46 +24,21 @@ All source code files (mostly `src/**/*.cs` and `test/**/*.cs`) require this exa
 
 It is ok to skip it on generated files, such as `*.designer.cs`.
 
-Every repo also needs the Apache 2.0 License in a file called LICENSE.txt in the root of the repo. Please use only identical copies to what we have in other repos.
-
-(There are some exceptions to this, but they need to be approved by @eilon.)
-
-
 ### External dependencies
 
-This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnet` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET/EF apps, it is important that we be careful and manage our dependencies properly.
+This refers to dependencies on projects (i.e. NuGet packages) outside of the `aspnetcore` repo, and especially outside of Microsoft. Because these repos are a core part of all ASP.NET Core/EF apps, it is important that we be careful and manage our dependencies properly.
 
-*Adding* or *updating* any external dependency requires approval from @eilon and @damianedwards. After you have gotten approval you must also update [this](https://github.com/aspnet/Universe/blob/master/build/external-dependencies.props) file to contain the dependency you're adding.
-
-Dependencies that are used only in test projects and build tools are not nearly as rigid, but still require approval from @eilon.
-
-There is also an OSS-approval process that has to be followed (to be done by @eilon).
+3rd party software needs to be approved for us and registered at https://tools.opensource.microsoft.com/use. Ensure that the THIRD-PARTY-NOTICES.txt file in the repository root is updated to include the software license.
 
 ### Code reviews and checkins
 
-To help ensure that only the highest quality code makes its way into the project, please submit all your code changes to GitHub as PRs. This includes runtime code changes, unit test updates, and updates to official samples (e.g. Music Store). For example, sending a PR for just an update to a unit test might seem like a waste of time but the unit tests are just as important as the product code and as such, reviewing changes to them is also just as important. This also helps create visibility for your changes so that others can observe what is going on.
+To help ensure that only the highest quality code makes its way into the project, please submit all your code changes to GitHub as PRs. This includes runtime code changes, and test updates.
 
 The advantages are numerous: improving code quality, more visibility on changes and their potential impact, avoiding duplication of effort, and creating general awareness of progress being made in various areas.
 
 In general a PR should be signed off (using GitHub's "approve" feature) by the Subject Matter Expert (SME) of that code. For example, a change to the Banana project should be signed off by `@MrMonkey`, and not by `@MrsGiraffe`. If you don't know the SME, please talk to one of the engineering leads and they will be happy to help you identify the SME. Of course, sometimes it's the SME who is making a change, in which case a secondary person will have to sign off on the change (e.g. `@JuniorMonkey`).
 
-To commit the PR to the repo either use GitHub's "Squash and Merge" button on the main PR page, or do a typical push that you would use with Git (e.g. local pull, rebase, merge, push).
-
-
-## Source code management
-
-:grey_exclamation: The *structure* of the code that we write and the *tools* that we use to write the code.
-
-
-### Repos
-
-To create a new repo in the https://github.com/aspnet/ org, contact @eilon.
-
-
-### Universe repo
-
-The https://github.com/aspnet/Universe repo is the "one repo to rule them all." It is a special repo that has a build that will pull in and build projects from all the other repos. This is great to have in your enlistment if you're making cross-repo changes, such as renaming a core API. https://github.com/aspnet/Universe/blob/master/docs/CrossRepoBreakingChanges.md has some instructions for making cross-repo breaking changes
-
+To commit the PR to the repo use GitHub's "Squash and Merge" button on the main PR page.
 
 ### Build numbers
 
@@ -91,68 +66,13 @@ In general:
 
 * `master` has the code that is being worked on but not yet released. This is the branch into which developers normally submit pull requests and merge changes into.
   - Currently `master` contains work for the 3.0 release.
-* `release/<major>.<minor>` contains code that is intended for release. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number. It is common for repos to have multiple `release/*` branches, each which may receive servicing updates.
-  - External contributors do not normally need to make pull requests to these branches. However, when multiple releases are in simultaneous development, targeting a release branch may be preferred. At the moment, the 2.2.0 release has not gone out and developers should use the `release/2.2` for most changes -- all but those intended only for 3.0.
+* `release/<major>.<minor>` contains code that is intended for release. The `<major>.<minor>` part of the branch name indicates the beginning of the version of the product the code will end up in. The branch may be used for several patch releases with the same major.minor number.
+  - External contributors do not normally need to make pull requests to these branches. However, when multiple releases are in simultaneous development, targeting a release branch may be preferred. Check with a feature area owner before sending a PR if you are unsure about the branch to target. 
 
-#### Making changes to release branches
-
-If you make a change to a `release/*` branch directly, you typically also need to merge those changes back to `master`. This often causes some merge conflicts, so make sure to proceed carefully. If you're not sure how to do this, follow these steps.
-
-The following is not currently necessary to get `release/2.2` changes into `master`. That specific process is automated.
-
-##### Manual merges to master
-
-```sh
-# Make your changes to release/x.y
-git checkout release/x.y    
-git merge --ff-only your-name/my-approved-PR-branch
-git push
-
-# Make sure master is up to date first
-git checkout master
-git pull 
-
-# Prepare your merge on a separate branch
-
-git checkout --branch your-name/merge-release-x-y-to-master
-git merge --no-commit release/x.y
-
-# This is where you need to manually check your changes are good
-
-git commit -m "Merge branch release/x.y into master"
-git push -u origin your-name/merge-release-x-y-to-master
-
-# Open a PR to review the changes
-
-# Once approved
-git checkout master
-git merge --ff-only your-name/merge-release-x-y-to-master
-git push
-```
 
 ### Solution and project folder structure and naming
 
-Solution files go in the repo root.
-
-Solution names match repo names (e.g. Mvc.sln in the Mvc repo).
-
-Solutions need to contain solution folders that match the physical folders (`src`, `test`, etc.).
-
-For example, in the `Fruit` repo with the `Banana` and `Lychee` projects you would have these files checked in:
-
-```
-/Fruit.sln
-/src/Microsoft.AspNet.Banana/Banana.csproj
-/src/Microsoft.AspNet.Banana/Banana.cs
-/src/Microsoft.AspNet.Banana/Util/BananaUtil.cs
-/src/Microsoft.AspNet.Lychee/Lychee.csproj
-/src/Microsoft.AspNet.Lychee/Lychee.cs
-/src/Microsoft.AspNet.Lychee/Util/LycheeUtil.cs
-/test/Microsoft.AspNet.Banana.Tests/BananaTest.csproj
-/test/Microsoft.AspNet.Banana.Tests/BananaTest.cs
-/test/Microsoft.AspNet.Banana.Tests/Util/BananaUtilTest.cs
-```
-
+AspNetCore uses a unified solution file and [solution filters](https://docs.microsoft.com/en-us/visualstudio/ide/filtered-solutions) for feature areas. When adding a new project to the repo, ensure that it's added to the solution and to the solution filter. You may also need to update solution filter files (slnf) for other areas that may reference this new project.
 
 ### Conditional compilation for multiple Target Frameworks
 
@@ -160,10 +80,10 @@ Code sometimes has to be written to be target framework-specific due to API chan
 Desktop:
 
 ```c#
-#if NET46
-            Console.WriteLine("Hi .NET 4.6");
-#elif NETCOREAPP2_0
-            Console.WriteLine("Hi .NET Standard 2.0");
+#if NETCOREAPP5_0
+            Console.WriteLine("Hi .NET 8.0");
+#elif NETCOREAPP
+            Console.WriteLine("Hi older NETCOREAPP TFMs");
 #else
 #error Target framework needs to be updated
 #endif
@@ -179,12 +99,7 @@ The general naming pattern is `Microsoft.AspNetCore.<area>.<subarea>`, `Microsof
 
 ### Unit tests
 
-We use xUnit.net for all unit testing.
-
-
-### Repo-specific Samples
-
-Some repos will have their own sample projects that are used for testing purposes and experimentation. Please ensure that these go in a `samples/` sub-folder in the repo.
+We use xUnit.net for testing most code. Jasmine and Jest are used for unit testing TypeScript or JavaScript code.
 
 
 ## Coding guidelines
@@ -281,14 +196,10 @@ If this is not possible (such as in scripting), use a forward slash. Windows is 
 
 ### When to use internals vs. public and when to use InternalsVisibleTo
 
-As a modern set of frameworks, usage of internal types and members is allowed, but discouraged.
-
-`InternalsVisibleTo` is used only to allow a unit test to test internal types and members of its runtime assembly. We do not use `InternalsVisibleTo` between two runtime assemblies.
-
+Use `InternalsVisibleTo` when sharing code between types in the same assembly, same feature area, or to unit test internal types and members.
 If two runtime assemblies need to share common helpers then we will use a "shared source" solution with build-time only packages. Check out the some of the projects in https://github.com/aspnet/Common/ and how they are referenced from other solutions.
 
-If two runtime assemblies need to call each other's APIs, the APIs must be public. If we need it, it is likely that our customers need it.
-
+If two runtime assemblies need to call each other's APIs, consider making the APIs public or if there's enough extensibility for a customer to perform something similar. If we need it, it is likely that our customers need it.
 
 ### Async method patterns
 
@@ -577,16 +488,7 @@ public partial class MyComponent
 
 ## Testing PRs
 
-Though it's expected that you run tests locally for your PR, tests will also run on the Jenkins server automatically on any PR you send to GitHub. (As of 3/20/2018, not all repos are yet enabled.)
-
-You should see Jenkins builds show up on GitHub (alongside Travis and AppVeyor) for now) for all pull requests, including external contributors. Additionally, here's some commands to interact with the build-bot:
- 
-* `@dotnet-bot test this please`
-  * Re-runs build on all configurations (Windows, OSX, Ubuntu 16.04)
-* `@dotnet-bot test <configuration> please` -> e.g. `@dotnet-bot test Windows Release x64 Build`
-  * Re-runs build on the specific configuration
-
-More info on how the dotnet-ci build infrastructure works: https://github.com/dotnet/dotnet-ci/tree/master/docs
+Though it's expected that you run tests locally for your PR, tests will also run on any PR you send to GitHub. Test are required to pass as part of build checks before a PR can be merged.
 
 
 ## Product planning and issue tracking
@@ -596,18 +498,11 @@ More info on how the dotnet-ci build infrastructure works: https://github.com/do
 
 ### Issue tracking
 
-Bug management takes place in GitHub. Each repo has its own issue tracker. Bugs cannot be moved between repos so make sure you open a bug in the right repo. To "port" a bug to another repo, consider using a tool such as https://github-issue-mover.appspot.com/.
-
-We use the HuBoard pattern for issue tags. Look at the numerical tags that SignalR uses for an idea: https://github.com/SignalR/SignalR/issues
-
+Bug management takes place in GitHub. We use area labels to tag issues to their feature areas. https://github.com/dotnet/aspnetcore/blob/master/docs/TriageProcess.md goes in more detail about our triage and issue management process.
 
 ### Breaking changes
 
-In general, breaking changes can be made only in a new **major** product version, e.g. moving from `1.x.x` to `2.0.0`. Even still, we generally try to avoid breaking changes because they can incur large costs for anyone using these products.
-
-Breaking changes in major versions need to be approved by an engineering manager.
-
-If there is a case where a breaking change needs to be made *not* in a major product update, the change must be approved by at least @Eilon and @DamianEdwards.
+In general, breaking changes can be made only in a new **major** product version, e.g. moving from `1.x.x` to `2.0.0`. Even still, we generally try to avoid breaking changes because they can incur large costs for anyone using these products. All breaking changes must be approved as part of the [API review process](https://github.com/aspnet/AspNetCore/wiki/API-Review-Process.md).
 
 For the normal case of breaking changes in major versions, this is the ideal process:
 
@@ -637,21 +532,6 @@ Example of obsoleted API:
     }
 ```
 
-## Tips and tricks
-
-:grey_exclamation: The *structure* of the code that we write and the *tools* that we use to write the code.
-
-
-### I've broken my build and I can't get up!
-
-The build system is brand new, so problems can catch us by surprise. As such, you'll sometimes end up in a broken state and can't build. The following steps should fix most broken builds:
-
-```
-git clean -xdf (clean all non-source controlled files)
-build (this will run the build and will pull in NuGet packages, etc.)
-```
-
-
 ### GitHub Flavored Markdown
 
 GitHub supports Markdown in many places throughout the system (issues, comments, etc.). However, there are a few differences from regular Markdown that are described here:
@@ -662,7 +542,4 @@ GitHub supports Markdown in many places throughout the system (issues, comments,
 ### Including people in a GitHub discussion
 
 To include another team member in a discussion on GitHub you can use an `@ mention` to cause a notification to be sent to that person. This will automatically send a notification email to that person (assuming they have not altered their GitHub account settings). For example, in a PR's discussion thread or in an issue tracker comment you can type `@username` to have them receive a notification. This is useful when you want to "include" someone in a code review in a PR, or if you want to get another opinion on an issue in the issue tracker.
-
-## Keep an eye on the CI
-When you merge a commit into a master or release branch you should keep an eye on [Update Universe](http://aspnetci/viewType.html?buildTypeId=Coherence_UpdateUniverse) until your commit has passed it. Update Universe takes about 30-45 minutes to run when it passes, all you really need to do is ensure that it does. If Update Universe DOESN'T pass, create a thread in the ASPNet-CI Teams channel (regardless of if it was your commits fault) and make sure that I see it.
 
