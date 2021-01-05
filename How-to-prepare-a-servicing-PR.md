@@ -10,3 +10,4 @@ This document details these steps and calls out ways to simplify the PR creation
     <img src="https://user-images.githubusercontent.com/34246760/103687043-7ee15880-4f44-11eb-878e-0722551512a9.png" width=600px />
 
   - fill in all the required information in the template and create the PR
+3. Apply the `Servicing-consider` label and set the target milestone
