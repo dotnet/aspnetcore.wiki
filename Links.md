@@ -5,6 +5,7 @@ This page contains links to different resources the engineering team uses day to
 - **API Review Proposals**: [https://aka.ms/aspnet/apireviews](https://aka.ms/aspnet/apireviews)
 
 ## Servicing
+- **How to prepare a servicing PR**: [https://aka.ms/aspnet/servicing](https://aka.ms/aspnet/servicing)
 - **Servicing PR template**: [https://aka.ms/aspnet/servicing/template](https://aka.ms/aspnet/servicing/template)
 
 ## Monitoring
