@@ -8,6 +8,7 @@ This page contains links to different resources the engineering team uses day to
 ## Servicing
 - **How to prepare a servicing PR**: [https://aka.ms/aspnet/servicing](https://aka.ms/aspnet/servicing)
 - **Servicing PR template**: [https://aka.ms/aspnet/servicing/template](https://aka.ms/aspnet/servicing/template)
+- **Current release schedule**: [https://aka.ms/net-schedule](https://aka.ms/net-schedule)
 
 ## Monitoring
 - **Blazor Perf Dashboards**: [https://aka.ms/aspnet/perf/blazorwasm](https://aka.ms/aspnet/perf/blazorwasm)
