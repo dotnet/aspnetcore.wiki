@@ -15,6 +15,7 @@ This page contains links to different resources the engineering team uses day to
 
 ## Validation
 - **CTI Validation Scenario Issues**: [https://aka.ms/aspnet/validation/scenarios](https://aka.ms/aspnet/validation/scenarios)
+- **How To Add New Validation Scenario**: [https://github.com/dotnet/aspnetcore-internal/wiki/Handling-CTI-issues](https://github.com/dotnet/aspnetcore-internal/wiki/Handling-CTI-issues)
 
 ## Tools
 - **ASP.NET Bug Ranking Tool**: [https://aka.ms/aspnet/tools/bugrank](https://aka.ms/aspnet/tools/bugrank)
