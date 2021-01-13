@@ -13,5 +13,8 @@ This page contains links to different resources the engineering team uses day to
 ## Monitoring
 - **Blazor Perf Dashboards**: [https://aka.ms/aspnet/perf/blazorwasm](https://aka.ms/aspnet/perf/blazorwasm)
 
+## Validation
+- **CTI Validation Scenario Issues**: [https://aka.ms/aspnet/validation/scenarios](https://aka.ms/aspnet/validation/scenarios)
+
 ## Tools
 - **ASP.NET Bug Ranking Tool**: [https://aka.ms/aspnet/tools/bugrank](https://aka.ms/aspnet/tools/bugrank)
