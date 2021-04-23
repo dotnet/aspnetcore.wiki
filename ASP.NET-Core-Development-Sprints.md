@@ -88,10 +88,9 @@ To get started with contributing:
 1. Set up your development environment based on the [instructions above](https://github.com/dotnet/aspnetcore/wiki/ASP.NET-Core-Development-Sprints/_edit#setting-up-your-development-environment).
 2. Find an issue in the query above that you are interested in working in.
 3. Post a GitHub comment on the issue saying you&#39;re interested in working on it.
-  1. Mention the mentor assigned to the issue in the comment.
-  2. If you have some ideas on how a particular issue should be resolved, post these ideas in the comment.
-  3. If you have some questions about the issue, add these as well.
+  1. If you have some ideas on how a particular issue should be resolved, post these ideas in the comment.
+  2. If you have some questions about the issue, add these as well.
 4. If your issue doesn&#39;t require any design work, this is where the coding starts.
-5. If your issue does require some design work, you should find your mentor on the [Discord channel](https://github.com/dotnet/aspnetcore/wiki/ASP.NET-Core-Development-Sprints/_edit#where-should-i-go-for-help) to flesh out elements of the design before coding.
+5. If your issue does require some design work, you should find a mentor on the [Discord channel](https://github.com/dotnet/aspnetcore/wiki/ASP.NET-Core-Development-Sprints/_edit#where-should-i-go-for-help) to flesh out elements of the design before coding.
 6. Code up your PR keeping the [guidelines above](https://github.com/dotnet/aspnetcore/wiki/ASP.NET-Core-Development-Sprints/_edit#before-starting-to-write-code) in mind.
-7. Submit the PR for review and mention your mentor in the open PR.
+7. Submit the PR for review and mention a mentor or someone on the team in the open PR.
