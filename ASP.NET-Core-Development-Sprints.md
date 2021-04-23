@@ -77,7 +77,7 @@ All merged contributions will end up in many thousands of projects and will run 
 - Make sure that tests properly dispose of resources
 - Verify that the code compiles and tests run.
 - Follow our coding guidelines as listed here: [https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines#coding-guidelines](https://github.com/dotnet/aspnetcore/wiki/Engineering-guidelines#coding-guidelines) and [https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md](https://github.com/dotnet/runtime/blob/master/docs/coding-guidelines/coding-style.md)
-- When making changes to a public API surface, follow the instructions listed in [https://github.com/dotnet/aspnetcore/blob/master/docs/ReferenceAssemblies.md](https://github.com/dotnet/aspnetcore/blob/master/docs/ReferenceAssemblies.md)
+- When making changes to a public API surface, follow the instructions listed in [APIBaselines](https://github.com/dotnet/aspnetcore/blob/main/docs/APIBaselines.md#updated-apis)
 
 # **Available issues to work on**
 
