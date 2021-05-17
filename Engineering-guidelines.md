@@ -146,7 +146,8 @@ FruitFlavor flavor = fruit.GetFlavor();
 When using a type that has a C# keyword the keyword is used in favor of the .NET type name. For example, these are correct:
 
 ```c#
-public string TrimString(string s) {
+public string TrimString(string s)
+{
     return string.IsNullOrEmpty(s)
         ? null
         : s.Trim();
@@ -158,7 +159,8 @@ var intTypeName = nameof(Int32); // can't use C# type keywords with nameof
 The following are incorrect:
 
 ```c#
-public String TrimString(String s) {
+public String TrimString(String s) 
+{
     return String.IsNullOrEmpty(s)
         ? null
         : s.Trim();
@@ -233,16 +235,27 @@ The namespace of the extension method class should generally be the namespace th
 The class name of an extension method container (also known as a "sponsor type") should generally follow the pattern of `<Feature>Extensions`, `<Target><Feature>Extensions`, or `<Feature><Target>Extensions`. For example:
 
 ```c#
-namespace Food {
+namespace Food 
+{
     class Fruit { ... }
 }
 
-namespace Fruit.Eating {
-    class FruitExtensions { public static void Eat(this Fruit fruit); }
+namespace Fruit.Eating 
+{
+    class FruitExtensions 
+    { 
+        public static void Eat(this Fruit fruit); 
+    }
   OR
-    class FruitEatingExtensions { public static void Eat(this Fruit fruit); }
+    class FruitEatingExtensions 
+    { 
+        public static void Eat(this Fruit fruit); 
+    }
   OR
-    class EatingFruitExtensions { public static void Eat(this Fruit fruit); }
+    class EatingFruitExtensions 
+    { 
+        public static void Eat(this Fruit fruit); 
+    }
 }
 ```
 
@@ -354,7 +367,8 @@ Assert.True("abc123" == someString);
 
 Assert.True(list1.Length == list2.Length);
 
-for (int i = 0; i < list1.Length; i++) {
+for (int i = 0; i < list1.Length; i++) 
+{
     Assert.True(
         String.Equals
             list1[i],
