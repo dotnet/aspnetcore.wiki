@@ -12,13 +12,8 @@ This document details these steps and calls out ways to simplify the PR creation
     <img src="https://user-images.githubusercontent.com/34246760/103687043-7ee15880-4f44-11eb-878e-0722551512a9.png" width=600px />
 
   - fill in all the required information in the template and create the PR
-3. Apply the `Servicing-consider` label and set the target milestone. Note, that the engineers are not expected to set the target milestone to the exact release version, rather use the `5.0.x` or `6.0.x` milestones instead. Setting the milestone will kick off the servicing workflow and include your issue on the `Servicing` project board for visibility.
+3. As soon as the PR is created, it will automatically be added to the `Servicing` project board for visibility.
+4. Apply the `Servicing-consider` label as soon as the PR is ready for review by tactics.
+5. Wait for Tactics Approval. When the PR is approved by Tactics, the `Servicing-consider` label will be replaced by `Servicing-approved`. At this point the PR should be ready to merge as soon as the branches are open.
 
-
-## Wait for Tactics Approval
-
-When the PR is approved by Tactics, the `Servicing-consider` label will be replaced by `Servicing-approved`. At this point the PR should be ready to merge as soon as the branches are open.
-
-## Merge the servicing PR
-
-Note, that it's your responsibility to get the PR merged in time. Consult with the @aspnet-build-team or your manager to learn the dates. As soon as branches are open, the PRs should be merged - no need to delay.
+**Note, that it's your responsibility to get the PR merged in time. Consult with the @aspnet-build-team or your manager to learn the dates. As soon as branches are open, the PRs should be merged - no need to delay.**
