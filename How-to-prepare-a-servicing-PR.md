@@ -16,4 +16,4 @@ This document details these steps and calls out ways to simplify the PR creation
 4. Apply the `Servicing-consider` label as soon as the PR is ready for review by tactics.
 5. Wait for Tactics Approval. When the PR is approved by Tactics, the `Servicing-consider` label will be replaced by `Servicing-approved`. At this point the PR should be ready to merge as soon as the branches are open.
 
-**Note, that it's your responsibility to get the PR merged in time. Consult with the @aspnet-build-team or your manager to learn the dates. As soon as branches are open, the PRs should be merged - no need to delay.**
+**Note, that it's your responsibility to get the PR merged in time. Consult with @dotnet/aspnet-build or your manager to learn the dates. As soon as branches are open, the PRs should be merged - no need to delay.**
